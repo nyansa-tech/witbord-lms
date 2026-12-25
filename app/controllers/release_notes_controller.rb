@@ -99,7 +99,7 @@ class ReleaseNotesController < ApplicationController
   def manage
     raise ActiveRecord::RecordNotFound unless @context.site_admin?
 
-    @page_title = t("%{product_name} Release Notes", product_name: product_name)
+    @page_title = t("%{product_name} Release Notes", product_name:)
     set_active_tab "release_notes"
     add_crumb t("Release Notes")
     js_env({

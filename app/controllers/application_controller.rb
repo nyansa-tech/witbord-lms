@@ -3219,7 +3219,7 @@ class ApplicationController < ActionController::Base
   helper_method :flash_notices
 
   def unsupported_browser
-    t("Your browser does not meet the minimum requirements for %{product_name}. Please visit the *%{product_name} Community* for a complete list of supported browsers.", wrapper: view_context.link_to('\1', t(:"#community.basics_browser_requirements")), product_name: product_name)
+    t("Your browser does not meet the minimum requirements for %{product_name}. Please visit the *%{product_name} Community* for a complete list of supported browsers.", wrapper: view_context.link_to('\1', t(:"#community.basics_browser_requirements")), product_name:)
   end
 
   def browser_supported?

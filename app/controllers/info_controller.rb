@@ -143,8 +143,8 @@ class InfoController < ApplicationController
     # asset helper, so we need to do that manually here
     icon = helpers.image_path(brand_variable("ic-brand-apple-touch-icon"))
     render json: {
-      name: "#{product_name}",
-      short_name: "#{product_name}",
+      name: product_name.to_s,
+      short_name: product_name.to_s,
       icons: [
         {
           src: icon,

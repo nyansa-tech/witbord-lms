@@ -497,7 +497,7 @@ class AuthenticationProvider::SAML < AuthenticationProvider::Delegated
 
       prior_configs << federated_attributes
 
-      acs = SAML2::AttributeConsumingService.new(en: "#{account.product_name}")
+      acs = SAML2::AttributeConsumingService.new(en: account.product_name.to_s)
       acs.index = ap.id
       federated_attributes.each do |(_canvas_attribute_name, provider_attribute_config)|
         acs.requested_attributes << SAML2::RequestedAttribute.create(provider_attribute_config["attribute"])
