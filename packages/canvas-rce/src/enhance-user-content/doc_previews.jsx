@@ -243,7 +243,9 @@ export function loadDocPreview($container, options) {
         'The document preview is currently being processed. Please try again later.',
       )
     } else {
-      paragraph.textContent = formatMessage('This document cannot be displayed within Canvas.')
+      paragraph.textContent = formatMessage('This document cannot be displayed within {productName}.', {
+        productName: window.ENV?.PRODUCT_NAME || 'Witbord',
+      })
     }
     $container.replaceChildren()
     $container.appendChild(paragraph)

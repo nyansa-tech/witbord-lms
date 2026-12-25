@@ -125,8 +125,8 @@ export const LaunchSettingsConfirmation = (props: LaunchSettingsConfirmationProp
         <Text
           dangerouslySetInnerHTML={{
             __html: I18n.t(
-              'Find more information about manual configuration in the *Canvas documentation.*',
-              {
+              'Find more information about manual configuration in the *%{productName} documentation.*',
+              {productName: window.ENV?.PRODUCT_NAME || 'Witbord', 
                 wrapper: [
                   '<a href="https://canvas.instructure.com/doc/api/file.lti_dev_key_config.html" target="_blank">$1</a>',
                 ],
@@ -275,7 +275,7 @@ export const LaunchSettingsConfirmation = (props: LaunchSettingsConfirmationProp
                 >
                   <Text
                     dangerouslySetInnerHTML={{
-                      __html: I18n.t('Refer to the *Canvas documentation* for more details.', {
+                      __html: I18n.t('Refer to the *%{productName} documentation* for more details.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord', 
                         wrapper: [
                           '<a href="https://canvas.instructure.com/doc/api/file.tools_variable_substitutions.html" target="_blank">$1</a>',
                         ],

@@ -108,56 +108,57 @@ module IncomingMail
 
     def bounce_message_strings(subject, error)
       ndr_subject = I18n.t("Undelivered message")
+      product_name = Account.default.product_name
       ndr_body = case error
                  when IncomingMail::Errors::ReplyToDeletedDiscussion
                    InstStatsd::Statsd.distributed_increment("incoming_mail_processor.message_processing_error.reply_to_deleted_discussion")
-                   I18n.t(<<~TEXT, subject:).gsub(/^ +/, "")
-                     The message titled "%{subject}" could not be delivered because the discussion topic has been deleted. If you are trying to contact someone through Canvas you can try logging in to your account and sending them a message using the Inbox tool.
+                   I18n.t(<<~TEXT, subject:, product_name:).gsub(/^ +/, "")
+                     The message titled "%{subject}" could not be delivered because the discussion topic has been deleted. If you are trying to contact someone through %{product_name} you can try logging in to your account and sending them a message using the Inbox tool.
 
                      Thank you,
-                     Canvas Support
+                     %{product_name} Support
                    TEXT
                  when IncomingMail::Errors::ReplyToLockedTopic
                    InstStatsd::Statsd.distributed_increment("incoming_mail_processor.message_processing_error.reply_to_locked_topic")
-                   I18n.t("lib.incoming_message_processor.locked_topic.body", <<~TEXT, subject:).gsub(/^ +/, "")
-                     The message titled "%{subject}" could not be delivered because the discussion topic is locked. If you are trying to contact someone through Canvas you can try logging in to your account and sending them a message using the Inbox tool.
+                   I18n.t("lib.incoming_message_processor.locked_topic.body", <<~TEXT, subject:, product_name:).gsub(/^ +/, "")
+                     The message titled "%{subject}" could not be delivered because the discussion topic is locked. If you are trying to contact someone through %{product_name} you can try logging in to your account and sending them a message using the Inbox tool.
 
                      Thank you,
-                     Canvas Support
+                     %{product_name} Support
                    TEXT
                  when IncomingMail::Errors::UnknownSender
                    InstStatsd::Statsd.distributed_increment("incoming_mail_processor.message_processing_error.unknown_sender")
-                   I18n.t(<<~TEXT, subject:, link: I18n.t(:"community.guides_home")).gsub(/^ +/, "")
-                     The message you sent with the subject line "%{subject}" was not delivered. To reply to Canvas messages from this email, it must first be a confirmed communication channel in your Canvas profile. Please visit your profile and resend the confirmation email for this email address. You may also contact this person via the Canvas Inbox. For help, please see the Inbox chapter for your user role in the Canvas Guides. [See %{link}].
+                   I18n.t(<<~TEXT, subject:, link: I18n.t(:"community.guides_home"), product_name:).gsub(/^ +/, "")
+                     The message you sent with the subject line "%{subject}" was not delivered. To reply to %{product_name} messages from this email, it must first be a confirmed communication channel in your %{product_name} profile. Please visit your profile and resend the confirmation email for this email address. You may also contact this person via the %{product_name} Inbox. For help, please see the Inbox chapter for your user role in the Canvas Guides. [See %{link}].
 
                      Thank you,
-                     Canvas Support
+                     %{product_name} Support
                    TEXT
                  when IncomingMail::Errors::UserSuspended
                    InstStatsd::Statsd.distributed_increment("incoming_mail_processor.message_processing_error.user_suspended")
-                   I18n.t(<<~TEXT, subject:).gsub(/^ +/, "")
+                   I18n.t(<<~TEXT, subject:, product_name:).gsub(/^ +/, "")
                      The message you sent with the subject line "%{subject}" was not delivered because your account has been suspended.
 
                      Thank you,
-                     Canvas Support
+                     %{product_name} Support
                    TEXT
                  when IncomingMail::Errors::InvalidParticipant
                    InstStatsd::Statsd.distributed_increment("incoming_mail_processor.message_processing_error.invalid_participant")
-                   I18n.t(<<~TEXT, subject:).gsub(/^ +/, "")
+                   I18n.t(<<~TEXT, subject:, product_name:).gsub(/^ +/, "")
                      The message you sent with the subject line "%{subject}" was not delivered because you are not a valid participant in the conversation.
 
                      Thank you,
-                     Canvas Support
+                     %{product_name} Support
                    TEXT
                  else # including IncomingMessageProcessor::UnknownAddressError
                    InstStatsd::Statsd.distributed_increment("incoming_mail_processor.message_processing_error.catch_all")
                    error_info = { tags: { type: :message_processing_error_catch_all }, extra: { ref: get_ref_uuid } }
                    Canvas::Errors.capture(error, error_info, :error)
-                   I18n.t("lib.incoming_message_processor.failure_message.body", <<~TEXT, subject:, ref: error_info.dig(:extra, :ref)).to_s.gsub(/^ +/, "")
-                     The message titled "%{subject}" could not be delivered.  The message was sent to an unknown mailbox address.  If you are trying to contact someone through Canvas you can try logging in to your account and sending them a message using the Inbox tool.
+                   I18n.t("lib.incoming_message_processor.failure_message.body", <<~TEXT, subject:, ref: error_info.dig(:extra, :ref), product_name:).to_s.gsub(/^ +/, "")
+                     The message titled "%{subject}" could not be delivered.  The message was sent to an unknown mailbox address.  If you are trying to contact someone through %{product_name} you can try logging in to your account and sending them a message using the Inbox tool.
 
                      Thank you,
-                     Canvas Support
+                     %{product_name} Support
 
                      Reference: %{ref}
                    TEXT

@@ -30,6 +30,10 @@ module ApplicationHelper
 
   BYTE_UNITS = %w[B KB MB GB TB PB EB ZB YB].freeze
 
+  def product_name
+    @domain_root_account&.product_name.presence || Account.default.product_name
+  end
+
   def context_user_name_display(user)
     name = user.try(:short_name) || user.try(:name)
     user.try(:pronouns) ? "#{name} (#{user.pronouns})" : name

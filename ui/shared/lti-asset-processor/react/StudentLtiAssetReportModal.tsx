@@ -96,7 +96,7 @@ function mapData(
   switch (submissionType) {
     case 'online_text_entry':
       return {
-        mainTitle: I18n.t('Text submitted to Canvas'),
+        mainTitle: I18n.t('Text submitted to %{productName}', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
         showDocumentDisplayName: false,
       }
     case 'online_upload': {

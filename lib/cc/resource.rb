@@ -64,7 +64,7 @@ module CC
       @manifest_node.resources do |resources|
         @resources = resources
         @for_common_cartridge = @manifest.exporter.common_cartridge?
-        run_and_set_progress(:add_canvas_non_cc_data, 15, I18n.t("course_exports.errors.canvas_meta", "Failed to export canvas-specific meta data"))
+        run_and_set_progress(:add_canvas_non_cc_data, 15, I18n.t("course_exports.errors.canvas_meta", "Failed to export %{product_name}-specific meta data", product_name: Account.default.product_name))
         run_and_set_progress(:add_wiki_pages, 30, I18n.t("course_exports.errors.wiki_pages", "Failed to export wiki pages"))
         run_and_set_progress(:add_lti_resource_links, 32, I18n.t("Failed to export some LTI resource links"))
         run_and_set_progress(:add_lti_context_controls, 33, I18n.t("Failed to export some LTI context controls"))

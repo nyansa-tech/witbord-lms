@@ -131,7 +131,7 @@ export default class OverrideSubmissionTypes extends React.Component {
   }
 
   static nonCanvasType = {
-    name: I18n.t('Non Canvas'),
+    name: I18n.t('Non %{productName}', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
     icon: IconUnpublishedLine,
     value: 'non_canvas',
     options: OverrideSubmissionTypes.nonCanvasOptions,

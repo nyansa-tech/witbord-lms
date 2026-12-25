@@ -72,12 +72,12 @@ const JQUERY_UI_WIDGETS_WE_TRY_TO_ENHANCE = '.dialog, .draggable, .resizable, .s
 function deprecationWarning(els) {
   const msg =
     'Deprecated use of magic jQueryUI widget markup detected:\n\n' +
-    "You're relying on undocumented functionality where Canvas makes " +
+    `You're relying on undocumented functionality where ${window.ENV?.PRODUCT_NAME || 'Witbord'} makes ` +
     'jQueryUI widgets out of rich content that has the following class names: ' +
     JQUERY_UI_WIDGETS_WE_TRY_TO_ENHANCE +
     '.\n\n' +
-    'Canvas is moving away from jQueryUI for our own widgets and this behavior ' +
-    "will go away. Rather than relying on the internals of Canvas's JavaScript, " +
+    `${window.ENV?.PRODUCT_NAME || 'Witbord'} is moving away from jQueryUI for our own widgets and this behavior ` +
+    `will go away. Rather than relying on the internals of ${window.ENV?.PRODUCT_NAME || 'Witbord'}'s JavaScript, ` +
     'you should use your own custom JS file to do any such customizations.'
   console.error(msg, els)
   captureException(new Error(msg))

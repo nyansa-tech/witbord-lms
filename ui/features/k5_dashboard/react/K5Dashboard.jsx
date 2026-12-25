@@ -318,7 +318,7 @@ const K5Dashboard = ({
     if (newView === 'classic') {
       saveElementaryDashboardPreference(true)
         .then(() => reloadWindow())
-        .catch(showFlashError(I18n.t('Failed to opt-out of the Canvas for Elementary dashboard')))
+        .catch(showFlashError(I18n.t('Failed to opt-out of the %{productName} for Elementary dashboard', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})))
     }
   }
 

@@ -89,8 +89,7 @@ export const serviceConfigByName: Record<
   diigo: {
     title: I18n.t('Diigo login'),
     description: I18n.t(
-      "Diigo is a social bookmarking tool tailored specifically to research and education. Canvas's rich content editor will let you search your Diigo tags to easily link from within Canvas to other resources you find useful.",
-    ),
+      "Diigo is a social bookmarking tool tailored specifically to research and education. %{productName}'s rich content editor will let you search your Diigo tags to easily link from within %{productName} to other resources you find useful.", {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
     image: {path: '/images/diigo.png', alt: I18n.t('Diigo logo')},
     fields: control => (
       <>

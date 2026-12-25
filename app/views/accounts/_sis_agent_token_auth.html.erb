@@ -22,7 +22,7 @@
     <fieldset id="add_sis_app_token">
         <h2 class="screenreader-only"><%= t('SIS Agent Token Authentication') %></h2>
         <legend><%= t("SIS Agent Token Authentication") %></legend>
-        <p style="font-size: 0.9em;"><%= t("This will allow you to authenticate Canvas for posting grades to SIS") %></p>
+        <p style="font-size: 0.9em;"><%= t("This will allow you to authenticate %{product_name} for posting grades to SIS", product_name: product_name) %></p>
         <%= f.fields_for :settings do |settings| %>
             <table class="formtable">
                 <tr>

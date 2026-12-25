@@ -80,7 +80,7 @@ export default function NotificationSettings(props: NotificationSettingsProps): 
         ? {type: 'newError', text: I18n.t('Please enter a custom "From" name.')}
         : {
             type: 'hint',
-            text: I18n.t('This will replace all other branding sent in Canvas notifications.'),
+            text: I18n.t('This will replace all other branding sent in %{productName} notifications.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
           }
       return [message]
     }
@@ -92,8 +92,7 @@ export default function NotificationSettings(props: NotificationSettingsProps): 
         </Heading>
         <Text>
           {I18n.t(
-            'This setting allows the Admin to brand or label all the "From" text on all notifications sent from Canvas for this Account.',
-          )}
+            'This setting allows the Admin to brand or label all the "From" text on all notifications sent from %{productName} for this Account.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
         </Text>
         <Flex margin="large 0" alignItems="start">
           <Flex.Item>
@@ -104,7 +103,7 @@ export default function NotificationSettings(props: NotificationSettingsProps): 
               data-testid="from-select"
             >
               <SimpleSelect.Option id="custom-name-option-default" value="default">
-                {I18n.t('Default Canvas Setting')}
+                {I18n.t('Default %{productName} Setting', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
               </SimpleSelect.Option>
               <SimpleSelect.Option id="custom-name-option-custom" value="custom">
                 {I18n.t('Custom "From" Name')}
@@ -156,7 +155,7 @@ export default function NotificationSettings(props: NotificationSettingsProps): 
             </tr>
             <tr>
               <td>{I18n.t('Subject')}</td>
-              <td style={cellStyling}>{I18n.t('Recent Canvas Notifications')}</td>
+              <td style={cellStyling}>{I18n.t('Recent %{productName} Notifications', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}</td>
             </tr>
             <tr>
               <td>{I18n.t('Date')}</td>
@@ -204,9 +203,8 @@ export default function NotificationSettings(props: NotificationSettingsProps): 
             {I18n.t(
               `Notice: Some notifications may contain confidential information. Selecting
               to receive notifications at an email other than your institution provided
-              address may result in sending sensitive Canvas course and group information
-              outside of the institutional system.`,
-            )}
+              address may result in sending sensitive %{productName} course and group information
+              outside of the institutional system.`, {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
           </Text>
         </View>
       </>

@@ -24,8 +24,7 @@ const I18n = createI18nScope('lti_registrations')
 
 function Disclaimer() {
   const baseDisclaimer = I18n.t(
-    'Apps offered in the Canvas Apps library are not reviewed or otherwise vetted by Instructure. We encourage you to review the AI, privacy, and security practices of each provider before connecting to your Canvas LMS account. The information on this page is provided by the respective Partner and pertains to the latest app version available on the Apps page. These policies and procedures are not controlled by Instructure. Partners are solely responsible for the accuracy of the information provided.',
-  )
+    'Apps offered in the %{productName} Apps library are not reviewed or otherwise vetted by Instructure. We encourage you to review the AI, privacy, and security practices of each provider before connecting to your %{productName} LMS account. The information on this page is provided by the respective Partner and pertains to the latest app version available on the Apps page. These policies and procedures are not controlled by Instructure. Partners are solely responsible for the accuracy of the information provided.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})
 
   const isEnglish = (I18n.currentLocale()?.split('-')[0] || 'en') === 'en'
   const showTranslationNote = !isEnglish

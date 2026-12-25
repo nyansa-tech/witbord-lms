@@ -137,7 +137,7 @@ const CanvasFileUpload: React.FC<CanvasFileUploadProps> = ({
       onFilesChange([...files, json])
 
       showFlashAlert({
-        message: I18n.t('File added successfully from Canvas Files'),
+        message: I18n.t('File added successfully from %{productName} Files', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
         type: 'success',
       })
 
@@ -199,7 +199,7 @@ const CanvasFileUpload: React.FC<CanvasFileUploadProps> = ({
             themeOverride={secondaryButtonThemeOverride}
             onClick={() => setShowBrowserModal(true)}
           >
-            {I18n.t('Choose from Canvas files')}
+            {I18n.t('Choose from %{productName} files', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
           </Button>
         </Flex.Item>
       </Flex>
@@ -209,7 +209,7 @@ const CanvasFileUpload: React.FC<CanvasFileUploadProps> = ({
         open={showBrowserModal}
         onDismiss={() => setShowBrowserModal(false)}
         size="large"
-        label={I18n.t('Select from Canvas Files')}
+        label={I18n.t('Select from %{productName} Files', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
         shouldCloseOnDocumentClick={true}
       >
         <Modal.Header>
@@ -219,7 +219,7 @@ const CanvasFileUpload: React.FC<CanvasFileUploadProps> = ({
             onClick={() => setShowBrowserModal(false)}
             screenReaderLabel={I18n.t('Close')}
           />
-          <Heading>{I18n.t('Select from Canvas Files')}</Heading>
+          <Heading>{I18n.t('Select from %{productName} Files', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}</Heading>
         </Modal.Header>
         <Modal.Body padding="0">
           <View as="div" height="500px" position="relative" overflowY="auto">

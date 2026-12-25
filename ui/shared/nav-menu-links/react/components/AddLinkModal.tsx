@@ -239,7 +239,8 @@ export const AddLinkModal = ({
               }}
               messages={makeMessages({
                 hint: I18n.t(
-                  'This can be an external link or a Canvas URL. This link will open in a new tab.',
+                  'This can be an external link or a %{productName} URL. This link will open in a new tab.',
+                  {productName: window.ENV?.PRODUCT_NAME || 'Witbord'},
                 ),
                 error: urlError,
                 errorEnabled: hasBlurred.url,

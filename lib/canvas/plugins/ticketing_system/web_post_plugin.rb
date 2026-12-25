@@ -30,7 +30,7 @@ module Canvas::Plugins::TicketingSystem
 
     def settings
       {
-        name: -> { I18n.t "Canvas Ticketing Web Post Connector" },
+        name: -> { I18n.t "%{product_name} Ticketing Web Post Connector", product_name: Account.default.product_name },
         description: -> { I18n.t "pick an endpoint, we'll post your error reports there" },
         author: "Instructure",
         author_website: "http://www.instructure.com",

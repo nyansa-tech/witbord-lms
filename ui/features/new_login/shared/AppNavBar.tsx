@@ -42,7 +42,7 @@ const AppNavBar = () => {
             }}
             renderBrand={
               <TopNavBar.Brand
-                screenReaderLabel={I18n.t('Canvas LMS')}
+                screenReaderLabel={I18n.t('%{productName} LMS', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
                 renderIcon={
                   <Responsive
                     match="media"

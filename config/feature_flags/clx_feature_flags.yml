@@ -88,7 +88,7 @@ horizon_study_tools:
   description: |-
     Restricts AI study tools to Page and File learning object routes in Canvas Career.
 
-# Feature flags read by Canvas
+# Feature flags read by Witbord
 horizon_bulk_api_permission:
   applies_to: RootAccount
   state: hidden

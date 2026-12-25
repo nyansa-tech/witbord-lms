@@ -71,7 +71,7 @@ export default function CourseWizard({onHideWizard}: CourseWizardProps): React.J
                     <div className="ic-Expand-link__layout">
                       <i className="icon-x ic-Expand-link__icon" />
                       <span className="ic-Expand-link__text">
-                        {I18n.t('Close and return to Canvas')}
+                        {I18n.t('Close and return to %{productName}', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
                       </span>
                     </div>
                   </button>

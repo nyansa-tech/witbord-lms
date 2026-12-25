@@ -71,8 +71,7 @@ const validationMessage: {
 }[] = [{text: I18n.t('Must have at least one redirect_uri defined.'), type: 'error'}]
 
 const clientCredentialsAudienceTooltip = I18n.t(
-  'Will credentials issued by this key be presented to Canvas or to a peer service (e.g. Canvas Data)?',
-)
+  'Will credentials issued by this key be presented to %{productName} or to a peer service (e.g. Canvas Data)?', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})
 
 export default class NewKeyForm extends React.Component<NewKeyFormProps> {
   keyFormRef: HTMLFormElement | null = null
@@ -312,7 +311,7 @@ export default class NewKeyForm extends React.Component<NewKeyFormProps> {
                     }
                   >
                     <SimpleSelect.Option id="audience-internal" value="internal">
-                      {I18n.t('Canvas')}
+                      {I18n.t('%{productName}', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
                     </SimpleSelect.Option>
                     <SimpleSelect.Option id="audience-external" value="external">
                       {I18n.t('Peer Service')}

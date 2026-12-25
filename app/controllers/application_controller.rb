@@ -1018,6 +1018,11 @@ class ApplicationController < ActionController::Base
   end
   helper_method :logged_in_user
 
+  def product_name
+    @domain_root_account&.product_name.presence || Account.default.product_name
+  end
+  helper_method :product_name
+
   def not_fake_student_user
     @current_user&.fake_student? ? logged_in_user : @current_user
   end
@@ -3214,7 +3219,7 @@ class ApplicationController < ActionController::Base
   helper_method :flash_notices
 
   def unsupported_browser
-    t("Your browser does not meet the minimum requirements for Canvas. Please visit the *Canvas Community* for a complete list of supported browsers.", wrapper: view_context.link_to('\1', t(:"#community.basics_browser_requirements")))
+    t("Your browser does not meet the minimum requirements for %{product_name}. Please visit the *%{product_name} Community* for a complete list of supported browsers.", wrapper: view_context.link_to('\1', t(:"#community.basics_browser_requirements")), product_name: product_name)
   end
 
   def browser_supported?

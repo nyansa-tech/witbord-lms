@@ -40,7 +40,7 @@ export default function MicrosoftSyncTitle(props) {
           checked={props.syncEnabled}
           label={
             <ScreenReaderContent>
-              {I18n.t('Allows syncing of Canvas course members to a Microsoft Team')}
+              {I18n.t('Allows syncing of %{productName} course members to a Microsoft Team', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
             </ScreenReaderContent>
           }
           labelPlacement="start"

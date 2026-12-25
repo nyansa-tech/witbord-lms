@@ -84,10 +84,10 @@ class AuthenticationProvider::SAML < AuthenticationProvider::Delegated
      {
        idp_in_response_to: -> { t("IdP InResponseTo") },
        idp_login_destination: -> { t("IdP LoginResponse destination") },
-       is_valid_login_response: -> { t("Canvas thinks response is valid") },
+       is_valid_login_response: -> { t("%{product_name} thinks response is valid", product_name: account.product_name) },
        login_response_validation_error: -> { t("Validation Error") },
-       login_to_canvas_success: -> { t("User succesfully logged into Canvas") },
-       canvas_login_fail_message: -> { t("Canvas Login failure message") },
+       login_to_canvas_success: -> { t("User succesfully logged into %{product_name}", product_name: account.product_name) },
+       canvas_login_fail_message: -> { t("%{product_name} Login failure message", product_name: account.product_name) },
        logged_in_user_id: -> { t("Logged in user id") },
        idp_response_encoded: -> { t("IdP LoginResponse encoded") },
        idp_response_xml_encrypted: -> { t("IdP LoginResponse encrypted") },
@@ -497,7 +497,7 @@ class AuthenticationProvider::SAML < AuthenticationProvider::Delegated
 
       prior_configs << federated_attributes
 
-      acs = SAML2::AttributeConsumingService.new(en: "Canvas")
+      acs = SAML2::AttributeConsumingService.new(en: "#{account.product_name}")
       acs.index = ap.id
       federated_attributes.each do |(_canvas_attribute_name, provider_attribute_config)|
         acs.requested_attributes << SAML2::RequestedAttribute.create(provider_attribute_config["attribute"])

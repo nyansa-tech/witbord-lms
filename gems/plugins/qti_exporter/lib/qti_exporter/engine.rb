@@ -28,7 +28,7 @@ module QtiExporter
         name: proc { I18n.t(:qti_name, "QTI Converter") },
         display_name: proc { I18n.t(:qti_display, "QTI") },
         author: "Instructure",
-        description: "This enables converting QTI .zip files to Canvas quiz json.",
+        description: proc { I18n.t(:qti_description, "This enables converting QTI .zip files to %{product_name} quiz json.", product_name: Account.default.product_name) },
         version: "1.0.0",
         settings_partial: "plugins/qti_converter_settings",
         select_text: proc { I18n.t(:qti_file_description, "QTI .zip file") },

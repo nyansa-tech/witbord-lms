@@ -169,13 +169,13 @@ module Canvas::Plugins::DefaultPlugins
                             })
 
     Canvas::Plugin.register "canvas_cartridge_importer", :export_system, {
-      name: -> { I18n.t "canvas_cartridge_name", "Canvas Cartridge Importer" },
-      display_name: -> { I18n.t "canvas_cartridge_display", "Canvas Common Cartridge" },
+      name: -> { I18n.t "canvas_cartridge_name", "%{product_name} Cartridge Importer", product_name: Account.default.product_name },
+      display_name: -> { I18n.t "canvas_cartridge_display", "%{product_name} Common Cartridge", product_name: Account.default.product_name },
       author: "Instructure",
       author_website: "http://www.instructure.com",
-      description: -> { I18n.t :canvas_cartridge_description, "This enables converting a canvas export to the intermediary json format to be imported" },
+      description: -> { I18n.t :canvas_cartridge_description, "This enables converting a %{product_name} export to the intermediary json format to be imported", product_name: Account.default.product_name },
       version: "1.0.0",
-      select_text: -> { I18n.t :canvas_cartridge_file_description, "Canvas Course Export Package" },
+      select_text: -> { I18n.t :canvas_cartridge_file_description, "%{product_name} Course Export Package", product_name: Account.default.product_name },
       sort_order: 1,
       settings: {
         worker: "CCWorker",
@@ -186,13 +186,13 @@ module Canvas::Plugins::DefaultPlugins
       },
     }
     Canvas::Plugin.register "course_copy_importer", :export_system, {
-      name: -> { I18n.t :course_copy_name, "Copy Canvas Course" },
+      name: -> { I18n.t :course_copy_name, "Copy %{product_name} Course", product_name: Account.default.product_name },
       display_name: -> { I18n.t :course_copy_display, "Course Copy" },
       author: "Instructure",
       author_website: "http://www.instructure.com",
-      description: -> { I18n.t :course_copy_description, "Migration plugin for copying canvas courses" },
+      description: -> { I18n.t :course_copy_description, "Migration plugin for copying %{product_name} courses", product_name: Account.default.product_name },
       version: "1.0.0",
-      select_text: -> { I18n.t :course_copy_file_description, "Copy a Canvas Course" },
+      select_text: -> { I18n.t :course_copy_file_description, "Copy a %{product_name} Course", product_name: Account.default.product_name },
       sort_order: 0,
       settings: {
         worker: "CourseCopyWorker",
@@ -323,7 +323,7 @@ module Canvas::Plugins::DefaultPlugins
                             })
     Canvas::Plugin.register("app_center", nil, {
                               name: -> { t :name, "App Center" },
-                              description: -> { t :description, "App Center for tracking/installing external tools in Canvas" },
+                              description: -> { t :description, "App Center for tracking/installing external tools in %{product_name}", product_name: Account.default.product_name },
                               settings_partial: "plugins/app_center_settings",
                               settings: {
                                 base_url: "https://www.eduappcenter.com",

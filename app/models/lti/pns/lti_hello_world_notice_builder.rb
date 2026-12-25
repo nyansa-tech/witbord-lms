@@ -35,7 +35,7 @@ module Lti
         {
           hello_world: {
             title: "Hello World!",
-            message: "Congratulations! You have successfully subscribed to LtiHelloWorldNotice in Canvas.",
+            message: "Congratulations! You have successfully subscribed to LtiHelloWorldNotice in #{Account.default.product_name}.",
           }
         }.merge(params)
       end

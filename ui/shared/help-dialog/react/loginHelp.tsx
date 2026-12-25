@@ -13,7 +13,7 @@
  * GNU Affero General Public License for more details.
  *
  * You should have received a copy of the GNU Affero General Public License
- * along with this program. If not, see <https://www.gnu.org/licenses/>.Wh
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
 import {useScope as createI18nScope} from '@canvas/i18n'
@@ -34,7 +34,7 @@ interface LoginHelpProps {
   linkText: string
 }
 
-const modalLabel = () => I18n.t('Login Help for %{canvas}', {canvas: 'Canvas LMS'})
+const modalLabel = () => I18n.t('Login Help for %{canvas}', {canvas: `${window.ENV?.PRODUCT_NAME || 'Witbord'} LMS`})
 
 const LoginHelp = ({linkText}: LoginHelpProps): JSX.Element => {
   // Initial modal state is open, because this whole thing initially

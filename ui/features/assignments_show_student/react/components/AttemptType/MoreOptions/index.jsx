@@ -236,7 +236,7 @@ function CanvasFileChooser({allowedExtensions, courseID, onFileSelect, userID}) 
     <BaseUploadTool
       renderFooter={footerContents}
       icon={<IconFolderLine size="medium" color="primary" width="24px" height="24px" />}
-      label={I18n.t('Canvas Files')}
+      label={I18n.t('%{productName} Files', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
     >
       {() => contents}
     </BaseUploadTool>

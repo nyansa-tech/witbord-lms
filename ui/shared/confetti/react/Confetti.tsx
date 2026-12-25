@@ -64,7 +64,7 @@ export default function Confetti({triggerCount}: {triggerCount?: number | null})
     document.body.addEventListener('keydown', clearConfettiOnSpaceOrEscape)
     confetti.render()
     showFlashAlert({
-      message: t('Great work! From the Canvas developers'),
+      message: t('Great work! From the %{productName} developers', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
       srOnly: true,
     })
 

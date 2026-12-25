@@ -687,9 +687,9 @@ export function TempEnrollAssign(props: Props) {
               <Text as="p" data-testid="temp-enroll-summary">
                 {I18n.t(
                   {
-                    one: 'Canvas will enroll %{recipient} as a %{role} in the selected courses of %{source} from %{start} - %{end} with an ending enrollment state of %{state}',
+                    one: `${window.ENV?.PRODUCT_NAME || 'Witbord'} will enroll %{recipient} as a %{role} in the selected courses of %{source} from %{start} - %{end} with an ending enrollment state of %{state}`,
                     other:
-                      'Canvas will enroll %{count} users as a %{role} in the selected courses of %{source} from %{start} - %{end} with an ending enrollment state of %{state}',
+                      `${window.ENV?.PRODUCT_NAME || 'Witbord'} will enroll %{count} users as a %{role} in the selected courses of %{source} from %{start} - %{end} with an ending enrollment state of %{state}`,
                   },
                   {
                     count: enrollmentProps.length,

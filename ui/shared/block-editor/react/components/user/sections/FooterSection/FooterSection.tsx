@@ -51,7 +51,7 @@ const FooterSection = ({background}: FooterSectionProps) => {
         <Element
           id={`footer-canvas-icon-${id}`}
           is={ImageBlock}
-          src="/images/block_editor/canvas_logo_white.svg"
+          src="/images/witbord/witbord-logo.svg"
           width={113}
           height={28}
         />

@@ -26,7 +26,7 @@ admin_analytics:
   display_name: Admin Analytics
   description:
     admin_analytics_description: Enables Analytics at the account-level. Admin Analytics dashboards provide
-      details on Canvas usage, Canvas course success, and student engagement.
+      details on Witbord usage, Witbord course success, and student engagement.
   after_state_change_proc: analytics_2_after_state_change_hook
   root_opt_in: true
   beta: false

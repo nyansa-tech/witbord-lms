@@ -116,8 +116,7 @@ export function QRMobileLogin(props: QRMobileLoginProps): JSX.Element {
         {display !== State.canceled && (
           <View display="block">
             {I18n.t(
-              'To log in to your Canvas account when you’re on the go, scan this QR code from any Canvas mobile app.',
-            )}
+              'To log in to your %{productName} account when you’re on the go, scan this QR code from any %{productName} mobile app.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
           </View>
         )}
         <View display="block" textAlign="center" padding="small xx-large">
@@ -254,7 +253,7 @@ export function QRMobileLogin(props: QRMobileLoginProps): JSX.Element {
               <p>
                 {I18n.t(
                   'Sharing a QR code can give others immediate access to your account through the %{canvas} mobile applications.',
-                  {canvas: 'Canvas'},
+                  {canvas: `${window.ENV?.PRODUCT_NAME || 'Witbord'}`},
                 )}
               </p>
               <p>

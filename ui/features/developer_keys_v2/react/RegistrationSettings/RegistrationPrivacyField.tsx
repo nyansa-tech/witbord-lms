@@ -33,7 +33,7 @@ type LtiPiiField = 'id' | 'name' | 'given_name' | 'family_name' | 'lis_claim' | 
 
 const i18nLtiPiiField = (field: LtiPiiField): string =>
   ({
-    id: I18n.t('Canvas ID'),
+    id: I18n.t('%{productName} ID', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
     name: I18n.t('Name'),
     given_name: I18n.t('First Name'),
     family_name: I18n.t('Last Name'),

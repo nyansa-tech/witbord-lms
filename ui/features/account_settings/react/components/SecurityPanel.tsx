@@ -325,17 +325,17 @@ export function SecurityPanel({
   return (
     <div>
       <Heading margin="small 0" level="h3" as="h2" border="bottom">
-        {I18n.t('Canvas Content Security Policy')}
+        {I18n.t('%{productName} Content Security Policy', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
       </Heading>
       <View as="div" margin="small 0">
         <Text as="p">
           {I18n.t(
             `The Content Security Policy allows you to restrict custom
-             JavaScript that runs in your instance of Canvas. You can manually add
+             JavaScript that runs in your instance of %{productName}. You can manually add
              up to %{max_domains} allowed domains. Wild cards are recommended
-             (e.g. *.instructure.com). Canvas and Instructure domains are included
+             (e.g. *.instructure.com). %{productName} and Instructure domains are included
              automatically and do not count against your %{max_domains} domain limit.`,
-            {
+            {productName: window.ENV?.PRODUCT_NAME || 'Witbord', 
               max_domains: maxDomains,
             },
           )}

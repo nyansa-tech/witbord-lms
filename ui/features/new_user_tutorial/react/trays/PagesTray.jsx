@@ -51,11 +51,11 @@ const PagesTray = () => (
       },
     ]}
   >
-    {I18n.t(`Pages let you create interactive content directly in Canvas,
+    {I18n.t(`Pages let you create interactive content directly in %{productName},
       whether it's a weekly update, a collaborative course wiki, or a
       list of educational resources. Pages can include text, multimedia,
       and links to files and other course content or pages. You can also
-      allow students to contribute to specific pages in the course.`)}
+      allow students to contribute to specific pages in the course.`, {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
   </TutorialTrayContent>
 )
 

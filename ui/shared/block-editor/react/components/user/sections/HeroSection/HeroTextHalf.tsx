@@ -48,7 +48,7 @@ const HeroTextHalf = ({
     <Container className="hero-section__text" id={id}>
       <Element id={`${id}__no-section`} is={NoSections} canvas={true} className="text-half__inner">
         <ImageBlock
-          src="/images/block_editor/canvas_logo_black.svg"
+          src="/images/witbord/witbord-logo.svg"
           width={113}
           height={28}
           // @ts-expect-error

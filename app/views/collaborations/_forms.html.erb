@@ -74,8 +74,8 @@
   </div>
   <div id="collaborate_authorize_google_docs" class="collaboration_authorization" style="display: none;">
     <% if !@user_has_google_drive %>
-      <%= t '#instructions.authorize_google_drive', "Before you can collaborate on documents, you need to authorize Canvas
-              to access your Google Drive account:" %>
+      <%= t '#instructions.authorize_google_drive', "Before you can collaborate on documents, you need to authorize %{product_name}
+              to access your Google Drive account:", product_name: product_name %>
       <div class="button-container">
         <a class="btn button-default-action" href="<%= oauth_url(:service => :google_drive, :return_to => (request.url + "#add_collaboration")) %>"><%= t '#buttons.authorize_google_drive', "Authorize Google Drive Access" %></a>
         <button type="button" class="btn button-secondary cancel_button"><%= t '#buttons.cancel', "Cancel" %></button>
@@ -92,9 +92,9 @@
 <% end %>
 <div id="delete_collaboration_dialog" style="display: none;">
   <%= t 'messages.delete_google_doc_as_well', "This collaboration is being stored as a Google Doc.  Did you want to delete it just
-  from Canvas, or remove it from Google Docs as well?" %>
+  from %{product_name}, or remove it from Google Docs as well?", product_name: product_name %>
   <div style="margin-top: 15px;">
-  <button type="button" class="btn delete_button"><%= mt 'buttons.delete_from_canvas', "Just Delete  \nfrom Canvas" %></button>
+  <button type="button" class="btn delete_button"><%= mt 'buttons.delete_from_canvas', "Just Delete  \nfrom %{product_name}", product_name: product_name %></button>
   <button type="button" class="btn delete_button delete_document_button"><%= mt 'buttons.delete_from_google_docs', "Also Delete From  \nGoogle Docs" %></button>
   </div>
 </div>

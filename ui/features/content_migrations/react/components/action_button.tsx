@@ -194,7 +194,7 @@ const MigrationIssuesModal = ({
           <Flex.Item>{content}</Flex.Item>
           {ENV.FEATURES.course_navigation_and_feature_options_permissions && issues && (
             <Flex.Item>
-              <Text>{I18n.t('Please contact your Canvas Administrator for further details.')}</Text>
+              <Text>{I18n.t('Please contact your %{productName} Administrator for further details.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}</Text>
             </Flex.Item>
           )}
         </Flex>

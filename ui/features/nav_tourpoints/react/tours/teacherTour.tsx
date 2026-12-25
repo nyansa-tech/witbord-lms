@@ -140,7 +140,7 @@ export default [
           </Link>
         </Text>
         <iframe
-          title={I18n.t('Canvas Notifications Tutorial Video')}
+          title={I18n.t('%{productName} Notifications Tutorial Video', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
           src="https://embed.app.guidde.com/playbooks/gXwHu7sZCQN5kgKQkRTXWR"
           width="100%"
           height="277px"
@@ -170,11 +170,11 @@ export default [
             target="_blank"
             rel="noopener noreferrer"
           >
-            {I18n.t('Set up your Canvas course in 30 minutes or less.')}
+            {I18n.t('Set up your %{productName} course in 30 minutes or less.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
           </Link>
         </Text>
         <iframe
-          title={I18n.t('Canvas Course Tutorial Video')}
+          title={I18n.t('%{productName} Course Tutorial Video', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
           src="https://embed.app.guidde.com/playbooks/p7Lm8jQBu8Qty9zuuwLWH2"
           width="100%"
           height="277px"

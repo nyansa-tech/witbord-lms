@@ -40,13 +40,13 @@ const CanvasCourseCriteria: React.FC = () => {
           module.render(mountRef.current)
           setLoading(false)
         } else {
-          const renderError = new Error('Canvas Criteria module does not have a render function')
+          const renderError = new Error(`${window.ENV?.PRODUCT_NAME || 'Witbord'} Criteria module does not have a render function`)
           console.error(renderError)
           setError(renderError)
           setLoading(false)
         }
       } catch (loadError) {
-        console.error('Failed to load Canvas Criteria remote module:', loadError)
+        console.error(`Failed to load ${window.ENV?.PRODUCT_NAME || 'Witbord'} Criteria remote module:`, loadError)
         setError(loadError as Error)
         setLoading(false)
       }
@@ -62,10 +62,9 @@ const CanvasCourseCriteria: React.FC = () => {
         onReportError={reportError}
         translations={canvasErrorPageTranslations}
         errorMessage={I18n.t(
-          'We were unable to load Canvas Criteria. Please try refreshing the page.',
-        )}
-        errorSubject={I18n.t('Canvas Criteria loading error')}
-        errorCategory={I18n.t('Canvas Criteria Error Page')}
+          'We were unable to load %{productName} Criteria. Please try refreshing the page.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
+        errorSubject={I18n.t('%{productName} Criteria loading error', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
+        errorCategory={I18n.t('%{productName} Criteria Error Page', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
       />
     )
   }
@@ -74,7 +73,7 @@ const CanvasCourseCriteria: React.FC = () => {
     <>
       {loading && (
         <div style={{display: 'flex', justifyContent: 'center', padding: '2rem'}}>
-          <Spinner size="large" renderTitle={I18n.t('Loading Canvas Criteria')} />
+          <Spinner size="large" renderTitle={I18n.t('Loading %{productName} Criteria', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})} />
         </div>
       )}
       <div ref={mountRef} style={{display: loading ? 'none' : 'block'}} />

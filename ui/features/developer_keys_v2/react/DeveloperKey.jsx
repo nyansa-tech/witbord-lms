@@ -197,11 +197,11 @@ class DeveloperKey extends React.Component {
                   renderIcon={<IconExternalLinkLine />}
                   target="_blank"
                   href={`/accounts/${this.props.ctx.params.contextId}/apps/manage/${developerKey.lti_registration_id}`}
-                  screenReaderLabel={I18n.t('View LTI key %{name} in Canvas Apps', {
+                  screenReaderLabel={I18n.t('View LTI key %{name} in %{productName} Apps', {productName: window.ENV?.PRODUCT_NAME || 'Witbord', 
                     name: developerKey.name,
                   })}
                 >
-                  {I18n.t('View in Canvas Apps')}
+                  {I18n.t('View in %{productName} Apps', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
                 </Link>
               </div>
             )}

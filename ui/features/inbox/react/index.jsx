@@ -57,7 +57,7 @@ export const CanvasInboxApp = () => {
             imageUrl={errorShipUrl}
             onReportError={reportError}
             translations={canvasErrorPageTranslations}
-            errorCategory="Canvas Inbox Error Page"
+            errorCategory={`${window.ENV?.PRODUCT_NAME || 'Witbord'} Inbox Error Page`}
           />
         }
       >

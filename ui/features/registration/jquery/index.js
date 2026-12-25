@@ -52,7 +52,7 @@ $('#registration_video a').click(
         "' webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe></div>",
     ).dialog({
       width: 800,
-      title: I18n.t('Canvas Introduction Video'),
+      title: I18n.t('%{productName} Introduction Video', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
       modal: true,
       resizable: false,
       close() {

@@ -53,7 +53,7 @@ class Account::HelpLinks
       {
         available_to: %w[user student teacher admin observer unenrolled],
         text: -> { I18n.t("#help_dialog.report_problem", "Report a Problem") },
-        subtext: -> { I18n.t("#help_dialog.report_problem_sub", "If Canvas misbehaves, tell us about it.") },
+        subtext: -> { I18n.t("#help_dialog.report_problem_sub", "If %{product_name} misbehaves, tell us about it.", product_name: @account.product_name) },
         url: "#create_ticket",
         type: "default",
         id: :report_a_problem,

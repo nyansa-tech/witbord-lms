@@ -182,19 +182,19 @@ const LDAPSettingsTest = ({accountId, ldapIps}: LDAPSettingsTestProps) => {
               {connectionTestStatus === TestStatus.FAILED && (
                 <LDAPTroubleshootInfo
                   info={{
-                    title: I18n.t("Canvas can't connect to your LDAP server"),
+                    title: I18n.t("%{productName} can't connect to your LDAP server", {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
                     description: I18n.t(
                       'The connection either timed out or was refused. Things to consider:',
                     ),
                     hints: [
-                      I18n.t('Canvas is connecting to %{ips}', {
+                      I18n.t('%{productName} is connecting to %{ips}', {productName: window.ENV?.PRODUCT_NAME || 'Witbord', 
                         ips: ldapIps || '<no IP found>',
                       }),
                       I18n.t(
                         'This was only a connection test. SSL certificates were not validated.',
                       ),
                       I18n.t(
-                        'Check your firewall settings. Are all Canvas IP address allowed to access your server?',
+                        `Check your firewall settings. Are all ${window.ENV?.PRODUCT_NAME || 'Witbord'} IP address allowed to access your server?`,
                       ),
                     ],
                   }}
@@ -207,7 +207,7 @@ const LDAPSettingsTest = ({accountId, ldapIps}: LDAPSettingsTestProps) => {
               {bindTestStatus === TestStatus.FAILED && (
                 <LDAPTroubleshootInfo
                   info={{
-                    title: I18n.t("Canvas can't bind (login) to your LDAP server"),
+                    title: I18n.t("%{productName} can't bind (login) to your LDAP server", {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
                     description: I18n.t(
                       'Your LDAP server rejected the bind attempt. Things to consider:',
                     ),
@@ -216,7 +216,7 @@ const LDAPSettingsTest = ({accountId, ldapIps}: LDAPSettingsTestProps) => {
                         "Verify the provided filter string (i.e. '(sAMAccountName={{login}})').",
                       ),
                       I18n.t(
-                        "Does the username require more scoping information? (i.e. 'cn=Canvas,ou=people,dc=example,dc=com').",
+                        `Does the username require more scoping information? (i.e. 'cn=${window.ENV?.PRODUCT_NAME || 'Witbord'},ou=people,dc=example,dc=com').`,
                       ),
                     ],
                   }}
@@ -231,7 +231,7 @@ const LDAPSettingsTest = ({accountId, ldapIps}: LDAPSettingsTestProps) => {
                   {
                     <LDAPTroubleshootInfo
                       info={{
-                        title: I18n.t("Canvas can't search your LDAP instance"),
+                        title: I18n.t("%{productName} can't search your LDAP instance", {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
                         description: I18n.t(
                           'The search either failed or returned 0 results. Things to consider:',
                         ),

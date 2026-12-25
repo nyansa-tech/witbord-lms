@@ -3493,7 +3493,7 @@ EG = {
 
     const canvadocMessage = I18n.t(
       'canvadoc_expiring',
-      'Your Canvas DocViewer session is expiring soon.  Please ' +
+      `Your ${window.ENV?.PRODUCT_NAME || 'Witbord'} DocViewer session is expiring soon.  Please ` +
         'reload the window to avoid losing any work.',
     )
 

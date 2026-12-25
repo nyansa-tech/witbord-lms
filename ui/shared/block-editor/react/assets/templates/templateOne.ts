@@ -520,7 +520,7 @@ export const templateOne = {
       variant: 'default',
       constraint: 'cover',
       id: 'hero-section__footer-canvas-icon',
-      src: '/images/block_editor/canvas_logo_white.svg',
+      src: '/images/witbord/witbord-logo.svg',
       width: 113,
       height: 28,
     },

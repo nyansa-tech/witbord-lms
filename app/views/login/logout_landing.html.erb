@@ -34,7 +34,7 @@
             <%= t 'Logged Out' %>
           </h1>
           <p class="ic-Login__text">
-            <%= t 'You are logged out of Canvas.' %>
+            <%= t 'You are logged out of %{product_name}.' , product_name: product_name %>
           </p>
           <div class="ic-Login__actions">
             <%= link_to(t("Click here to log in again"), login_url, :class => "ic-Login__link") %>

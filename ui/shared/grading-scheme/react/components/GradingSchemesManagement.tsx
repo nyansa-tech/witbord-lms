@@ -592,11 +592,11 @@ export const GradingSchemesManagement = ({
                 margin="medium 0"
                 themeOverride={{h2FontWeight: 700, lineHeight: 1.05}}
               >
-                {t('Canvas Default')}
+                {t('%{productName} Default', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
               </Heading>
               <GradingSchemeTable
                 gradingSchemeCards={[{editing: false, gradingScheme: defaultGradingScheme}]}
-                caption={t('Canvas Default Grading Scheme')}
+                caption={t('%{productName} Default Grading Scheme', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
                 editGradingScheme={editGradingScheme}
                 openGradingScheme={openGradingScheme}
                 viewUsedLocations={viewUsedLocations}

@@ -58,7 +58,7 @@ const WebcamAccessRequired = () => (
     </Flex.Item>
     <Flex.Item>
       <View as="div" textAlign="center">
-        <Text weight="bold">{I18n.t('Canvas needs access to your camera.')}</Text>
+        <Text weight="bold">{I18n.t('%{productName} needs access to your camera.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}</Text>
         <br />
         {I18n.t('You can provide this access in your browser settings.')}
       </View>

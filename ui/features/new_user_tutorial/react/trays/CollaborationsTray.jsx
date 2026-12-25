@@ -50,10 +50,10 @@ const CollaborationsTray = () => (
       },
     ]}
   >
-    {I18n.t(`Canvas helps you leverage collaborative technology so multiple
+    {I18n.t(`%{productName} helps you leverage collaborative technology so multiple
       users can work together on the same document at the same time. Create
       collaborative documents that are saved in real time—a change made by
-      any user will be visible to everyone immediately.`)}
+      any user will be visible to everyone immediately.`, {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
   </TutorialTrayContent>
 )
 

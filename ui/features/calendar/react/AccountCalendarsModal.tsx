@@ -281,7 +281,7 @@ const AccountCalendarsModal = ({
         </Modal.Header>
         <Modal.Body padding="none">
           <View as="div" margin="small medium">
-            {I18n.t('Choose additional calendars to add to your Canvas calendar.')}
+            {I18n.t('Choose additional calendars to add to your %{productName} calendar.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
           </View>
           <View as="div" margin="small medium medium" maxHeight={modalHeight}>
             <TextInput

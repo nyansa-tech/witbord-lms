@@ -28,11 +28,11 @@
 <% unless params[:previewing_from_themeeditor] || !session.has_key?(:brand_config) %>
   <div role="alert" class="ic-flash-static ic-flash-info ic-flash--Theme-Editor">
     <% if params[:editing_brand_config] %>
-      <%= t("You're editing your Canvas Theme! The changes have not been applied yet.") %>
+      <%= t("You're editing your %{product_name} Theme! The changes have not been applied yet.", product_name: product_name) %>
     <% else %>
       <% current_account = ::Context.get_account(@context) || @domain_root_account %>
-      <%= t("You're editing your Canvas Theme! Apply or cancel changes from within the *Theme Editor*.",
-            wrapper: link_to('\1', account_theme_editor_path(current_account), target: "_top")) %>
+      <%= t("You're editing your %{product_name} Theme! Apply or cancel changes from within the *Theme Editor*.",
+            wrapper: link_to('\1', account_theme_editor_path(current_account), target: "_top"), product_name: product_name) %>
       <% if current_account.settings[:sub_account_includes] %>
         <br />
         <%= t "Note: sub-account themes are not active during this preview. " %>

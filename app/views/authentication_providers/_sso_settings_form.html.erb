@@ -45,7 +45,7 @@
                            'aria-describedby' => 'change_password_url_description' %>
           <div class="ic-Form-help-text" id="change_password_url_description">
             <%= t(:change_password_url_help,
-                  "Leave blank for default Canvas behavior") %>
+                  "Leave blank for default #{product_name} behavior") %>
           </div>
         </div>
 
@@ -59,8 +59,8 @@
           <div class="ic-Form-help-text" id="auth_discovery_url_description">
             <%= t(<<~TEXT)
               Enter an external URL where users can choose how to log in.
-              This page should direct users to a specific Canvas authentication provider (e.g., /login/saml/3).
-              If left blank, Canvas defaults to your first listed authentication method.
+              This page should direct users to a specific #{product_name} authentication provider (e.g., /login/saml/3).
+              If left blank, #{product_name} defaults to your first listed authentication method.
             TEXT
             %>
             <% if @account.discovery_page_allowed? %>
@@ -78,7 +78,7 @@
             <div id="discovery-page-root"></div>
             <div class="ic-Form-help-text">
               <%= t(<<~TEXT)
-                Configure a native Canvas discovery page.
+                Configure a native #{product_name} discovery page.
                 When enabled, this page displays instead of the Discovery URL or the first listed authentication method.
                 You can configure this page before enabling it, and turning it on will not delete the Discovery URL saved above.
                 This page automatically inherits your Login page branding from the Theme Editor.
@@ -100,7 +100,7 @@
             <div class="ic-Form-help-text" id="unknown_user_url_description">
               <%= t(:unknown_user_url_description,
                     "The url to redirect to when an authenticated user is not "\
-                    "found in Canvas.") %>
+                    "found in #{product_name}.") %>
             </div>
           </div>
         <% end %>

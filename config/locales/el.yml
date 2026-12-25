@@ -154,7 +154,7 @@ el:
   _b4455c8b: "%"
   a_calculation_value_is_not_used_with_this_calculat_b1e854b4: "Μια τιμή υπολογισμού δεν χρησιμοποιείται με αυτή την μέθοδο υπολογιστμού"
   a_file_named_itemname_already_exists_in_this_folde_b0dc7185: "Ένα αρχείο που ονομάζεται %{itemName} υπάρχει ήδη στο φάκελο αυτό."
-  a_full_size_logo_that_appears_in_the_right_sidebar_18873685: "Λογότυπο πλήρους μεγέθους που εμφανίζεται στη δεξιά πλευρική μπάρα της εργαλειοθήκης του Canvas. Το ιδανικό μέγεθος είναι 360 x 140 pixel.Αποδεκτοί τύποι αρχείων: svg, png, jpeg, gif"
+  a_full_size_logo_that_appears_in_the_right_sidebar_18873685: "Λογότυπο πλήρους μεγέθους που εμφανίζεται στη δεξιά πλευρική μπάρα της εργαλειοθήκης του Witbord. Το ιδανικό μέγεθος είναι 360 x 140 pixel.Αποδεκτοί τύποι αρχείων: svg, png, jpeg, gif"
   a_handy_key_value_dump_of_a_host_of_interesting_en_d0518dfe: "Αποτύπωση της εύχρηστης μορφής κλειδί/τιμή διακομιστή με ενδιαφέρουσες πληροφορίες περιβάλλοντος για τον χρήστη που αναφέρει το σφάλμα"
   a_locked_item_named_name_already_exists_in_this_lo_ab03ee39: "Ένα κλειδωμένο στοιχείο με το όνομα \"%{name}\"  υπάρχει ήδη σε αυτήν την τοποθεσία. Παρακαλώ, καταχωρίστε ένα νέο όνομα."
   a_message_is_required_129e1814: "Απατείται ένα μήνυμα"
@@ -186,7 +186,7 @@ el:
   access_report_80d28095: "Αναφορά Πρόσβασης"
   access_token_3be22221: "Διακριτικό Πρόσβασης/Access Token"
   access_token_details_495d989: "Λεπτομέρεις των Access Tokens"
-  access_tokens_can_be_used_to_allow_other_applicati_16c4a3ab: "Τα Διακριτικά Πρόσβασης/Access Tokens μπορούν να χρησιμοποιηθούν για να επιτρέψουν άλλες εφαρμογές να συνθέσουν κλήσεις τύπου API εκ μέρους σας. Μπορείτε, επίσης, να δημιουργήσετε διακριτικά πρόσβασης/Access Tokes και να *χρησιμοποιήσετε το Ανοιχτό API του Canvas* ώστε να υλοποιήσετε τις δικές σας ενσωματώσεις/συνδέσεις με το Canvas. "
+  access_tokens_can_be_used_to_allow_other_applicati_16c4a3ab: "Τα Διακριτικά Πρόσβασης/Access Tokens μπορούν να χρησιμοποιηθούν για να επιτρέψουν άλλες εφαρμογές να συνθέσουν κλήσεις τύπου API εκ μέρους σας. Μπορείτε, επίσης, να δημιουργήσετε διακριτικά πρόσβασης/Access Tokes και να *χρησιμοποιήσετε το Ανοιχτό API του Witbord* ώστε να υλοποιήσετε τις δικές σας ενσωματώσεις/συνδέσεις με το Witbord. "
   accordion_section_1_7888782d: "Τμήμα Ακορντεόν 1"
   accordion_section_2_e1812997: "Τμήμα Ακορντεόν 2"
   accordion_section_3_96861901: "Τμήμα Ακορντεόν 3"
@@ -197,8 +197,8 @@ el:
     errors: 
       invalid_discovery_url: "Το discovery URL δεν είναι έγκυρο"
     feedback_coach: "Ρωτήστε την Κοινότητα"
-    feedback_coach_sub: "Λάβετε βοήθεια απο έναν ειδικό στο Canvas"
-    feedback_feature_request_sub: "Έχετε μια ιδέα για την βελτίωση του Canvas;"
+    feedback_coach_sub: "Λάβετε βοήθεια απο έναν ειδικό στο Witbord"
+    feedback_feature_request_sub: "Έχετε μια ιδέα για την βελτίωση του Witbord;"
     manually_created_courses: "Μαθήματα που δημιουργήθηκαν με μηχανικό τρόπο"
     root_account_cant_have_sis_id: "τα SIS IDs δεν μπορούν  να ρυθμιστούν για λογαριασμούς ρίζας -root-"
     sis_id_in_use: "To SIS ID \"%{sis_id}\" χρησιμοποιείται ήδη"
@@ -245,7 +245,7 @@ el:
     index: 
       delete_auth_confirmation: "Είσαστε σίγουροι; Οι χρήστες πιθανόν να μην μπορούν να συνδεθούν αν αυτό αφαιρεθεί."
       delete_auth_link: "Αφαίρεση της Αυθεντικοποίησης"
-      ip_address_list_description: "Εάν χρησιμοποιείτε μια υπηρεσία αυθεντικοποίησης που απαιτεί τον διακομιστή του Canvas να επικοινωνήσει με τον δικό σας διακομιστή απευθείας, πχ τον LDAP, θα πρέπει να βεβαιωθείτε πως ο δικός σας διακομιστής μπορεί να δεχτεί συνδέσεις απο αυτές τις IP διευθύνσεις:"
+      ip_address_list_description: "Εάν χρησιμοποιείτε μια υπηρεσία αυθεντικοποίησης που απαιτεί τον διακομιστή του Witbord να επικοινωνήσει με τον δικό σας διακομιστή απευθείας, πχ τον LDAP, θα πρέπει να βεβαιωθείτε πως ο δικός σας διακομιστής μπορεί να δεχτεί συνδέσεις απο αυτές τις IP διευθύνσεις:"
       no_auth_type_description: "Αυτός ο λογαριασμός δεν είναι ενσωματωμένος με κάποιο πάροχο ταυτότητας αυτήν την στιγμή"
       page_title: "Ρυθμίσεις αυθεντικοποίησης"
       profile_page_link_example: "Για παράδειγμα, εδώ είναι η σελίδα του προφίλ σας:  [%{friendlyname}](%{url})"
@@ -254,8 +254,8 @@ el:
       test_ldap_link: "Δοκιμή LDAP Αυθεντικοποίησης"
     ldap_fields: 
       auth_filter_description: "Χρησιμοποιήστε *%{placeholder}* σαν ετικέτα αντικατάστασης για το όνομα χρήστη που έχει καταχωριθεί απο τον ίδιο χρήστη. Για παράδειγμα: *(sAMAccountName=%{placeholder})*"
-      identifer_format_description: "To LDAP πεδίο που θα χρησιμοποιηθεί για την εύρεση της ονόματος σύνδεσης του Canvas. Αφήστε το κενό για να χρησιμοποιηθεί το όνομα χρήστη που έχει καταχωριθεί απο τον καθαυτόν χρήστη"
-      ldap_timeout_failure_help2: "Εαν το Canvas διακόπτει την σύνδεση με τον LDAP διακομιστή λόγω χρονοκαθυστέρησης, θα εμποδίσει περαιτέρω προσπάθειες για σύνδεση με τον LDAP διακομιστή για %{time}. Ο LDAP διακομιστής σας χρονοκαθυστέρησε την τελευταία φορά στις %{timestamp}."
+      identifer_format_description: "To LDAP πεδίο που θα χρησιμοποιηθεί για την εύρεση της ονόματος σύνδεσης του Witbord. Αφήστε το κενό για να χρησιμοποιηθεί το όνομα χρήστη που έχει καταχωριθεί απο τον καθαυτόν χρήστη"
+      ldap_timeout_failure_help2: "Εαν το Witbord διακόπτει την σύνδεση με τον LDAP διακομιστή λόγω χρονοκαθυστέρησης, θα εμποδίσει περαιτέρω προσπάθειες για σύνδεση με τον LDAP διακομιστή για %{time}. Ο LDAP διακομιστής σας χρονοκαθυστέρησε την τελευταία φορά στις %{timestamp}."
     ldap_settings_test: 
       labels: 
         pass: "Κωδικός πρόσβασης"
@@ -263,14 +263,14 @@ el:
       ldap_test_login_button: "Δοκιμή εισόδου στο σύστημα"
       test_ldap_bind_help_body: "O LDAP διακομιστής σας απέρριψε την προσπάθεια σύνδεσης. Θέματα που μπορείτε να εξετάσετε:"
       test_ldap_bind_help_fixes_1: "Επιβεβαιώστε το αλφαριθμητικό φίλτρου που παρείχατε  (π.χ. '(sAMAccountName={{login}})')."
-      test_ldap_bind_help_fixes_2: "Πρέπει να υπάρξει για το όνομα χρήστη περισσότερη πληροφορία για οριοθέτηση; (π.χ. 'cn=Canvas,ou=people,dc=example,dc=com'). "
-      test_ldap_bind_help_header: "To Canvas δεν μπορεί να συνδεθεί (login) στον LDAP διακομιστή σας"
+      test_ldap_bind_help_fixes_2: "Πρέπει να υπάρξει για το όνομα χρήστη περισσότερη πληροφορία για οριοθέτηση; (π.χ. 'cn=Witbord,ou=people,dc=example,dc=com'). "
+      test_ldap_bind_help_header: "To Witbord δεν μπορεί να συνδεθεί (login) στον LDAP διακομιστή σας"
       test_ldap_bind_label: "Έλεγχος συνδεσιμότητας με τον LPAP διακομιστή"
       test_ldap_connection_help_body: "Η σύνδεση είτε υπέρβει το χρονικό της όριο είτε απορρίφτηκε. Θέματα που μπορείτε να εξετάσετε:"
-      test_ldap_connection_help_fixes_1: "Το Canvas συνδέεται στο %{ips}"
+      test_ldap_connection_help_fixes_1: "Το Witbord συνδέεται στο %{ips}"
       test_ldap_connection_help_fixes_2: "Αυτός ήταν μόνο ένας έλεγχος σύνδεσης. Τα πιστοποιητικά SSL δεν είναι επικυρωμένα."
-      test_ldap_connection_help_fixes_3: "Ελέγξτε τις ρυθμίσεις του τείχους προστασίας σας. Επιτρέπεται σε όλες τις διευθύνσεις IP του Canvas να έχουν πρόσβαση στο διακομιστή σας;"
-      test_ldap_connection_help_header: "To Canvas δεν μπορεί να συνδεθεί στο LDAP διακομιστή σας."
+      test_ldap_connection_help_fixes_3: "Ελέγξτε τις ρυθμίσεις του τείχους προστασίας σας. Επιτρέπεται σε όλες τις διευθύνσεις IP του Witbord να έχουν πρόσβαση στο διακομιστή σας;"
+      test_ldap_connection_help_header: "To Witbord δεν μπορεί να συνδεθεί στο LDAP διακομιστή σας."
       test_ldap_connection_label: "'Ελεγχος σύνδεσης..."
       test_ldap_dialog_close: Κλείσιμο
       test_ldap_dialog_page_title: "Γίνεται έλεγχος των LDAP ρυθμίσεων σας"
@@ -281,7 +281,7 @@ el:
       test_ldap_search_help_fixes_1: "Επιβεβαιώστε το αλφαριθμητικό φίλτρου που παρείχατε  (π.χ. '(sAMAccountName={{login}})')."
       test_ldap_search_help_fixes_2: "Επιβεβαιώστε τη βάση αναζήτησης που παρείχατε (π.χ. 'ou=people,dc=example,dc=com')."
       test_ldap_search_help_fixes_3: "Επιβεβαιώστε ότι το αντικείμενο χρήστη LDAP έχει προνόμια αναζήτησης για την παρεχόμενη βάση αναζήτησης."
-      test_ldap_search_help_header: "Το Canvas δεν μπορεί να ερευνήσει την LPAP σύνδεσή σας"
+      test_ldap_search_help_header: "Το Witbord δεν μπορεί να ερευνήσει την LPAP σύνδεσή σας"
       test_ldap_search_label: "Έλεγχος αναζήτησης LDAP..."
     linkedin_fields: 
       description: |-
@@ -303,7 +303,7 @@ el:
       auth_request_to_idp: "AuthnRequest που στάλθηκε στο ldP"
       auth_response_from_idp: "AuthnResponse απο το ldP"
       labels: 
-        canvas_login_fail_message: "Μήνυμα απο το Canvas σχετικά με την αποτυχία σύνδεσης"
+        canvas_login_fail_message: "Μήνυμα απο το Witbord σχετικά με την αποτυχία σύνδεσης"
         fingerprint_from_idp: "IdP ψηφιακό πιστοποιητιό αποτύπωμα"
         idp_in_response_to: "IdP inResponseTo"
         idp_login_destination: "IdP LoginResponse κατεύθυνση"
@@ -314,10 +314,10 @@ el:
         idp_response_encoded: "IdP LoginResponse encoded"
         idp_response_xml_decrypted: "IdP LoginResponse Decrypted"
         idp_response_xml_encrypted: "IdP LoginResponse Encrypted"
-        is_valid_login_response: "το Canvas πιστεύει πως η απάντηση είναι έγκυρη"
+        is_valid_login_response: "το Witbord πιστεύει πως η απάντηση είναι έγκυρη"
         logged_in_user_id: "Το id χρήστη που έχει συνδεθεί"
         login_response_validation_error: "Λάθος στην Επικύρωση"
-        login_to_canvas_success: "Ο χρήστης συνδέθηκε επιτυχώς στο Canvas"
+        login_to_canvas_success: "Ο χρήστης συνδέθηκε επιτυχώς στο Witbord"
         logout_request_id: "Logout request id"
         logout_to_idp_url: "LogoutRequest encoded URL"
         logout_to_idp_xml: "Το XML LogoutRequest που στάλθηκε στο ldP"
@@ -328,10 +328,10 @@ el:
       logout_request_to_idp: "LogoutRequest που στάλθηκε στο IdP"
       logout_response_from_idp: "LogoutResponse απο το IdP"
     sso_settings_form: 
-      change_password_url_help: "Αφήστε το κενό για βασική συμπεριφορά του Canvas"
-      discovery_url_description: "<mrk mid=\"3545\" mtype=\"seg\">Αν έχει οριστεί διεύθυνση εντοπισμού URL, το Canvas θα παραπέμπει όλους τους χρήστες σε αυτό το URL όταν θα πρέπει να επαληθευτούν.</mrk> <mrk mid=\"3546\" mtype=\"seg\">Αυτή η σελίδα θα πρέπει στη συνέχεια να βοηθήσει τον χρήστη να καταλάβει πού πρέπει να πάει για να συνδεθεί. Αν δεν έχει οριστεί διεύθυνση εντοπισμού URL, η πρώτη ρύθμιση θα χρησιμοποιηθεί για να προσπαθήσει να επαληθεύσει τον χρήστη.</mrk>"
+      change_password_url_help: "Αφήστε το κενό για βασική συμπεριφορά του Witbord"
+      discovery_url_description: "<mrk mid=\"3545\" mtype=\"seg\">Αν έχει οριστεί διεύθυνση εντοπισμού URL, το Witbord θα παραπέμπει όλους τους χρήστες σε αυτό το URL όταν θα πρέπει να επαληθευτούν.</mrk> <mrk mid=\"3546\" mtype=\"seg\">Αυτή η σελίδα θα πρέπει στη συνέχεια να βοηθήσει τον χρήστη να καταλάβει πού πρέπει να πάει για να συνδεθεί. Αν δεν έχει οριστεί διεύθυνση εντοπισμού URL, η πρώτη ρύθμιση θα χρησιμοποιηθεί για να προσπαθήσει να επαληθεύσει τον χρήστη.</mrk>"
       login_handle_name_description: "Η ετικέτα που χρησιμοποιείται για μοναδικά αναγνωριστικά εισόδου. Παραδείγματα: Σύνδεση, Όνομα χρήστη, Αριθμός ταυτότητας Σπουδαστή/ιας κτλ"
-      unknown_user_url_description: "Το url στο οποίο θα γίνει ανακατεύθυνση όταν ένας αυθεντικοποιημένος χρήστης δεν βρεθεί στο Canvas"
+      unknown_user_url_description: "Το url στο οποίο θα γίνει ανακατεύθυνση όταν ένας αυθεντικοποιημένος χρήστης δεν βρεθεί στο Witbord"
   account_course_and_user_search_22bf297a: "Μάθημα Λογαριασμού και Εύρεση Χρήστη"
   account_domain_78f43049: "Τομέας Λογαριασμού"
   account_groups_2f301732: "Ομάδες Λογαριασμού"
@@ -961,7 +961,7 @@ el:
       account_reports: 
         sis_export: 
           description: 
-            text: "Αυτή η αναφορά θα εξαγάγει όλες τις απαραίτητες πληροφορίες που σχετίζονται με την παροχή του Canvas στις αντίστοιχες κατηγορίες του."
+            text: "Αυτή η αναφορά θα εξαγάγει όλες τις απαραίτητες πληροφορίες που σχετίζονται με την παροχή του Witbord στις αντίστοιχες κατηγορίες του."
     provisioning_csv_parameters: 
       account_reports: 
         default: 
@@ -1039,11 +1039,11 @@ el:
     settings: 
       about_google_docs: |-
           Οι Προεπισκοπήσεις των Google Doc επιτρέπουν στους χρήστες να προβάλουν τα έγγραφα
-          μέσα από το Canvas, αντί να τα κατεβάζουν και
+          μέσα από το Witbord, αντί να τα κατεβάζουν και
           να ανοίγουν το αντίστοιχο πρόγραμμα (π.χ. Word ή Excel).
           
           Οι Προεπισκοπήσεις των Google Doc  μπορούν ακόμη να υποστηρίξουν τύπους αρχείων
-          που δεν υποστηρίζει το εργαλείο προεπισκόπησης εγγράφων του Canvas.
+          που δεν υποστηρίζει το εργαλείο προεπισκόπησης εγγράφων του Witbord.
           
           Χρησιμοποιώντας αυτή την υπηρεσία,
           αναγνωρίζετε ότι έχετε διαβάσει και συμφωνείτε με τους
@@ -1073,7 +1073,7 @@ el:
       default_language_description: |-
           Αυτή η ενέργεια θα παρακάμψει όλες τις ρυθμίσεις του περιηγητή/λειτουργικού συστήματος.
           Οι προτιμώμενες γλώσσες μπορούν να ξαναρυθμιστούν σε επίπεδο μαθήματος/χρήστη.
-      email_notification_from_description: "Αυτή η ρύθμιση επιτρέπει στον Διαχειριστή να ορίζει σήμανση ή ετικέτα στο κείμενο στη θέση «Από» για όλες τις ειδοποιήσεις που αποστέλλονται από το Canvas για αυτόν τον λογαριασμό. "
+      email_notification_from_description: "Αυτή η ρύθμιση επιτρέπει στον Διαχειριστή να ορίζει σήμανση ή ετικέτα στο κείμενο στη θέση «Από» για όλες τις ειδοποιήσεις που αποστέλλονται από το Witbord για αυτόν τον λογαριασμό. "
       email_notification_from_settings: "Ρυθμίσεις «Από» για Ειδοποιήσεις Email"
       equall_endpoint_help: "Αυτό είναι το URL για την υπηρεσία σας equella. Πιθανόν να έχει εμφάνιση κάτι σαν \"%{sample_url}\"."
       equella_settings_title: "Ρυθμίσεις Equella"
@@ -1090,7 +1090,7 @@ el:
         sections: Αναφορές
         settings: "Ρυθμίσεις Λογαριασμού"
       interpolate_account_domain: "Εισαγάγετε «{{ACCOUNT_DOMAIN}}» για να υποκαταστήσετε τον τομέα λογαριασμού ρίζας του χρήστη"
-      interpolate_user_id: "Εισαγάγετε το «{{CANVAS_USER_ID}}» για να υποκαταστήσετε το μοναδικό ID του χρήστη στο Canvas"
+      interpolate_user_id: "Εισαγάγετε το «{{CANVAS_USER_ID}}» για να υποκαταστήσετε το μοναδικό ID του χρήστη στο Witbord"
       labels: 
         admins_can_change_passwords: "Συνθηματικό που ρυθμίζεται απο τους διαχειριστές"
         admins_can_view_notifications: "Οι Διαχειριστές μπορούν να δουν τις ειδοποιήσεις"
@@ -1124,7 +1124,7 @@ el:
         originality_report_visibility: "Οι Φοιτητές/τριες Μπορούν να Δουν την αναφορά πρωτοτυπίας"
         outgoing_email_default_name: "Όνομα:"
         outgoing_email_default_name_option_custom: "Προσαρμογή Ονόματος «Από»"
-        outgoing_email_default_name_option_default: "Προεπιλεγμένη Ρύθμιση Canvas"
+        outgoing_email_default_name_option_default: "Προεπιλεγμένη Ρύθμιση Witbord"
         prevent_course_renaming_by_teachers: "Μην δώσετε την δυνατότητα στους καθηγητές να μετανομάσουν τα μαθηματά τους"
         restrict_quiz_questions: "Περιορισμός των μαθητών απο το να βλέπουν τις ερωτήσεις των quiz  έπειτα απο την ημερομηνία λήξης του μαθήματος"
         restrict_student_future_listing: "Περιορισμός των μαθητών από το να βλέπουν τα μελλοντικά μαθήματα στην λίστα εγγραφών"
@@ -1158,14 +1158,14 @@ el:
       no_enrollment_roles: "χρήστες που δεν έχουν εγγραφτεί"
       no_language_preference: "Δεν έχει ρυθμιστεί(προεπιλεγμένη γλώσσα %{language})"
       notifications: 
-        custom_name_description: "Αν επιλεγεί, θα αντικαταστήσει κάθε άλλη σήμανση που αποστέλλεται στις ειδοποιήσεις του Canvas."
+        custom_name_description: "Αν επιλεγεί, θα αντικαταστήσει κάθε άλλη σήμανση που αποστέλλεται στις ειδοποιήσεις του Witbord."
         email_date: Ημερομηνία
         email_reply_to: Απάντηση-Προς
         email_to: Πρός
         example: "Παράδειγμα:"
         external_services: "Οι ειδοποιήσεις στάλθηκαν σε εξωτερικές υπηρεσίες"
         external_services_label: "Προβολή αναδυόμενης προειδοποίησης που εμφανίζεται μία φορά στη σελίδα των Προτιμήσεων Ειδοποιήσεων."
-        external_services_warning: "Ειδοποίηση: Κάποιες ειδοποιήσεις ενδέχεται να περιέχουν εμπιστευτικές πληροφορίες. Επιλέγοντας να λαμβάνετε ειδοποιήσεις σε email άλλο από αυτό που σας έχει δώσει το ίδρυμά σας ενδεχομένως να οδηγήσει στην αποστολή ευαίσθητων πληροφοριών μαθημάτων και ομάδων του Canvas εκτός του συστήματος του ιδρύματος."
+        external_services_warning: "Ειδοποίηση: Κάποιες ειδοποιήσεις ενδέχεται να περιέχουν εμπιστευτικές πληροφορίες. Επιλέγοντας να λαμβάνετε ειδοποιήσεις σε email άλλο από αυτό που σας έχει δώσει το ίδρυμά σας ενδεχομένως να οδηγήσει στην αποστολή ευαίσθητων πληροφοριών μαθημάτων και ομάδων του Witbord εκτός του συστήματος του ιδρύματος."
         external_services_warning_label: "Περιεχόμενο Αναδυόμενου Μηνύματος"
         from: Από
         subject: Μάθημα
@@ -1212,7 +1212,7 @@ el:
       tab_quotas: "Όρια αποθηκευτικού χώρου/Quotas"
       tab_reports: Αναφορές
       tab_settings: Ρυθμίσεις
-      transifex_message: "Μπείτε στην [Κοινότητα Μετάφρασης του Canvas](%{transifex_url})"
+      transifex_message: "Μπείτε στην [Κοινότητα Μετάφρασης του Witbord](%{transifex_url})"
       turnitin_comments_help: "αυτά τα σχόλια θα εμφανιστούν στους σπουδαστές κατά την διάρκεια της υποβολής εργασίας στο Turnitin"
       turnitin_pledge_help: "οι φοιτητές πρέπει να τσεκάρουν ένα κουτί αναγνωρίζοντας ότι συμφωνούν με αυτή τη δέσμευση"
       turnitin_settings_title: "Ρυθμίσεις Turnitin"
@@ -1779,7 +1779,7 @@ el:
   allow_threaded_replies_43b2311e: "Να επιτρέπονται οι απαντήσεις σε νήμα"
   allowed_attempts_4e229caa: "Επιτρεπόμενες Προσπάθειες"
   allows_the_scheduling_of_recurring_calendar_events_aac71007: "Επιτρέπει τον προγραμματισμό επαναλαμβανόμενων εκδηλώσεων στο ημερολόγιο"
-  allows_users_with_international_phone_numbers_to_r_f90f8522: "Επιτρέπει στους χρήστες με διεθνείς τηλεφωνικούς αριθμούς να λαμβάνουν γραπτά μηνύματα από το Canvas."
+  allows_users_with_international_phone_numbers_to_r_f90f8522: "Επιτρέπει στους χρήστες με διεθνείς τηλεφωνικούς αριθμούς να λαμβάνουν γραπτά μηνύματα από το Witbord."
   alphabetically_60ab47e4: Αλφαβητικά
   alt_text_c12d1c1c: "Alt text (εναλλακτικό κείμενο)"
   always_3a59e701: Πάντα
@@ -1938,7 +1938,7 @@ el:
       page_disabled_for_group: "Αυτή η σελίδα έχει απενεργοποιηθεί για αυτή την ομάδα"
     warnings: 
       details: 
-        suspended: "Ο λογαριασμός του πανεπιστημίου στο Canvas έχει ανασταλεί. Μόνο οι διαχειριστές του λογαριασμού μπορούν να συνδέονται για την επίλυση προβλημάτων."
+        suspended: "Ο λογαριασμός του πανεπιστημίου στο Witbord έχει ανασταλεί. Μόνο οι διαχειριστές του λογαριασμού μπορούν να συνδέονται για την επίλυση προβλημάτων."
       please_log_in: "Για λόγους ασφαλείας, παρακαλώ εισαγάγετε τον κωδικό πρόσβασής σας για να συνεχίσετε"
       titles: 
         suspended: "To ίδρυμα αυτό έχει ανασταλεί"
@@ -1962,7 +1962,7 @@ el:
   approved_c3b285d4: "εγκεκριμένο/α "
   approximate_value_with_precision_precision_6b7cc6ef: "%{approximate_value} με ακρίβεια %{precision}"
   apps_54d24a47: Εφαρμογές
-  apps_are_an_easy_way_to_add_new_features_to_canvas_2cbc2531: "Οι εφαρμογές είναι ένας εύκολος τρόπος να προσθέσετε νέες λειτουργίες στο Canvas. Μπορούν να προστεθούν σε μεμονωμένα μαθήματα ή σε όλα τα μαθήματα ενός λογαριασμού. Μόλις ολοκληρωθεί η ρύθμισή τους, μπορείτε να συνδεθείτε σε αυτά μέσω ενοτήτων των μαθημάτων και να δημιουργήσετε εργασίες για εργαλεία αξιολόγησης."
+  apps_are_an_easy_way_to_add_new_features_to_canvas_2cbc2531: "Οι εφαρμογές είναι ένας εύκολος τρόπος να προσθέσετε νέες λειτουργίες στο Witbord. Μπορούν να προστεθούν σε μεμονωμένα μαθήματα ή σε όλα τα μαθήματα ενός λογαριασμού. Μόλις ολοκληρωθεί η ρύθμισή τους, μπορείτε να συνδεθείτε σε αυτά μέσω ενοτήτων των μαθημάτων και να δημιουργήσετε εργασίες για εργαλεία αξιολόγησης."
   appt_calendar_event_dialog: 
     invalid_participants: "Πρέπει να επιτρέψετε σε τουλάχιστον ένα μαθητή να παρευρεθεί"
     title: "Επεφεργασία %{name}"
@@ -2293,7 +2293,7 @@ el:
       gpa_scale_input_explainer: "Οι βαθμολογίες απεικονίζονται σε κλίμακα έως 4.0. Για παράδειγμα, αν μια εργασία βαθμολογείται με άριστα τα 100 μόρια, η καταχώριση 4.0 αντιστοιχεί στο 100%, η καταχώριση 3.0 στο 87%, κ.λπ."
       gpa_scale_letters_explainer: "Η βαθμολόγηση με γράμματα μπορεί να χρησιμοποιηθεί επιπλέον της βαθμολόγησης με αριθμούς."
       gpa_scale_percentage_explainer: "Δεν μπορείτε να εισαγάγετε απευθείας μόρια, αλλά μπορείτε να εισαγάγετε ποσοστά. Για παράδειγμα, αν μια εργασία βαθμολογείται με άριστα τα 50 μόρια, η καταχώριση «40» δεν θα λειτουργήσει, αλλά η καταχώριση «80%» θα λειτουργήσει."
-      gpa_scale_recommendation: "Το Canvas συνιστά την εμφάνιση της Βαθμολόγησης με Γράμματα, εκτός και αν το σχολείο σας χρησιμοποιεί κλίμακα έως 4.0 (ή 5.0/6.0) για τη βαθμολόγηση."
+      gpa_scale_recommendation: "Το Witbord συνιστά την εμφάνιση της Βαθμολόγησης με Γράμματα, εκτός και αν το σχολείο σας χρησιμοποιεί κλίμακα έως 4.0 (ή 5.0/6.0) για τη βαθμολόγηση."
       gpa_scale_scores_explainer: "Οι μόνες επιτρεπόμενες βαθμολογίες έχουν προκαθοριστεί στο σύστημα βαθμολόγησης."
       gpa_scale_title: "«Τι είναι η Κλίμακα Βαθμολόγησης GPA;»"
       grading_type_options: 
@@ -2543,15 +2543,15 @@ el:
           website: "URL ιστοσελίδας"
       loading_tools: "Φόρτωση εργαλίων..."
       messages: 
-        google_drives_auth_required: "Πριν μπορέσετε να υποβάλετε εργασίες απευθείας από το Google Drive, θα πρέπει να εξουσιοδοτήσετε το Canvas να έχει πρόσβαση στον λογαριασμό σας στο Google Drive:"
+        google_drives_auth_required: "Πριν μπορέσετε να υποβάλετε εργασίες απευθείας από το Google Drive, θα πρέπει να εξουσιοδοτήσετε το Witbord να έχει πρόσβαση στον λογαριασμό σας στο Google Drive:"
         media_recording_ready: "Όλα Έτοιμα για Υποβολή! Κάντε κλικ στο κουμπί «Υποβολή Εργασίας» για ολοκλήρωση."
-        media_recordings_disabled: "Οι ηχογραφήσεις αρχείων πολυμέσων δεν είναι ενεργοποιημένες σε αυτή την ιστοσελίδα του Canvas και δεν θα μπορέσετε να υποβάλετε εργασίες αυτού του τύπου. Παρακαλώ επικοινωνήστε με τον εκπαιδευτή σας για να αλλάξετε τις ρυθμίσεις αυτής της εργασίας ή με τον διαχειριστή των υπολογιστικών συστημάτων σας για την ενεργοποίηση των ηχογραφήσεων αρχείων πολυμέσων."
+        media_recordings_disabled: "Οι ηχογραφήσεις αρχείων πολυμέσων δεν είναι ενεργοποιημένες σε αυτή την ιστοσελίδα του Witbord και δεν θα μπορέσετε να υποβάλετε εργασίες αυτού του τύπου. Παρακαλώ επικοινωνήστε με τον εκπαιδευτή σας για να αλλάξετε τις ρυθμίσεις αυτής της εργασίας ή με τον διαχειριστή των υπολογιστικών συστημάτων σας για την ενεργοποίηση των ηχογραφήσεων αρχείων πολυμέσων."
         submitting: "Υποβολή σε εξέλιξη..."
         uploading: "Γίνεται ανάκτηση αντιγράφου του Google Doc σας για υποβολή για αυτή την εργασία. Αυτό μπορεί να πάρει λίγη ώρα, ανάλογα με το μέγεθος του αρχείου..."
       no_submission: "Δεν έχει Επιλεγεί Υποβολή"
       submission_url: "Υποβολή:"
       titles: 
-        media_recordings_disabled: "Εγγραφές πολυμέσων δεν έχουν ενεργοποιηθεί για αυτή την ιστοσελίδα Canvas"
+        media_recordings_disabled: "Εγγραφές πολυμέσων δεν έχουν ενεργοποιηθεί για αυτή την ιστοσελίδα Witbord"
     submit_online_text_entry: 
       additional_comments: "Πρόσθετα σχόλια"
       buttons: 
@@ -2719,7 +2719,7 @@ el:
     index: 
       delete_auth_confirmation: "Είσαστε σίγουροι; Οι χρήστες πιθανόν να μην μπορούν να συνδεθούν αν αυτό αφαιρεθεί."
       delete_auth_link: "Αφαίρεση της Αυθεντικοποίησης"
-      ip_address_list_description: "Εάν χρησιμοποιείτε μια υπηρεσία αυθεντικοποίησης που απαιτεί τον διακομιστή του Canvas να επικοινωνήσει με τον δικό σας διακομιστή απευθείας, πχ τον LDAP, θα πρέπει να βεβαιωθείτε πως ο δικός σας διακομιστής μπορεί να δεχτεί συνδέσεις απο αυτές τις IP διευθύνσεις:"
+      ip_address_list_description: "Εάν χρησιμοποιείτε μια υπηρεσία αυθεντικοποίησης που απαιτεί τον διακομιστή του Witbord να επικοινωνήσει με τον δικό σας διακομιστή απευθείας, πχ τον LDAP, θα πρέπει να βεβαιωθείτε πως ο δικός σας διακομιστής μπορεί να δεχτεί συνδέσεις απο αυτές τις IP διευθύνσεις:"
       no_auth_type_description: "Αυτός ο λογαριασμός δεν είναι ενσωματωμένος με κάποιο πάροχο ταυτότητας αυτήν την στιγμή"
       page_title: "Ρυθμίσεις αυθεντικοποίησης"
       profile_page_link_example: "Για παράδειγμα, εδώ είναι η σελίδα του προφίλ σας:  [%{friendlyname}](%{url})"
@@ -2728,8 +2728,8 @@ el:
       test_ldap_link: "Δοκιμή LDAP Αυθεντικοποίησης"
     ldap_fields: 
       auth_filter_description: "Χρησιμοποιήστε *%{placeholder}* σαν ετικέτα αντικατάστασης για το όνομα χρήστη που έχει καταχωριθεί απο τον ίδιο χρήστη. Για παράδειγμα: *(sAMAccountName=%{placeholder})*"
-      identifer_format_description: "To LDAP πεδίο που θα χρησιμοποιηθεί για την εύρεση της ονόματος σύνδεσης του Canvas. Αφήστε το κενό για να χρησιμοποιηθεί το όνομα χρήστη που έχει καταχωριθεί απο τον καθαυτόν χρήστη"
-      ldap_timeout_failure_help2: "Εαν το Canvas διακόπτει την σύνδεση με τον LDAP διακομιστή λόγω χρονοκαθυστέρησης, θα εμποδίσει περαιτέρω προσπάθειες για σύνδεση με τον LDAP διακομιστή για %{time}. Ο LDAP διακομιστής σας χρονοκαθυστέρησε την τελευταία φορά στις %{timestamp}."
+      identifer_format_description: "To LDAP πεδίο που θα χρησιμοποιηθεί για την εύρεση της ονόματος σύνδεσης του Witbord. Αφήστε το κενό για να χρησιμοποιηθεί το όνομα χρήστη που έχει καταχωριθεί απο τον καθαυτόν χρήστη"
+      ldap_timeout_failure_help2: "Εαν το Witbord διακόπτει την σύνδεση με τον LDAP διακομιστή λόγω χρονοκαθυστέρησης, θα εμποδίσει περαιτέρω προσπάθειες για σύνδεση με τον LDAP διακομιστή για %{time}. Ο LDAP διακομιστής σας χρονοκαθυστέρησε την τελευταία φορά στις %{timestamp}."
     ldap_settings_test: 
       labels: 
         pass: "Κωδικός πρόσβασης"
@@ -2737,14 +2737,14 @@ el:
       ldap_test_login_button: "Δοκιμή εισόδου στο σύστημα"
       test_ldap_bind_help_body: "O LDAP διακομιστής σας απέρριψε την προσπάθεια σύνδεσης. Θέματα που μπορείτε να εξετάσετε:"
       test_ldap_bind_help_fixes_1: "Επιβεβαιώστε το αλφαριθμητικό φίλτρου που παρείχατε  (π.χ. '(sAMAccountName={{login}})')."
-      test_ldap_bind_help_fixes_2: "Πρέπει να υπάρξει για το όνομα χρήστη περισσότερη πληροφορία για οριοθέτηση; (π.χ. 'cn=Canvas,ou=people,dc=example,dc=com'). "
-      test_ldap_bind_help_header: "To Canvas δεν μπορεί να συνδεθεί (login) στον LDAP διακομιστή σας"
+      test_ldap_bind_help_fixes_2: "Πρέπει να υπάρξει για το όνομα χρήστη περισσότερη πληροφορία για οριοθέτηση; (π.χ. 'cn=Witbord,ou=people,dc=example,dc=com'). "
+      test_ldap_bind_help_header: "To Witbord δεν μπορεί να συνδεθεί (login) στον LDAP διακομιστή σας"
       test_ldap_bind_label: "Έλεγχος συνδεσιμότητας με τον LPAP διακομιστή"
       test_ldap_connection_help_body: "Η σύνδεση είτε υπέρβει το χρονικό της όριο είτε απορρίφτηκε. Θέματα που μπορείτε να εξετάσετε:"
-      test_ldap_connection_help_fixes_1: "Το Canvas συνδέεται στο %{ips}"
+      test_ldap_connection_help_fixes_1: "Το Witbord συνδέεται στο %{ips}"
       test_ldap_connection_help_fixes_2: "Αυτός ήταν μόνο ένας έλεγχος σύνδεσης. Τα πιστοποιητικά SSL δεν είναι επικυρωμένα."
-      test_ldap_connection_help_fixes_3: "Ελέγξτε τις ρυθμίσεις του τείχους προστασίας σας. Επιτρέπεται σε όλες τις διευθύνσεις IP του Canvas να έχουν πρόσβαση στο διακομιστή σας;"
-      test_ldap_connection_help_header: "To Canvas δεν μπορεί να συνδεθεί στο LDAP διακομιστή σας."
+      test_ldap_connection_help_fixes_3: "Ελέγξτε τις ρυθμίσεις του τείχους προστασίας σας. Επιτρέπεται σε όλες τις διευθύνσεις IP του Witbord να έχουν πρόσβαση στο διακομιστή σας;"
+      test_ldap_connection_help_header: "To Witbord δεν μπορεί να συνδεθεί στο LDAP διακομιστή σας."
       test_ldap_connection_label: "'Ελεγχος σύνδεσης..."
       test_ldap_dialog_close: Κλείσιμο
       test_ldap_dialog_page_title: "Γίνεται έλεγχος των LDAP ρυθμίσεων σας"
@@ -2755,7 +2755,7 @@ el:
       test_ldap_search_help_fixes_1: "Επιβεβαιώστε το αλφαριθμητικό φίλτρου που παρείχατε  (π.χ. '(sAMAccountName={{login}})')."
       test_ldap_search_help_fixes_2: "Επιβεβαιώστε τη βάση αναζήτησης που παρείχατε (π.χ. 'ou=people,dc=example,dc=com')."
       test_ldap_search_help_fixes_3: "Επιβεβαιώστε ότι το αντικείμενο χρήστη LDAP έχει προνόμια αναζήτησης για την παρεχόμενη βάση αναζήτησης."
-      test_ldap_search_help_header: "Το Canvas δεν μπορεί να ερευνήσει την LPAP σύνδεσή σας"
+      test_ldap_search_help_header: "Το Witbord δεν μπορεί να ερευνήσει την LPAP σύνδεσή σας"
       test_ldap_search_label: "Έλεγχος αναζήτησης LDAP..."
     linkedin_fields: 
       description: |-
@@ -2766,10 +2766,10 @@ el:
     no_changing_auth_types: "Δεν είναι δυνατή η αλλαγή του τύπου της ρύθμισης που αφορά την αυθεντικοποίηση, παρακαλώ σβήστε και δημιουργήστε μα καινούργια ρύθμιση"
     password_required: "πρέπει να παρέχεται"
     sso_settings_form: 
-      change_password_url_help: "Αφήστε το κενό για βασική συμπεριφορά του Canvas"
-      discovery_url_description: "<mrk mid=\"3545\" mtype=\"seg\">Αν έχει οριστεί διεύθυνση εντοπισμού URL, το Canvas θα παραπέμπει όλους τους χρήστες σε αυτό το URL όταν θα πρέπει να επαληθευτούν.</mrk> <mrk mid=\"3546\" mtype=\"seg\">Αυτή η σελίδα θα πρέπει στη συνέχεια να βοηθήσει τον χρήστη να καταλάβει πού πρέπει να πάει για να συνδεθεί. Αν δεν έχει οριστεί διεύθυνση εντοπισμού URL, η πρώτη ρύθμιση θα χρησιμοποιηθεί για να προσπαθήσει να επαληθεύσει τον χρήστη.</mrk>"
+      change_password_url_help: "Αφήστε το κενό για βασική συμπεριφορά του Witbord"
+      discovery_url_description: "<mrk mid=\"3545\" mtype=\"seg\">Αν έχει οριστεί διεύθυνση εντοπισμού URL, το Witbord θα παραπέμπει όλους τους χρήστες σε αυτό το URL όταν θα πρέπει να επαληθευτούν.</mrk> <mrk mid=\"3546\" mtype=\"seg\">Αυτή η σελίδα θα πρέπει στη συνέχεια να βοηθήσει τον χρήστη να καταλάβει πού πρέπει να πάει για να συνδεθεί. Αν δεν έχει οριστεί διεύθυνση εντοπισμού URL, η πρώτη ρύθμιση θα χρησιμοποιηθεί για να προσπαθήσει να επαληθεύσει τον χρήστη.</mrk>"
       login_handle_name_description: "Η ετικέτα που χρησιμοποιείται για μοναδικά αναγνωριστικά εισόδου. Παραδείγματα: Σύνδεση, Όνομα χρήστη, Αριθμός ταυτότητας Σπουδαστή/ιας κτλ"
-      unknown_user_url_description: "Το url στο οποίο θα γίνει ανακατεύθυνση όταν ένας αυθεντικοποιημένος χρήστης δεν βρεθεί στο Canvas"
+      unknown_user_url_description: "Το url στο οποίο θα γίνει ανακατεύθυνση όταν ένας αυθεντικοποιημένος χρήστης δεν βρεθεί στο Witbord"
   authentication_settings_5c2078a3: "Ρυθμίσεις αυθεντικοποίησης"
   authnrequest_sent_to_idp_74e030fc: "AuthnRequest που στάλθηκε στο ldP"
   authnresponse_from_idp_185037e9: "AuthnResponse απο το ldP"
@@ -2847,9 +2847,9 @@ el:
     export_failed: "Παρουσιάστηκε σφάλμα κατά την εξαγωγή μαθήματος με αναγνωριστικό bb_lcid %{id} από το Blackboard"
     export_failed_no_id: "Παρουσιάστηκε σφάλμα κατά την εισαγωγή μαθήματος"
     export_failed_not_found: "Το μάθημα με αναγνωριστικό bb_lcid %{id} δεν βρέθηκε στο Blackboard με τον χρήστη %{user_name}"
-    export_failed_with_id: "Παρουσιάστηκε σφάλμα κατά την εισαγωγή μαθήματος με αναγνωριστικό bb_lcid %{id} στο Canvas"
+    export_failed_with_id: "Παρουσιάστηκε σφάλμα κατά την εισαγωγή μαθήματος με αναγνωριστικό bb_lcid %{id} στο Witbord"
     no_course_found: "Δεν βρέθηκε μάθημα με %{id_type} του %{id}"
-    no_course_id_given: "Δεν βρέθηκε μάθημα στο Canvas με αναγνωριστικό bb_lcid %{id}"
+    no_course_id_given: "Δεν βρέθηκε μάθημα στο Witbord με αναγνωριστικό bb_lcid %{id}"
     no_credentials_found: "Δεν βρέθηκαν διαπιστευτήρια για το όνομα χρήστη %{user_name}"
     no_credentials_given: "Δεν υπάρχει όνομα χρήστη για το μάθημα %{course_identifier}"
     no_lcid_found: "Δεν έχει οριστεί bb_lcid για μια σειρά."
@@ -2859,7 +2859,7 @@ el:
       exporting: "Εξαγωγή από το Blackboard"
       failed: Απέτυχε
       finished: Ολοκληρώθηκε
-      importing: "Εισαγωγή στο Canvas"
+      importing: "Εισαγωγή στο Witbord"
       migration_cancelled_on: "Ακυρώθηκε στις %{date}"
       migration_failed_on: "Απέτυχε στις %{date}"
       migration_finished_on: "Ολοκληρώθηκε στις %{date}"
@@ -2869,7 +2869,7 @@ el:
       see_results: "Δείτε τα αποτελέσματα"
       show_warnings: "Προβολή προειδοποιήσεων"
       waiting_to_export: "Αναμονή εξαγωγής από το Blackboard"
-      waiting_to_import: "Αναμονή εισαγωγής στο Canvas"
+      waiting_to_import: "Αναμονή εισαγωγής στο Witbord"
     index: 
       available_courses: "Διαθέσιμα Μαθήματα"
       bulk_description: "Αυτές είναι οι αναμενόμενες επικεφαλίδες στο αρχείο CSV:"
@@ -2877,8 +2877,8 @@ el:
         add_credentials: "Προσθήκη Διαπιστευτηρίων"
         migrate_courses: "Μεταφορά Μαθημάτων"
       column_name: "Όνομα στήλης"
-      course_id_description: "Το id του μαθήματος στο Canvas για εισαγωγή εκεί."
-      credential_description: "Αυτό το εργαλείο θα σας βοηθήσει να μεταφέρετε πολλαπλά μαθήματα ταυτόχρονα από σύστημα Blackboard Vista/CE. Προσθέστε ένα σετ διαπιστευτηρίων από σύστημα Blackboard σας και στη συνέχεια προσθέστε τα αναγνωριστικά του μαθήματος στο Canvas στο πρότυπο CSV που παρέχεται για να μεταφέρετε τα μαθήματά σας."
+      course_id_description: "Το id του μαθήματος στο Witbord για εισαγωγή εκεί."
+      credential_description: "Αυτό το εργαλείο θα σας βοηθήσει να μεταφέρετε πολλαπλά μαθήματα ταυτόχρονα από σύστημα Blackboard Vista/CE. Προσθέστε ένα σετ διαπιστευτηρίων από σύστημα Blackboard σας και στη συνέχεια προσθέστε τα αναγνωριστικά του μαθήματος στο Witbord στο πρότυπο CSV που παρέχεται για να μεταφέρετε τα μαθήματά σας."
       csv_description: "Μπορούν να προστεθούν και άλλες στήλες αλλά θα αγνοηθούν. Να ένα παράδειγμα ενός απλού αρχείου CSV για 3 μαθήματα στον λογαριασμό ενός χρήστη με το όνομα «greg»:"
       csv_template: "Πρότυπο CSV"
       current_migration_batch: "Τμήμα Τρέχουσας Μεταφοράς"
@@ -2896,7 +2896,7 @@ el:
       previous_migration_batches: "Τμήματα προηγούμενης μεταφοράς"
       school: Σχολείο
       school_not_supported: "Παρακαλώ ζητήστε από τον διαχειριστή σας να επικοινωνήσει με την Instructure για να σας βοηθήσει να λάβετε υποστήριξη για το πανεπιστήμιό σας."
-      sis_id_description: "Το SIS ID του μαθήματος στο Canvas για εισαγωγή εκεί."
+      sis_id_description: "Το SIS ID του μαθήματος στο Witbord για εισαγωγή εκεί."
       upload_migration_csv: "Μεταφόρτωση αρχείου CSV Μεταφοράς"
       user_name: "Όνομα Χρήστη"
       user_name_description: "Το όνομα χρήστη του χρήστη που έχει πρόσβαση καθηγητή/σχεδιαστή στο μάθημα για τη σειρά. Το όνομα πρέπει να ταυτίζεται με το όνομα χρήστη που εμφανίζεται στα διαπιστευτήρια σύνδεσης στο Blackboard παραπάνω."
@@ -3265,7 +3265,7 @@ el:
     ics_description_course: "Γεγονότα ημερολογίου για το μάθημα %{course_name}"
     ics_description_group: "Γεγονότα ημερολογίου για την ομάδα %{group_name}"
     ics_description_user: "Γεγονότα ημερολογίου για τον χρήστη %{user_name}"
-    ics_title: "Ημερολόγιο %{course_or_group_name} (Canvas)"
+    ics_title: "Ημερολόγιο %{course_or_group_name} (Witbord)"
     invalid_date_or_time: "Μη έγκυρη ημερομηνία ή μη έγκυρη ημερομηνία/ώρα για το %{attr}"
   calendar_frequency_picker: 
     daily: Καθημερινά
@@ -3345,37 +3345,37 @@ el:
         login_expiration_minimum: "Η λήξη του χρόνου της συνεδρίας πρέπει να είναι 20 λεπτά ή παραπάνω"
         need_integer: "Παρακαλώ εισαγάγετε μια τιμή για την κρυφή μνήμη της λίστας αναπαραγωγής"
         stream_name_required: "Απαιτείται το όνομα της ροής kinesis stream"
-  canvas_3962b702: Canvas
-  canvas_alert_change_assignment_name_course_name_2fc63d9c: "<mrk mid=\"4387\" mtype=\"seg\">Ειδοποίηση Canvas - Αλλαγή:</mrk> <mrk mid=\"4388\" mtype=\"seg\">%{assignment_name}, %{course_name}</mrk>"
-  canvas_alert_invited_course_as_role_type_9ed79ce3: "<mrk mid=\"1447\" mtype=\"seg\">Ειδοποίηση Canvas - Προσκλήθηκε:</mrk> <mrk mid=\"1448\" mtype=\"seg\">%{course} ως %{role_type}</mrk>"
-  canvas_alert_invited_course_as_role_type_ea825937: "Ειδοποίηση Canvas - Προσκλήθηκε: course ως %{role_type}"
-  canvas_alert_late_submission_user_name_assignment__ee1301ac: "<mrk mid=\"1742\" mtype=\"seg\">Ειδοποίηση Canvas - Εκπρόθεσμη Υποβολή:</mrk> <mrk mid=\"1743\" mtype=\"seg\">%{user_name}, %{assignment_name}</mrk>"
-  canvas_by_instructure_1490381: "Canvas από την Instructure"
-  canvas_can_t_bind_login_to_your_ldap_server_2642aef1: "To Canvas δεν μπορεί να συνδεθεί (login) στον LDAP διακομιστή σας"
-  canvas_can_t_connect_to_your_ldap_server_ca901b43: "To Canvas δεν μπορεί να συνδεθεί στο LDAP διακομιστή σας."
-  canvas_can_t_search_your_ldap_instance_7f5f53c3: "Το Canvas δεν μπορεί να ερευνήσει την LPAP σύνδεσή σας"
-  canvas_cartridge_description: "Αυτή η επιλογή επιτρέπει τη μετατροπή εξαγωγής του canvas στην ενδιάμεση μορφή json για εισαγωγή"
-  canvas_cartridge_display: "Common Cartridge του Canvas"
-  canvas_cartridge_file_description: "Πακέτο Εξαγωγής Μαθήματος του Canvas"
-  canvas_cartridge_name: "Εισαγωγέας Cartridge του Canvas"
-  canvas_cloud_information_fdd404f2: "Πληροφορίες Canvas Cloud"
+  canvas_3962b702: Witbord
+  canvas_alert_change_assignment_name_course_name_2fc63d9c: "<mrk mid=\"4387\" mtype=\"seg\">Ειδοποίηση Witbord - Αλλαγή:</mrk> <mrk mid=\"4388\" mtype=\"seg\">%{assignment_name}, %{course_name}</mrk>"
+  canvas_alert_invited_course_as_role_type_9ed79ce3: "<mrk mid=\"1447\" mtype=\"seg\">Ειδοποίηση Witbord - Προσκλήθηκε:</mrk> <mrk mid=\"1448\" mtype=\"seg\">%{course} ως %{role_type}</mrk>"
+  canvas_alert_invited_course_as_role_type_ea825937: "Ειδοποίηση Witbord - Προσκλήθηκε: course ως %{role_type}"
+  canvas_alert_late_submission_user_name_assignment__ee1301ac: "<mrk mid=\"1742\" mtype=\"seg\">Ειδοποίηση Witbord - Εκπρόθεσμη Υποβολή:</mrk> <mrk mid=\"1743\" mtype=\"seg\">%{user_name}, %{assignment_name}</mrk>"
+  canvas_by_instructure_1490381: "Witbord από την Instructure"
+  canvas_can_t_bind_login_to_your_ldap_server_2642aef1: "To Witbord δεν μπορεί να συνδεθεί (login) στον LDAP διακομιστή σας"
+  canvas_can_t_connect_to_your_ldap_server_ca901b43: "To Witbord δεν μπορεί να συνδεθεί στο LDAP διακομιστή σας."
+  canvas_can_t_search_your_ldap_instance_7f5f53c3: "Το Witbord δεν μπορεί να ερευνήσει την LPAP σύνδεσή σας"
+  canvas_cartridge_description: "Αυτή η επιλογή επιτρέπει τη μετατροπή εξαγωγής του Witbord στην ενδιάμεση μορφή json για εισαγωγή"
+  canvas_cartridge_display: "Common Cartridge του Witbord"
+  canvas_cartridge_file_description: "Πακέτο Εξαγωγής Μαθήματος του Witbord"
+  canvas_cartridge_name: "Εισαγωγέας Cartridge του Witbord"
+  canvas_cloud_information_fdd404f2: "Πληροφορίες Witbord Cloud"
   canvas_course_id_db4de2b8: canvas_course_id
-  canvas_dashboard_links_will_navigate_to_the_catalo_4143635e: "Οι σύνδεσμοι των εργαλειοθηκών του Canvas θα σας βοηθήσουν να πλοηγηθείτε στην εργαλειοθήκη του Καταλόγου"
-  canvas_demo_7a005cf3: "Δοκιμή Canvas"
-  canvas_did_not_recognize_your_identity_provider_cb0e50fc: "Το Canvas δεν αναγνώρισε τον πάροχο επαλήθευσής σας"
-  canvas_doesn_t_have_an_account_for_user_user_5bcae0dd: "<mrk mid=\"3557\" mtype=\"seg\">Στο Canvas δεν υπάρχει λογαριασμός για τον χρήστη:</mrk> <mrk mid=\"3558\" mtype=\"seg\">%{user}</mrk>"
-  canvas_error_report_ff678539: "Αναφορά Σφάλματος Canvas"
-  canvas_id_f42f6ad: "Canvas ID"
-  canvas_introduction_video_2d81f3ad: "Εισαγωγικό Βίντεο στο Canvas"
-  canvas_is_connecting_to_ips_9af7da93: "Το Canvas συνδέεται στο %{ips}"
-  canvas_lms_6ce68514: "Σύστημα Διαχείρισης Εκπαιδευτικού Περιεχομένου Canvas"
-  canvas_login_failure_message_4c922f2f: "Μήνυμα απο το Canvas σχετικά με την αποτυχία σύνδεσης"
-  canvas_login_instructure_271b8d00: "Σύνδεση Στο Canvas"
+  canvas_dashboard_links_will_navigate_to_the_catalo_4143635e: "Οι σύνδεσμοι των εργαλειοθηκών του Witbord θα σας βοηθήσουν να πλοηγηθείτε στην εργαλειοθήκη του Καταλόγου"
+  canvas_demo_7a005cf3: "Δοκιμή Witbord"
+  canvas_did_not_recognize_your_identity_provider_cb0e50fc: "Το Witbord δεν αναγνώρισε τον πάροχο επαλήθευσής σας"
+  canvas_doesn_t_have_an_account_for_user_user_5bcae0dd: "<mrk mid=\"3557\" mtype=\"seg\">Στο Witbord δεν υπάρχει λογαριασμός για τον χρήστη:</mrk> <mrk mid=\"3558\" mtype=\"seg\">%{user}</mrk>"
+  canvas_error_report_ff678539: "Αναφορά Σφάλματος Witbord"
+  canvas_id_f42f6ad: "Witbord ID"
+  canvas_introduction_video_2d81f3ad: "Εισαγωγικό Βίντεο στο Witbord"
+  canvas_is_connecting_to_ips_9af7da93: "Το Witbord συνδέεται στο %{ips}"
+  canvas_lms_6ce68514: "Σύστημα Διαχείρισης Εκπαιδευτικού Περιεχομένου Witbord"
+  canvas_login_failure_message_4c922f2f: "Μήνυμα απο το Witbord σχετικά με την αποτυχία σύνδεσης"
+  canvas_login_instructure_271b8d00: "Σύνδεση Στο Witbord"
   canvas_revision_unknown: Άγνωστο
-  canvas_thinks_response_is_valid_8cc4a67d: "το Canvas πιστεύει πως η απάντηση είναι έγκυρη"
-  canvas_ticketing_email_connector_27e253ae: "Συνδέτης (Connector) Email του Συστήματος Υποβολής Ticket του Canvas"
-  canvas_ticketing_web_post_connector_11158897: "Συνδέτης (Connector) Web Post του Συστήματος Υποβολής Ticket του Canvas"
-  canvas_user_id_caf65ef5: "ID Χρήστη του Canvas"
+  canvas_thinks_response_is_valid_8cc4a67d: "το Witbord πιστεύει πως η απάντηση είναι έγκυρη"
+  canvas_ticketing_email_connector_27e253ae: "Συνδέτης (Connector) Email του Συστήματος Υποβολής Ticket του Witbord"
+  canvas_ticketing_web_post_connector_11158897: "Συνδέτης (Connector) Web Post του Συστήματος Υποβολής Ticket του Witbord"
+  canvas_user_id_caf65ef5: "ID Χρήστη του Witbord"
   careful_changes_to_group_membership_will_apply_to__19a9089c: "<mrk mid=\"7448\" mtype=\"seg\">Προσοχή!</mrk> <mrk mid=\"7449\" mtype=\"seg\">Οι αλλαγές στις συνδρομές των ομάδων θα εφαρμοστούν στις ομάδες που έχουν ήδη υποβολές εργασιών.</mrk> <mrk mid=\"7450\" mtype=\"seg\">Οι υποβολές ομαδικών εργασιών ενδέχεται, συνεπώς, να μην ευθυγραμμιστούν.</mrk> <mrk mid=\"7451\" mtype=\"seg\">Θα θέλατε να δημιουργήσετε μια νέα ομάδα για μελλοντικές εργασίες;</mrk>"
   cas_url_4ba2843e: "CAS URL"
   catalog_already_enabled_56478a3c: "Ο κατάλογος είναι ήδη ενεργοποιημένος"
@@ -3417,12 +3417,12 @@ el:
   change_to_b757d327: "αλλαγή σε"
   changes_will_still_apply_if_you_leave_this_page_935cedc6: "Οι αλλαγές θα εφαρμοστούν ακόμα και εάν φύγετε από αυτή τη σελίδα"
   chat_2153c6b7: "Συζήτηση (Chat)"
-  check_your_firewall_settings_are_all_canvas_ip_add_cbd119c5: "Ελέγξτε τις ρυθμίσεις του τείχους προστασίας σας. Επιτρέπεται σε όλες τις διευθύνσεις IP του Canvas να έχουν πρόσβαση στο διακομιστή σας;"
+  check_your_firewall_settings_are_all_canvas_ip_add_cbd119c5: "Ελέγξτε τις ρυθμίσεις του τείχους προστασίας σας. Επιτρέπεται σε όλες τις διευθύνσεις IP του Witbord να έχουν πρόσβαση στο διακομιστή σας;"
   child_s_username_dde3aa9: "Όνομα Χρήστη Παιδιού"
   choose_a_color_or_course_nickname_for_course_2585e42c: "Επιλέξτε ένα χρώμα ή υποκοριστικό μαθήματος για %{course}"
   choose_a_course_home_page_8059c7b: "Επιλογή Αρχικής Σελίδας Μαθήματος"
   choose_a_csv_file_to_upload_9644480c: "Επιλέξτε ένα αρχείο CSV για μεταφόρτωση:"
-  choose_a_regrade_option_for_students_who_have_alre_2878244f: "<mrk mid=\"6262\" mtype=\"seg\">Επιλέξτε μια επιλογή αναβαθμολόγησης για τους σπουδαστές που έχουν ήδη κάνει το κουίζ.</mrk> <mrk mid=\"6263\" mtype=\"seg\">Το Canvas θα αναβαθμολογήσει όλες τις υποβολές σας αφού αποθηκεύσετε το κουίζ (οι βαθμολογίες των σπουδαστών ενδέχεται να επηρεαστούν).</mrk>"
+  choose_a_regrade_option_for_students_who_have_alre_2878244f: "<mrk mid=\"6262\" mtype=\"seg\">Επιλέξτε μια επιλογή αναβαθμολόγησης για τους σπουδαστές που έχουν ήδη κάνει το κουίζ.</mrk> <mrk mid=\"6263\" mtype=\"seg\">Το Witbord θα αναβαθμολογήσει όλες τις υποβολές σας αφού αποθηκεύσετε το κουίζ (οι βαθμολογίες των σπουδαστών ενδέχεται να επηρεαστούν).</mrk>"
   choose_an_authentication_service_47dc8875: "Επιλέξτε μια υπηρεσία ελέγχου ταυτότητας"
   choose_assignment_b0132c5e: "-- Επιλέξτε εργασία --"
   choose_image_e5ee5d7a: "Επιλέξτε εικόνα"
@@ -3446,7 +3446,7 @@ el:
   client_id_cb2502af: "ID Πελάτη"
   clone_group_set_c2a40e15: "Κλωνοποίηση Σετ Ομάδων"
   close_17f50799: κλείσιμο
-  close_and_return_to_canvas_80544344: "Κλείσιμο και επιστροφή στο Canvas"
+  close_and_return_to_canvas_80544344: "Κλείσιμο και επιστροφή στο Witbord"
   close_d634289d: Κλείσιμο
   close_for_comments_37783f56: "Κλεισμένο για Σχόλια"
   close_rubric_a0fc8166: "Κλείσιμο Ρουμπρίκας"
@@ -3483,14 +3483,14 @@ el:
       cannot_load_collaboration: "Αδυναμία φόρτωσης συνεργασίας"
       create_failed: "Αποτυχία δημιουργίας συνεργασίας"
       no_name: "Παρακαλώ εισάγετε όνομα για αυτή την συνεργασία."
-      not_enabled: "Δεν έχουν ενεργοποιηθεί συνεργασίες για αυτή την ιστοσελίδα Canvas"
+      not_enabled: "Δεν έχουν ενεργοποιηθεί συνεργασίες για αυτή την ιστοσελίδα Witbord"
       title_too_long: "<mrk mid=\"6614\" mtype=\"seg\">Παρακαλώ χρησιμοποιήστε %{maxLength} χαρακτήρες ή λιγότερους για το όνομα.</mrk> <mrk mid=\"6615\" mtype=\"seg\">Χρησιμοποιήστε την περιγραφή για επιπλέον περιεχόμενο.</mrk>"
       update_failed: "Απέτυχε η ενημέρωση της συνεργασίας"
     forms: 
       buttons: 
         delete_from_canvas: |-
             Διαγραφή
-            από το Canvas
+            από το Witbord
         delete_from_google_docs: |-
             Διαγραφή και από
             το Google Docs
@@ -3508,7 +3508,7 @@ el:
         description: "Περιγραφή:"
         document_name: "Όνομα αρχείου:"
       messages: 
-        delete_google_doc_as_well: "Αυτή η συνεργασία αποθηκεύεται ως Google Doc. Θέλατε να το διαγράψετε μόνο από το Canvas, ή και από τα Google Docs;"
+        delete_google_doc_as_well: "Αυτή η συνεργασία αποθηκεύεται ως Google Doc. Θέλατε να το διαγράψετε μόνο από το Witbord, ή και από τα Google Docs;"
       titles: 
         new: "Ξεκινήστε μια Νέα Συνεργασία"
     google_drive: 
@@ -3568,7 +3568,7 @@ el:
   common_cartridge_name: "Εισαγωγέας Common Cartridge"
   communication_5255723c: Επικοινωνία
   communication_channel: 
-    body: "Ο κωδικός επιβεβαίωσής σας στο Canvas είναι %{verification_code}"
+    body: "Ο κωδικός επιβεβαίωσής σας στο Witbord είναι %{verification_code}"
     default_twitter_handle: Twitter
     default_yo_name: "Όνομα Υο"
   communication_channel_id_197ef6f9: "ID καναλιού επικοινωνίας"
@@ -3579,7 +3579,7 @@ el:
         back: Πίσω
         continue: Συνέχεια
         create_account: "Δημιουργία του Λογασιασμού μου"
-        have_account: "Έχω Λογασιασμό Canvas"
+        have_account: "Έχω Λογασιασμό Witbord"
         merge: Συνδυασμός
         new_account: Όχι
         ? "no"
@@ -3593,7 +3593,7 @@ el:
             Υπάρχει ήδη λογαριασμός συνδεδεμένος με το %{email}.
             
             **Είστε ο/η %{name}?**
-        account_needed: "Έχετε προσκληθεί να συμμετάσχετε στο **%{course}**. Για να αποδεχθείτε αυτή την πρόσκληση, πρέπει να έχετε λογαριασμό Canvas. Πατήστε στον παρακάτω σύνδεσμο για να δημιουργήσετε λογαριασμό Canvas."
+        account_needed: "Έχετε προσκληθεί να συμμετάσχετε στο **%{course}**. Για να αποδεχθείτε αυτή την πρόσκληση, πρέπει να έχετε λογαριασμό Witbord. Πατήστε στον παρακάτω σύνδεσμο για να δημιουργήσετε λογαριασμό Witbord."
         add_email: "Θα θέλατε να προσθέσετε διεύθυνση ηλεκτρονικού ταχυδρομείου στον τρέχοντα λογαριασμό σας;"
         choose_login: "Επιλέξτε που θα θέλατε να συνδεθείτε."
         logged_in_other_user: "**%{email}** είναι νέος λογαριασμός, αλλά προς το παρόν είστε συνδεδεμένοι ως **%{user}**."
@@ -3654,7 +3654,7 @@ el:
           
           Δεν θα μπορέσετε να την ξανανοίξετε.
       delete: "Είστε σίγουρος/η ότι επιθυμείτε να διαγράψετε αυτή τη συνεδρία;"
-    disabled_error: "Η συνεδρία μέσω Διαδικτύου δεν έχει ενεργοποιηθεί για αυτή την ιστοσελίδα Canvas"
+    disabled_error: "Η συνεδρία μέσω Διαδικτύου δεν έχει ενεργοποιηθεί για αυτή την ιστοσελίδα Witbord"
     edit_conference_form: 
       advanced_settings: "Διαχείριση Προηγμένων Ρυθμίσεων..."
       conference_type: Τύπος
@@ -3708,7 +3708,7 @@ el:
       buttons: 
         close: "Τερματισμός τώρα"
         join: "Συμμετοχή τώρα"
-    type_disabled_error: "Αυτό το είδος συνεδρίου δεν είναι πλέον διαθέσιμο για αυτή την ιστοσελίδα Canvas"
+    type_disabled_error: "Αυτό το είδος συνεδρίου δεν είναι πλέον διαθέσιμο για αυτή την ιστοσελίδα Witbord"
   config_url_e96ceaf3: "Ρύθμιση URL"
   configuration_location_ee0f6592: "Τοποθεσία Ρύθμισης"
   configuration_type_25a084a4: "Τύπος Ρυθμίσεων"
@@ -4015,7 +4015,7 @@ el:
         user_services: "Εγγεγραμένες Υπηρεσίες Διαδικτύου"
       help: 
         list_services: "Η λίστα σας με τις υπηρεσίες στις οποίες έχετε εγγραφεί δεν είναι ενεργοποιημένη. Η ενεργοποίηση αυτής της λίστας θα επιτρέψει στα υπόλοιπα μέλη του μαθήματος και της ομάδας να συνδεθούν μαζί σας πιο εύκολα εκτός τάξης."
-        services: "Δεν έχετε συνδέσει το προφίλ χρήστη σας με εξωτερικές υπηρεσίες. Μπορείτε να συνδέσετε τον λογαριασμό σας στο Canvas με υπηρεσίες όπως το Twitter.Αυτό θα επιτρέψει στα υπόλοιπα μέλη του μαθήματος και της ομάδας να συνδεθούν μαζί σας πιο εύκολα εκτός τάξης."
+        services: "Δεν έχετε συνδέσει το προφίλ χρήστη σας με εξωτερικές υπηρεσίες. Μπορείτε να συνδέσετε τον λογαριασμό σας στο Witbord με υπηρεσίες όπως το Twitter.Αυτό θα επιτρέψει στα υπόλοιπα μέλη του μαθήματος και της ομάδας να συνδεθούν μαζί σας πιο εύκολα εκτός τάξης."
       labels: 
         public_list_services: "Επιτρέπω στα μέλη του μαθήματος/της ομάδας να βλέπουν με ποιες υπηρεσίες έχω συνδέσει το προφίλ μου"
         user_privileges: Προνόμια
@@ -4051,9 +4051,9 @@ el:
         registered_services: "Υπηρεσίες στις οποίες έχετε Εγγραφεί"
         service_types: "Είδη Υπηρεσιών"
       help: 
-        no_services: "<mrk mid=\"415\" mtype=\"seg\">Δεν έχετε συνδέσει το προφίλ χρήστη σας με εξωτερικές υπηρεσίες.</mrk> <mrk mid=\"416\" mtype=\"seg\">Μπορείτε να συνδέσετε τον λογαριασμό σας στο Canvas με υπηρεσίες όπως το Twitter.</mrk>"
-        services_private: "<mrk mid=\"417\" mtype=\"seg\">Η λίστα σας με τις υπηρεσίες στις οποίες έχετε εγγραφεί δεν είναι ενεργοποιημένη.</mrk> <mrk mid=\"418\" mtype=\"seg\">Η ενεργοποίηση αυτής της λίστας θα επιτρέψει στα υπόλοιπα μέλη του μαθήματος και της ομάδας να δουν ποιες υπηρεσίες έχετε συνδέσει στον λογαριασμό σας στο Canvas.</mrk>"
-        user_services: "<mrk mid=\"419\" mtype=\"seg\">Αν το επιλέξουν άλλα μέλη, μπορεί να σας επιτρέψουν να δείτε με ποιες εξωτερικές υπηρεσίες έχουν συνδέσει τον λογαριασμό τους στο Canvas.</mrk> <mrk mid=\"420\" mtype=\"seg\">Κάτι τέτοιο θα διευκολύνει τον συντονισμό ομαδικών πρότζεκτς και την επαφή και εκτός τάξης.</mrk>"
+        no_services: "<mrk mid=\"415\" mtype=\"seg\">Δεν έχετε συνδέσει το προφίλ χρήστη σας με εξωτερικές υπηρεσίες.</mrk> <mrk mid=\"416\" mtype=\"seg\">Μπορείτε να συνδέσετε τον λογαριασμό σας στο Witbord με υπηρεσίες όπως το Twitter.</mrk>"
+        services_private: "<mrk mid=\"417\" mtype=\"seg\">Η λίστα σας με τις υπηρεσίες στις οποίες έχετε εγγραφεί δεν είναι ενεργοποιημένη.</mrk> <mrk mid=\"418\" mtype=\"seg\">Η ενεργοποίηση αυτής της λίστας θα επιτρέψει στα υπόλοιπα μέλη του μαθήματος και της ομάδας να δουν ποιες υπηρεσίες έχετε συνδέσει στον λογαριασμό σας στο Witbord.</mrk>"
+        user_services: "<mrk mid=\"419\" mtype=\"seg\">Αν το επιλέξουν άλλα μέλη, μπορεί να σας επιτρέψουν να δείτε με ποιες εξωτερικές υπηρεσίες έχουν συνδέσει τον λογαριασμό τους στο Witbord.</mrk> <mrk mid=\"420\" mtype=\"seg\">Κάτι τέτοιο θα διευκολύνει τον συντονισμό ομαδικών πρότζεκτς και την επαφή και εκτός τάξης.</mrk>"
       labels: 
         allow_view_services: "Επιτρέπω στα μέλη του μαθήματος/της ομάδας να βλέπουν με ποιες υπηρεσίες έχω συνδέσει το προφίλ μου"
       links: 
@@ -4442,7 +4442,7 @@ el:
   correct_answers_will_be_available_from_to_5762e8c6: "Οι σωστές απαντήσεις θα είναι διαθέσιμες %{from} - %{to}."
   correct_answers_will_be_available_on_date_48137: "Οι σωστές απαντήσεις θα είναι διαθέσιμες στις %{date}."
   couldn_t_find_an_authority_to_update_44d9407e: "Δεν βρέθηκε καμία εξουσιοδότηση για ενημέρωση"
-  couldn_t_find_canvas_csv_import_headers_487f1b6c: "Δεν βρέθηκαν επικεφαλίδες εισαγωγής CSV στο Canvas"
+  couldn_t_find_canvas_csv_import_headers_487f1b6c: "Δεν βρέθηκαν επικεφαλίδες εισαγωγής CSV στο Witbord"
   couldn_t_generate_diff_message_a0528b20: "<mrk mid=\"5876\" mtype=\"seg\">Δεν ήταν δυνατή η πραγματοποίηση σύγκρισης diff:</mrk> <mrk mid=\"5877\" mtype=\"seg\">%{message}</mrk>"
   couldn_t_update_standards_for_authority_auth_81206187: "Δεν ήταν δυνατή η ενημέρωση των προτύπων εξουσιοδότησης %{auth}"
   count_assignments_with_errors_e8f3c18c: 
@@ -4547,10 +4547,10 @@ el:
   course_conferences_3d914c96: "Συνεδρίες Μαθήματος"
   course_content_a92eca20: "Περιεχόμενο Μαθήματος"
   course_copy_argument_error: "Η αντιγραφή μαθήματος απαιτεί να υπάρχει πρωτότυπο μάθημα."
-  course_copy_description: "Προσθήκη μεταφοράς για την αντιγραφή μαθημάτων του canvas"
+  course_copy_description: "Προσθήκη μεταφοράς για την αντιγραφή μαθημάτων του Witbord"
   course_copy_display: "Αντιγραφή Μαθήματος"
-  course_copy_file_description: "Αντιγράψτε ένα μάθημα Canvas"
-  course_copy_name: "Αντιγραφή Μαθήματος Canvas"
+  course_copy_file_description: "Αντιγράψτε ένα μάθημα Witbord"
+  course_copy_name: "Αντιγραφή Μαθήματος Witbord"
   course_copy_no_course_error: "Δεν βρέθηκε το πρωτότυπο μάθημα."
   course_copy_not_allowed_error: "Δεν σας επιτρέπεται αν αντιγράψετε το πρωτότυπο μάθημα."
   course_details_25cdf103: "Λεπτομέρειες Μαθήματος"
@@ -4562,7 +4562,7 @@ el:
       assignment_groups: "Αποτυχία εξαγωγής ομάδων υποβολής"
       assignment_is_locked: "Η εργασία «%{title}» δεν μπορεί να αντιγραφεί γιατί είναι κλειδωμένη."
       assignments: "Αποτυχία εξαγωγής ορισμένων εργασιών"
-      canvas_meta: "Αποτυχία εξαγωγής μεταδεδομένων για το Canvas"
+      canvas_meta: "Αποτυχία εξαγωγής μεταδεδομένων για το Witbord"
       course_export: "Σφάλμα κατά τη διαδικασία εξαγωγής του μαθήματος."
       course_settings: "Αποτυχία εξαγωγής των ρυθμίσεων του μαθήματος"
       events: "Αποτυχία εξαγωγής γεγονότων ημερολογίου"
@@ -4894,7 +4894,7 @@ el:
         name: Όνομα
         next: Επόμενη
         section: Τομέας
-        user_might_not_exist: "Αν ο τύπος σας είναι σωστός, επικοινωνήστε με τον Διαχειριστή του Canvas για να βεβαιωθείτε ότι ο χρήστης διαθέτει λογαριασμό στο Canvas."
+        user_might_not_exist: "Αν ο τύπος σας είναι σωστός, επικοινωνήστε με τον Διαχειριστή του Witbord για να βεβαιωθείτε ότι ο χρήστης διαθέτει λογαριασμό στο Witbord."
         user_role: "Ρόλος:"
         validating: Επικύρωση...
         will_not_be_added: "<mrk mid=\"542\" mtype=\"seg\">Παρουσιάστηκαν σφάλματα σε αυτούς τους χρήστες και δεν θα προστεθούν.</mrk> <mrk mid=\"543\" mtype=\"seg\">Παρακαλώ βεβαιωθείτε ότι η μορφοποίηση είναι σωστή.</mrk>"
@@ -4939,7 +4939,7 @@ el:
         pending_acceptance_explanation: "Ο χρήστης δεν έχει ακόμη αποδεχθεί την πρόσκληση για το μάθημα"
         pending_acceptance_of_invitation: εκκρεμεί
       roster_users: 
-        canvas_user_id: "ID Χρήστη του Canvas"
+        canvas_user_id: "ID Χρήστη του Witbord"
         last_activity: "Τελευταία Δραστηριότητα"
         login_name: "ID Εισόδου"
         name: Όνομα
@@ -5060,7 +5060,7 @@ el:
         edit_navigation: "Επεξεργασία Πλοήγησης στο Μάθημα"
       tooltips: 
         cannot_unpublish_course: "Δεν μπορείτε να αναιρέσετε τη δημοσίευση αυτού του μαθήματος αν υπάρχουν βαθμολογημένες υποβολές σπουδαστών"
-      transifex_message: "Μπείτε στην [Κοινότητα Μετάφρασης του Canvas](%{transifex_url})"
+      transifex_message: "Μπείτε στην [Κοινότητα Μετάφρασης του Witbord](%{transifex_url})"
       turnitin: "αυτά τα σχόλια θα εμφανιστούν στους σπουδαστές κατά την διάρκεια της υποβολής εργασίας στο Turnitin"
       view_grading_scheme: "προβολή κανονισμού βαθμολόγησης"
       wiki_editing_roles_change_existing: "Αλλαγή επεξεργάσιμων αυτή τη στιγμή σελίδων από «%{current_setting}» σε «%{new_setting}»."
@@ -5483,7 +5483,7 @@ el:
   deep_orange_4c7eea99: "Βαθύ πορτοκαλί"
   deep_purple_bb3e2907: "Βαθύ μοβ"
   default_account_quotas_e34112fd: "Ποσοστώσεις Προεπιλεγμένου Λογαριασμού"
-  default_canvas_setting_fa6e6f81: "Προεπιλεγμένη Ρύθμιση Canvas"
+  default_canvas_setting_fa6e6f81: "Προεπιλεγμένη Ρύθμιση Witbord"
   default_conference_title: "Συνεδρία για το μάθημα %{course_name}"
   default_email_9efb7fbd: "Προεπιλεγμένη Ηλεκτρονική Διεύθυνση"
   default_grade_cannot_be_set_to_ex_723caa59: "Ο προεπιλεγμένος βαθμός δεν μπορεί να είναι %{ex}"
@@ -5527,7 +5527,7 @@ el:
   deleting_6421031e: διαγραφή...
   deleting_e2bd8cc9: Διαγραφή...
   delicious_7f9ac66f: "Η υπηρεσία Delicious"
-  demo_sites_require_recaptcha_settings_to_be_config_8bf9c7e3: "<mrk mid=\"7254\" mtype=\"seg\">Οι demo ιστοσελίδες απαιτούν το σετάρισμα των ρυθμίσεων Recaptcha.</mrk> <mrk mid=\"7255\" mtype=\"seg\">Παρακαλώ επικοινωνήστε με τον διαχειριστή της ιστοσελίδα σας για αυτή τη σύνδεσή σας στο Canvas.</mrk>"
+  demo_sites_require_recaptcha_settings_to_be_config_8bf9c7e3: "<mrk mid=\"7254\" mtype=\"seg\">Οι demo ιστοσελίδες απαιτούν το σετάρισμα των ρυθμίσεων Recaptcha.</mrk> <mrk mid=\"7255\" mtype=\"seg\">Παρακαλώ επικοινωνήστε με τον διαχειριστή της ιστοσελίδα σας για αυτή τη σύνδεσή σας στο Witbord.</mrk>"
   demos: 
     _register: 
       add_site: "Προσθήκη Ιστοσελίδας"
@@ -5593,7 +5593,7 @@ el:
       provost: Κοσμήτορας
       school_administrator: "Διαχειριστής Σχολείου"
       school_technology_coordinator: "Συντονιστής Σχολικής Τεχνολογίας"
-      sign_up_to_canvas: "Εγγραφείτε για να δοκιμάσετε το Canvas"
+      sign_up_to_canvas: "Εγγραφείτε για να δοκιμάσετε το Witbord"
       south_america_central_america_and_caribbean: "Νότια Αμερική, Κεντρική Αμερική και Καραϊβική"
       student: Μαθητής
       subscribe: "Θέλω να λαμβάνω, νέα, συμβουλές και πληροφορίες από την Instructure"
@@ -5645,7 +5645,7 @@ el:
     saving: "Αποθήκευση σε εξέλιξη..."
   different_course_b875770e: "διαφορετικό μάθημα"
   diigo_993c4646: Diigo
-  diigo_is_a_social_bookmarking_tool_tailored_specif_1bff1643: "<mrk mid=\"6748\" mtype=\"seg\">Το Diigo είναι ένα εργαλείο συλλογικών σελιδοδεικτών ειδικά φτιαγμένο για σκοπούς έρευνας και εκπαίδευσης.</mrk> <mrk mid=\"6749\" mtype=\"seg\">Ο επεξεργαστής πλούσιου περιεχομένου του Canvas θα σας επιτρέψει να πραγματοποιήσετε αναζήτηση στις καρτέλες σας στο Diigo για να συνδέεστε εύκολα μέσω αυτών από το Canvas σε άλλες πηγές που θεωρείτε χρήσιμες.</mrk>"
+  diigo_is_a_social_bookmarking_tool_tailored_specif_1bff1643: "<mrk mid=\"6748\" mtype=\"seg\">Το Diigo είναι ένα εργαλείο συλλογικών σελιδοδεικτών ειδικά φτιαγμένο για σκοπούς έρευνας και εκπαίδευσης.</mrk> <mrk mid=\"6749\" mtype=\"seg\">Ο επεξεργαστής πλούσιου περιεχομένου του Witbord θα σας επιτρέψει να πραγματοποιήσετε αναζήτηση στις καρτέλες σας στο Diigo για να συνδέεστε εύκολα μέσω αυτών από το Witbord σε άλλες πηγές που θεωρείτε χρήσιμες.</mrk>"
   disableWhileLoading: 
     loading: Φόρτωση...
   disable_a5c05db3: Απενεργοποίηση
@@ -5950,7 +5950,7 @@ el:
   do_not_consider_84d7b395: "Να Μην Ληφθεί Υπόψη"
   do_nothing_9672b478: "Καμία δράση"
   does_not_meet_expectations_b0736d20: "Δεν Ικανοποιεί τις Προσδοκίες"
-  does_the_username_require_more_scoping_information_40d51df: "Πρέπει να υπάρξει για το όνομα χρήστη περισσότερη πληροφορία για οριοθέτηση; (π.χ. 'cn=Canvas,ou=people,dc=example,dc=com'). "
+  does_the_username_require_more_scoping_information_40d51df: "Πρέπει να υπάρξει για το όνομα χρήστη περισσότερη πληροφορία για οριοθέτηση; (π.χ. 'cn=Witbord,ou=people,dc=example,dc=com'). "
   domain_3b54c511: Domain
   domain_69fe564b: "Domain:"
   domain_is_required_1d4c8b25: "Απαιτείται domain"
@@ -6112,7 +6112,7 @@ el:
   either_the_url_or_domain_should_be_set_c29cf8c1: "Θα πρέπει να ρυθμιστούν είτε το url είτε το domain."
   element_option_missing_error_an_element_to_attach__be433478: "<mrk mid=\"4293\" mtype=\"seg\">σφάλμα έλλειψης επιλογής «στοιχείο»:</mrk> <mrk mid=\"4294\" mtype=\"seg\">Θα πρέπει να οριστεί κάποιο στοιχείο για την προβολή TreeBrowserView κατά τη ρύθμιση της επιλογής σε «σωστό» στην προβολή BBTreeBrowserView</mrk>"
   email: 
-    default_from_name: "Instructure Canvas"
+    default_from_name: "Instructure Witbord"
   email_22a7d52d: "Ηλεκτρονική Διεύθυνση"
   email_address_6e0443a5: "Ηλεκτρονική διεύθυνση"
   email_already_in_use_330248e: "Αυτή η ηλεκτρονική διεύθυνση χρησιμοποιείται ήδη"
@@ -6369,7 +6369,7 @@ el:
       write_only_comments: "<mrk mid=\"4184\" mtype=\"seg\">Τα σχόλια για αυτή τη σελίδα είναι ιδιωτικά.</mrk> <mrk mid=\"4185\" mtype=\"seg\">Μπορείτε να κάνετε σχόλια, αλλά μόνο ο ιδιοκτήτης του portfolio θα μπορεί να τα δει.</mrk>"
     show_me: "δείξε μου"
     static_page: 
-      created_with_canvas: "Δημιουργήθηκε με το Canvas"
+      created_with_canvas: "Δημιουργήθηκε με το Witbord"
       headers: 
         page_comments: "Σχολια σελίδας"
       links: 
@@ -6664,7 +6664,7 @@ el:
         download: Λήψη
         download_file: "Λήψη του *όνομα αρχείου*"
         no_preview_available: "Δεν υπάρχει διαθέσιμη προεπισκόπηση για αυτό το αρχείο."
-  file_s_will_be_included_on_all_pages_in_the_canvas_80569935: "Το/α αρχείο/α θα περιληφθεί/ούν σε όλες τις σελίδες της εφαρμογής desktop του Canvas."
+  file_s_will_be_included_on_all_pages_in_the_canvas_80569935: "Το/α αρχείο/α θα περιληφθεί/ούν σε όλες τις σελίδες της εφαρμογής desktop του Witbord."
   file_status: 
     hidden_status: "<mrk mid=\"6970\" mtype=\"seg\">Κρυφό.</mrk> <mrk mid=\"6971\" mtype=\"seg\">Διατίθεται με σύνδεσμο</mrk>"
     published_status: Δημοσιευμένο/α
@@ -7503,9 +7503,9 @@ el:
     message_will_be_sent_to_all_the_teachers_tas_in_the_course: "Το μήνυμα θα αποσταλεί σε όλους τους Καθηγητές/βοηθούς διδασκαλίας του μαθήματος."
     please_select_one: "Παρακαλώ επιλέξτε..."
     report_problem: "Αναφορά Προβλήματος"
-    report_problem_sub: "Αν το Canvas δεν συμπεριφέρεται σωστά, ενημερώστε μας"
-    search_the_canvas_guides: "Αναζήτηση στους Οδηγούς Canvas"
-    see_if_your_issue_is_addressed_in_the_canvas_guides: "Δείτε αν το πρόβλημά σας αναφέρεται στους *Οδηγούς Canvas*."
+    report_problem_sub: "Αν το Witbord δεν συμπεριφέρεται σωστά, ενημερώστε μας"
+    search_the_canvas_guides: "Αναζήτηση στους Οδηγούς Witbord"
+    see_if_your_issue_is_addressed_in_the_canvas_guides: "Δείτε αν το πρόβλημά σας αναφέρεται στους *Οδηγούς Witbord*."
     send_message: "Αποστολή Μηνύματος"
     sending: "Γίνεται αποστολή..."
     somethings_broken_but_i_can_work_around_it_for_now: "Κάτι δεν λειτουργεί σωστά, αλλά τα καταφέρνω προς το παρόν"
@@ -7617,7 +7617,7 @@ el:
   if_you_do_not_select_usage_rights_now_this_file_wi_40c42125: "Αν δεν επιλέξετε δικαιώματα χρήσης τώρα, θα αναιρεθεί η δημοσίευση αυτού του αρχείου μετά τη μεταφόρτωσή του."
   if_you_enable_this_feature_be_sure_that_your_sales_566967e6: "Αν ενεργοποιήσετε αυτή τη λειτουργία, βεβαιωθείτε ότι έχουν προστεθεί στον λογαριασμό σας salesforce αυτά τα προσαρμοσμένα πεδία με τα ίδια ακριβώς ονόματα που εμφανίζονται στην αριστερή στήλη του πίνακα"
   if_you_leave_the_zip_file_download_currently_being_c47c1dfb: "Αν απομακρυνθείτε, η λήψη του αρχείου zip που προετοιμάζεται αυτή τη στιγμή θα ακυρωθεί."
-  if_you_ve_been_using_another_course_management_sys_67edfab1: "<mrk mid=\"4311\" mtype=\"seg\">Αν χρησιμοποιούσατε άλλο σύστημα διαχείρισης μαθημάτων, ίσως έχετε υλικό σε αυτό που θέλετε να μεταφέρετε στο Canvas.</mrk> <mrk mid=\"4312\" mtype=\"seg\">Μπορούμε να σας βοηθήσουμε σε αυτή τη διαδικασία μεταφοράς του περιεχομένου σας στο Canvas.</mrk>"
+  if_you_ve_been_using_another_course_management_sys_67edfab1: "<mrk mid=\"4311\" mtype=\"seg\">Αν χρησιμοποιούσατε άλλο σύστημα διαχείρισης μαθημάτων, ίσως έχετε υλικό σε αυτό που θέλετε να μεταφέρετε στο Witbord.</mrk> <mrk mid=\"4312\" mtype=\"seg\">Μπορούμε να σας βοηθήσουμε σε αυτή τη διαδικασία μεταφοράς του περιεχομένου σας στο Witbord.</mrk>"
   if_you_would_like_to_keep_your_unsubmitted_comment_b7e349ce: "Αν θέλετε να κρατήσετε τα σχόλια που δεν έχετε υποβάλει, παρακαλώ αποθηκεύστε τα πριν απομακρυνθείτε από αυτή τη σελίδα."
   ignore_assignment_738b3c99: "Αγνοήστε την Εργασία"
   ignore_assignment_a4837cb3: "Αγνοήστε την Εργασία %{assignment}"
@@ -7674,7 +7674,7 @@ el:
   incomplete_da3c2ea2: "Μη ολοκληρωμένο"
   incompleteregistration: 
     get_started: Ξεκινήστε
-    welcome_to_canvas: "Καλώς ορίσατε στο Canvas!"
+    welcome_to_canvas: "Καλώς ορίσατε στο Witbord!"
   incorrect_answer_7c17e63b: "Λάθος Απάντηση"
   increase_indent_6af90f7c: "Αύξηση Εσοχής Κειμένου"
   increase_indent_6d550a4a: "Αύξηση Εσοχής Κειμένου"
@@ -7705,7 +7705,7 @@ el:
   installed_7b284a91: Εγκαταστάθηκε
   institution_14179014: Ίδρυμα
   instructions: 
-    authorize_google_drive: "Πριν μπορέσετε να συνεργαστείτε σε έγγραφα, θα πρέπει να εξουσιοδοτήσετε το Canvas να έχει πρόσβαση στον λογαριασμό σας στο Google Drive."
+    authorize_google_drive: "Πριν μπορέσετε να συνεργαστείτε σε έγγραφα, θα πρέπει να εξουσιοδοτήσετε το Witbord να έχει πρόσβαση στον λογαριασμό σας στο Google Drive."
   instructions_2f88ee72: Οδηγίες
   instructor_messages_a4c28674: "Μηνύματα Καθηγητή/ιας"
   instructor_name_36bc0f39: "Όνομα Καθηγητή/ιας"
@@ -7713,7 +7713,7 @@ el:
   instructors_cdd595d0: Εκπαιδευτές
   instructure: 
     alerts: 
-      file_previews_disabled: "Οι προεπισκοπήσεις αρχείων είναι απενεργοποιημένες για αυτή την ιστοσελίδα Canvas"
+      file_previews_disabled: "Οι προεπισκοπήσεις αρχείων είναι απενεργοποιημένες για αυτή την ιστοσελίδα Witbord"
     browsers: 
       unrecognized: "Μη Αναγνωρισμένος Φυλλομετρητής"
     buttons: 
@@ -7730,7 +7730,7 @@ el:
         minute: λεπ
     draft: Προσχέδιο
     errors: 
-      cannot_view_document_in_canvas: "Αυτό το έγγραφο δεν μπορεί να εμφανιστεί μέσα στο Canvas."
+      cannot_view_document_in_canvas: "Αυτό το έγγραφο δεν μπορεί να εμφανιστεί μέσα στο Witbord."
       document_preview_processing: "<mrk mid=\"5994\" mtype=\"seg\">Η προεπισκόπηση του εγγράφου δημιουργείται αυτή τη στιγμή.</mrk> <mrk mid=\"5995\" mtype=\"seg\">Παρακαλώ δοκιμάστε ξανά αργότερα.</mrk>"
       field_is_required: "Αυτό το πεδίο είναι υποχρεωτικό"
       invalid_datetime: "Μη έγκυρη ημερομηνία/ώρα"
@@ -7769,12 +7769,12 @@ el:
       enter_search_terms: "εισαγωγή όρων αναζήτησης"
   instructure_inline_media_comment: 
     alerts: 
-      kaltura_disabled: "Το Kaltura είναι απενεργοποιημένο για αυτή την ιστοσελίδα Canvas"
+      kaltura_disabled: "Το Kaltura είναι απενεργοποιημένο για αυτή την ιστοσελίδα Witbord"
     links: 
       minimize_embedded_kaltura_content: "Ελαχιστοποίηση ενσωματωμένου περιεχομένου"
   instructure_js: 
     alerts: 
-      file_previews_disabled: "Οι προεπισκοπήσεις αρχείων είναι απενεργοποιημένες για αυτή την ιστοσελίδα Canvas"
+      file_previews_disabled: "Οι προεπισκοπήσεις αρχείων είναι απενεργοποιημένες για αυτή την ιστοσελίδα Witbord"
     buttons: 
       next_module: "Επόμενη Ενότητα"
       previous_module: "Προηγούμενη Ενότητα"
@@ -7909,7 +7909,7 @@ el:
       previous: Προηγούμενο
   jquery_doc_previews: 
     errors: 
-      cannot_view_document_in_canvas: "Αυτό το έγγραφο δεν μπορεί να εμφανιστεί μέσα στο Canvas."
+      cannot_view_document_in_canvas: "Αυτό το έγγραφο δεν μπορεί να εμφανιστεί μέσα στο Witbord."
       document_preview_processing: "<mrk mid=\"5994\" mtype=\"seg\">Η προεπισκόπηση του εγγράφου δημιουργείται αυτή τη στιγμή.</mrk> <mrk mid=\"5995\" mtype=\"seg\">Παρακαλώ δοκιμάστε ξανά αργότερα.</mrk>"
   jquery_media_comments: 
     loading: "Φόρτωση πολυμέσων..."
@@ -7972,9 +7972,9 @@ el:
         reset_explanation: "Η επαναφορά του τεστ σπουδαστή θα διαγράψει το ιστορικό αυτού του σπουδαστή, επιτρέποντάς σας να δείτε το μάθημα ως τελείως νέος σπουδαστής."
         warning_title: "Αυτή τη στιγμή είστε συνδεδεμένοι στην Προβολή Σπουδαστή"
     head: 
-      default_page_title: "Σύστημα Διαχείρισης Εκπαιδευτικού Περιεχομένου Canvas"
+      default_page_title: "Σύστημα Διαχείρισης Εκπαιδευτικού Περιεχομένου Witbord"
     mobile_auth: 
-      log_in_to_canvas: "Σύνδεση Στο Canvas"
+      log_in_to_canvas: "Σύνδεση Στο Witbord"
   lbs_report_header_course_code: "Κωδικός Μαθήματος"
   lbs_report_header_final_score: "Τελική Βαθμολογία"
   lbs_report_header_student_name: "Όνομα Σπουδαστή"
@@ -8003,7 +8003,7 @@ el:
   lib: 
     angel: 
       failed_import_link: "Η εισαγωγή συνδέσμου απέτυχε"
-      failed_import_link_body: "Αυτός ο σύνδεσμος οδηγούσε σε μια λειτουργία Angel που δεν μπόρεσε να συνδεθεί από το Canvas ή που παραλείφθηκε από την εξαγωγή."
+      failed_import_link_body: "Αυτός ο σύνδεσμος οδηγούσε σε μια λειτουργία Angel που δεν μπόρεσε να συνδεθεί από το Witbord ή που παραλείφθηκε από την εξαγωγή."
     api: 
       attachments: 
         only_one_folder: "Δεν μπορείτε να ορίσετε τη διαδρομή και το id του φακέλου"
@@ -8056,16 +8056,16 @@ el:
     incoming_message_processor: 
       failure_message: 
         body: |-
-            <mrk mid="1537" mtype="seg">Το μήνυμα με τίτλο «%{subject}» δεν μπόρεσε να παραδοθεί.</mrk>  <mrk mid="1538" mtype="seg">Το μήνυμα εστάλη σε άγνωστη διεύθυνση ηλεκτρονικού ταχυδρομείου.</mrk>  <mrk mid="1539" mtype="seg">Αν προσπαθείτε να επικοινωνήσετε με κάποιον μέσω του Canvas, μπορείτε να δοκιμάσετε να συνδεθείτε στον λογαριασμό σας και να του στείλετε μήνυμα χρησιμοποιώντας το εργαλείο «Εισερχόμενα».</mrk>
+            <mrk mid="1537" mtype="seg">Το μήνυμα με τίτλο «%{subject}» δεν μπόρεσε να παραδοθεί.</mrk>  <mrk mid="1538" mtype="seg">Το μήνυμα εστάλη σε άγνωστη διεύθυνση ηλεκτρονικού ταχυδρομείου.</mrk>  <mrk mid="1539" mtype="seg">Αν προσπαθείτε να επικοινωνήσετε με κάποιον μέσω του Witbord, μπορείτε να δοκιμάσετε να συνδεθείτε στον λογαριασμό σας και να του στείλετε μήνυμα χρησιμοποιώντας το εργαλείο «Εισερχόμενα».</mrk>
             
             <mrk mid="1540" mtype="seg">Ευχαριστούμε,
-            Η ομάδα υποστήριξης του Canvas</mrk>
+            Η ομάδα υποστήριξης του Witbord</mrk>
       locked_topic: 
         body: |-
-            <mrk mid="7192" mtype="seg">Δεν ήταν δυνατή η αποστολή του μηνύματος με τίτλο «%{subject}», επειδή το θέμα συζήτησης είναι κλειδωμένο. </mrk> <mrk mid="7193" mtype="seg">Αν προσπαθείτε να επικοινωνήσετε με κάποιον μέσω του Canvas, μπορείτε να δοκιμάσετε να συνδεθείτε στον λογαριασμό σας και να του στείλετε μήνυμα χρησιμοποιώντας το εργαλείο «Εισερχόμενα».</mrk>
+            <mrk mid="7192" mtype="seg">Δεν ήταν δυνατή η αποστολή του μηνύματος με τίτλο «%{subject}», επειδή το θέμα συζήτησης είναι κλειδωμένο. </mrk> <mrk mid="7193" mtype="seg">Αν προσπαθείτε να επικοινωνήσετε με κάποιον μέσω του Witbord, μπορείτε να δοκιμάσετε να συνδεθείτε στον λογαριασμό σας και να του στείλετε μήνυμα χρησιμοποιώντας το εργαλείο «Εισερχόμενα».</mrk>
             
             <mrk mid="7194" mtype="seg">Ευχαριστούμε,
-            Η ομάδα υποστήριξης του Canvas</mrk>
+            Η ομάδα υποστήριξης του Witbord</mrk>
     progress_runner: 
       completed_message: 
         one: "έγινε επεξεργασία 1 στοιχείου"
@@ -8167,7 +8167,7 @@ el:
         sending: "Γίνεται αποστολή..."
         sent: Εστάλη!
       new: 
-        page_title: "Σύνδεση στο Canvas"
+        page_title: "Σύνδεση στο Witbord"
       new_login_content: 
         back_to_login: "Πίσω στη Σύνδεση"
         browse_courses: "Προσπελάστε μαθήματα"
@@ -8182,7 +8182,7 @@ el:
     logout_confirm: 
       cancel: Ακύρωση
       details: 
-        log_out: "Είστε σίγουρος/η ότι θέλετε να αποσυνδεθείτε από το Canvas;"
+        log_out: "Είστε σίγουρος/η ότι θέλετε να αποσυνδεθείτε από το Witbord;"
       log_out: Αποσύνδεση
       page_title: Αποσύνδεση
     otp: 
@@ -8336,7 +8336,7 @@ el:
       record_upload_media_comment: "Ηχογράφηση/Μεταφόρτωση Πολυμεσικού Σχολίου"
   media_comments: 
     alerts: 
-      kaltura_disabled: "Το Kaltura είναι απενεργοποιημένο για αυτή την ιστοσελίδα Canvas"
+      kaltura_disabled: "Το Kaltura είναι απενεργοποιημένο για αυτή την ιστοσελίδα Witbord"
     buttons: 
       submit: "Υποβολή Αρχείου Πολυμέσων"
     cancel: Ακύρωση
@@ -8419,7 +8419,7 @@ el:
   membership_by_invitation_only_9bc27199: "Συνδρομή μόνο κατόπιν πρόσκλησης"
   merge_user_accounts_a49e8fb1: "Συγχώνευση Λογαριασμών Χρηστών"
   message: 
-    default_subject: "Ειδοποίηση Canvas"
+    default_subject: "Ειδοποίηση Witbord"
   message_5c38209d: Μήνυμα
   message_896d2ed0: "%{message}"
   message_body_1f782712: "Κύριο Μέρος Μηνύματος"
@@ -8461,34 +8461,34 @@ el:
           click_to_finish_registration: "Κάντε κλικ εδώ για να ολοκληρώσετε τη διαδικασία εγγραφής"
           email: "Ηλεκτρονική Διεύθυνση"
           name: Όνομα
-          subject: "Πρόσκληση του Διαχειριστή του Λογαριασμού του Canvas"
-          url_info_label: "Θα πρέπει να εγγραφείτε στο Canvas πριν συμμετάσχετε ως διαχειριστής λογαριασμού."
+          subject: "Πρόσκληση του Διαχειριστή του Λογαριασμού του Witbord"
+          url_info_label: "Θα πρέπει να εγγραφείτε στο Witbord πριν συμμετάσχετε ως διαχειριστής λογαριασμού."
           username: "Όνομα Χρήστη"
         name_info: "Όνομα:%{name}"
-        subject: "Πρόσκληση του Διαχειριστή του Λογαριασμού του Canvas"
+        subject: "Πρόσκληση του Διαχειριστή του Λογαριασμού του Witbord"
         url_info: |-
-            Θα πρέπει να εγγραφείτε στο Canvas πριν συμμετάσχετε ως διαχειριστής λογαριασμού.  Μπορείτε να ολοκληρώσετε τη διαδικασία εγγραφής εδώ:
+            Θα πρέπει να εγγραφείτε στο Witbord πριν συμμετάσχετε ως διαχειριστής λογαριασμού.  Μπορείτε να ολοκληρώσετε τη διαδικασία εγγραφής εδώ:
             %{url}
         username_info: "Όνομα Χρήστη: %{username}"
     added_to_conversation: 
       email: 
         html: 
-          body: "Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Canvas."
+          body: "Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Witbord."
           link_text: "Προβολή Συνομιλίας"
-          subject: "Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Canvas."
+          subject: "Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Witbord."
           unknown_user: "Άγνωστος Χρήστης"
-        subject: "Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Canvas."
+        subject: "Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Witbord."
         unknown_user: "Άγνωστος Χρήστης"
       sms: 
-        body: "Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Canvas."
+        body: "Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Witbord."
         more_info: "Περισσότερες πληροφορίες στη διεύθυνση %{url}"
         unknown_user: "Άγνωστος Χρήστης"
       summary: 
-        body: "Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Canvas."
-        subject: "Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Canvas."
+        body: "Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Witbord."
+        subject: "Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Witbord."
         unknown_user: "Άγνωστος Χρήστης"
       twitter: 
-        tweet: "Ειδοποίηση Canvas - Προστεθήκατε στη συνομιλία από τον χρήστη %{user_name}."
+        tweet: "Ειδοποίηση Witbord - Προστεθήκατε στη συνομιλία από τον χρήστη %{user_name}."
         unknown_user: "Άγνωστος Χρήστης"
     alert: 
       email: 
@@ -8552,13 +8552,13 @@ el:
       sms: 
         details: "Περισσότερες πληροφορίες στη διεύθυνση  %{url}"
       twitter: 
-        body: "Ειδοποίηση Canvas - Δημιουργήσατε αυτή την Ανακοίνωση: %{title}, %{course}."
+        body: "Ειδοποίηση Witbord - Δημιουργήσατε αυτή την Ανακοίνωση: %{title}, %{course}."
     announcement_reply: 
       email: 
         body: "Ο χρήστης %{user} δημοσίευσε ένα νέο σχόλιο στην ανακοίνωση: %{discussion_topic} για το μάθημα %{course}:"
         html: 
           body: "Ο χρήστης %{user} δημοσίευσε ένα νέο σχόλιο στην ανακοίνωση: %{discussion_topic} για το μάθημα %{course}:"
-          discussion_entry_reply_message: "Μπείτε στη συζήτηση χρησιμοποιώντας τον παρακάτω σύνδεσμο ή σχολιάστε απαντώντας σε αυτό το μήνυμα. Όταν επιτρέπεται, εαν χρειάζεστε να συμπεριλάβετε μια επισύναψη, παρακαλώ συνδεθείτε στο Canvas και απαντήστε στην ανακοίνωση."
+          discussion_entry_reply_message: "Μπείτε στη συζήτηση χρησιμοποιώντας τον παρακάτω σύνδεσμο ή σχολιάστε απαντώντας σε αυτό το μήνυμα. Όταν επιτρέπεται, εαν χρειάζεστε να συμπεριλάβετε μια επισύναψη, παρακαλώ συνδεθείτε στο Witbord και απαντήστε στην ανακοίνωση."
           link: "Κάντε κλικ εδώ για να μπορέσετε να δείτε και εσείς την ανακοίνωση"
           subject: "Νέο Σχόλιο στην Ανακοίνωση : %{discussion_topic}: %{course}"
         subject: "<mrk mid=\"6920\" mtype=\"seg\">Νέο Σχόλιο στην Ανακοίνωση %{discussion_topic}:</mrk> <mrk mid=\"6921\" mtype=\"seg\">%{course}</mrk>"
@@ -8567,7 +8567,7 @@ el:
       summary: 
         subject: "Νέο Σχόλιο στην Ανακοίνωση: %{discussion_topic}: %{course}"
       twitter: 
-        body: "Ειδοποίηση Canvas - Σχόλιο σε Ανακοίνωση:  %{discussion_topic}, %{course}."
+        body: "Ειδοποίηση Witbord - Σχόλιο σε Ανακοίνωση:  %{discussion_topic}, %{course}."
     appointment_canceled_by_user: 
       email: 
         html: 
@@ -8599,7 +8599,7 @@ el:
         message: "Ο χρήστης %{user} ακύρωσε την κράτησή του για το «%{appointment_name}»."
         more_info: "Περισσότερες πληροφορίες στη διεύθυνση %{url}"
       twitter: 
-        message: "Ειδοποίηση Canvas - Ο χρήστης %{user} ακύρωσε την κράτησή του για το «%{appointment_name}»."
+        message: "Ειδοποίηση Witbord - Ο χρήστης %{user} ακύρωσε την κράτησή του για το «%{appointment_name}»."
     appointment_deleted_for_user: 
       email: 
         html: 
@@ -8630,7 +8630,7 @@ el:
         message: "Η χρονοθυρίδα σας για το «%{appointment_name} ακυρώθηκε»."
         more_info: "Περισσότερες πληροφορίες στη διεύθυνση %{url}"
       twitter: 
-        message: "Ειδοποίηση Canvas - Η χρονοθυρίδα σας για το «%{appointment_name} ακυρώθηκε»."
+        message: "Ειδοποίηση Witbord - Η χρονοθυρίδα σας για το «%{appointment_name} ακυρώθηκε»."
     appointment_group_deleted: 
       email: 
         html: 
@@ -8654,7 +8654,7 @@ el:
         message: "Όλα τα ραντεβού για το «%{appointment_name} έχουν ακυρωθεί»."
         more_info: "Περισσότερες πληροφορίες στη διεύθυνση %{url}"
       twitter: 
-        message: "Ειδοποίηση Canvas - Όλα τα ραντεβού για το «%{appointment_name} έχουν ακυρωθεί»."
+        message: "Ειδοποίηση Witbord - Όλα τα ραντεβού για το «%{appointment_name} έχουν ακυρωθεί»."
     appointment_group_published: 
       email: 
         group_signup: "Ομάδα (%{group_category})"
@@ -8686,7 +8686,7 @@ el:
         message: "Χρονοθυρίδες για τη συνάντηση «%{appointment_name}» είναι τώρα διαθέσιμες προς χρήση για εγγραφή (%{dates})."
         subject: "Η συνάντηση «%{appointment_name}» είναι διαθέσιμη προς χρήση για εγγραφή (%{course})"
       twitter: 
-        message: "Ειδοποίηση Canvas - ΟΙ εγγραφές έχουν ανοίξει για το «%{appointment_name}»."
+        message: "Ειδοποίηση Witbord - ΟΙ εγγραφές έχουν ανοίξει για το «%{appointment_name}»."
     appointment_group_updated: 
       email: 
         group_signup: "Ομάδα (%{group_category})"
@@ -8717,7 +8717,7 @@ el:
         message: "Χρονοθυρίδες έχουν προστεθεί στο «%{appointment_name}» και είναι διαθέσιμες προς χρήση για εγγραφή (%{dates})."
         subject: "Η συνάντηση «%{appointment_name}» έχει ενημερωθεί (%{course})"
       twitter: 
-        message: "Ειδοποίηση Canvas - Νέες χρονοθυρίδες διαθέσιμες για το «%{appointment_name}»."
+        message: "Ειδοποίηση Witbord - Νέες χρονοθυρίδες διαθέσιμες για το «%{appointment_name}»."
     appointment_reserved_by_user: 
       email: 
         html: 
@@ -8746,7 +8746,7 @@ el:
         message: "Ο χρήστης %{user} εγγράφηκε στη συνάντηση «%{appointment_name}»."
         more_info: "Περισσότερες πληροφορίες στη διεύθυνση %{url}"
       twitter: 
-        message: "Ειδοποίηση Canvas - Ο χρήστης %{user} εγγράφηκε στη συνάντηση «%{appointment_name}»."
+        message: "Ειδοποίηση Witbord - Ο χρήστης %{user} εγγράφηκε στη συνάντηση «%{appointment_name}»."
     appointment_reserved_for_user: 
       email: 
         html: 
@@ -8778,7 +8778,7 @@ el:
         message: "Ο χρήστης %{user} σας έγραψε στη συνάντηση «%{appointment_name}» (%{date_and_time})."
         subject: "Εγγραφήκατε στη συνάντηση «%{appointment_name}» (%{course})"
       twitter: 
-        message: "Ειδοποίηση Canvas - Εγγραφήκατε στη συνάντηση «%{appointment_name}»."
+        message: "Ειδοποίηση Witbord - Εγγραφήκατε στη συνάντηση «%{appointment_name}»."
     assignment_changed: 
       email: 
         body: |-
@@ -8799,7 +8799,7 @@ el:
       summary: 
         subject: "<mrk mid=\"1699\" mtype=\"seg\">Η Εργασία Άλλαξε:</mrk> <mrk mid=\"1700\" mtype=\"seg\">%{title}, %{course}</mrk>"
       twitter: 
-        assignment_change: "<mrk mid=\"1701\" mtype=\"seg\">Ειδοποίηση Canvas - Αλλαγή:</mrk> <mrk mid=\"1702\" mtype=\"seg\">%{assignment_name}, %{course_name}</mrk>"
+        assignment_change: "<mrk mid=\"1701\" mtype=\"seg\">Ειδοποίηση Witbord - Αλλαγή:</mrk> <mrk mid=\"1702\" mtype=\"seg\">%{assignment_name}, %{course_name}</mrk>"
     assignment_created: 
       email: 
         labels: 
@@ -8823,7 +8823,7 @@ el:
         due_at: "λήξη υποβολής: %{assignment_due_date_time}"
         no_due_date: "καταληκτική ημερομηνία: Δεν υπάρχει καταληκτική ημερ/νία"
       twitter: 
-        assignment_change: "<mrk mid=\"1711\" mtype=\"seg\">Ειδοποίηση Canvas - Αλλαγή Ημερομηνίας:</mrk> <mrk mid=\"1712\" mtype=\"seg\">%{assignment_name}, %{course_name}</mrk>"
+        assignment_change: "<mrk mid=\"1711\" mtype=\"seg\">Ειδοποίηση Witbord - Αλλαγή Ημερομηνίας:</mrk> <mrk mid=\"1712\" mtype=\"seg\">%{assignment_name}, %{course_name}</mrk>"
         due_at: "λήξη υποβολής: %{assignment_due_date_time}"
         no_due_date: "καταληκτική ημερομηνία: Δεν υπάρχει καταληκτική ημερ/νία"
     assignment_due_date_override_changed: 
@@ -8845,7 +8845,7 @@ el:
         due_at: "ημερομηνία λήξης υποβολής: %{assignment_due_date_time}"
         no_due_date: "καταληκτική ημερομηνία: Δεν υπάρχει καταληκτική ημερ/νία"
       twitter: 
-        assignment_change: "<mrk mid=\"6569\" mtype=\"seg\">Ειδοποίηση Canvas - Αλλαγή Ημερομηνίας:</mrk> <mrk mid=\"6570\" mtype=\"seg\">%{assignment_name}, %{course_name} (%{override})</mrk>"
+        assignment_change: "<mrk mid=\"6569\" mtype=\"seg\">Ειδοποίηση Witbord - Αλλαγή Ημερομηνίας:</mrk> <mrk mid=\"6570\" mtype=\"seg\">%{assignment_name}, %{course_name} (%{override})</mrk>"
         due_at: "λήξη υποβολής: %{assignment_due_date_time}"
         no_due_date: "καταληκτική ημερομηνία: Δεν υπάρχει καταληκτική ημερ/νία"
     assignment_graded: 
@@ -8865,7 +8865,7 @@ el:
         assignment_graded: "<mrk mid=\"1718\" mtype=\"seg\">Η Εργασία Βαθμολογήθηκε:</mrk> <mrk mid=\"1719\" mtype=\"seg\">%{assignment_name}, %{course_name}</mrk>"
         the_assignment_is_graded: "Η εργασία %{assignment_name} έχει βαθμολογηθεί."
       twitter: 
-        assignment_graded: "<mrk mid=\"1721\" mtype=\"seg\">Ειδοποίηση Canvas - Βαθμολογήθηκε:</mrk> <mrk mid=\"1722\" mtype=\"seg\">%{assignment_name}, %{course_name}</mrk>"
+        assignment_graded: "<mrk mid=\"1721\" mtype=\"seg\">Ειδοποίηση Witbord - Βαθμολογήθηκε:</mrk> <mrk mid=\"1722\" mtype=\"seg\">%{assignment_name}, %{course_name}</mrk>"
     assignment_locked: "Αυτή η εργασία είναι κλειδωμένη προς το παρόν"
     assignment_locked_at: "Η εργασία κλειδώθηκε %{at}."
     assignment_locked_until: "Αυτή η εργασία είναι κλειδωμένη μέχρι %{date}."
@@ -8887,7 +8887,7 @@ el:
         turned_in_at: "υποβλήθηκε στις: %{submission_date}"
         user_resubmitted: "<mrk mid=\"1728\" mtype=\"seg\">Επανυποβολή:</mrk> <mrk mid=\"1729\" mtype=\"seg\">%{user_name}, %{assignment_name}</mrk>"
       twitter: 
-        user_resubmitted: "<mrk mid=\"1730\" mtype=\"seg\">Ειδοποίηση Canvas - Επανυποβολή:</mrk> <mrk mid=\"1731\" mtype=\"seg\">%{user_name}, %{assignment_name}</mrk>"
+        user_resubmitted: "<mrk mid=\"1730\" mtype=\"seg\">Ειδοποίηση Witbord - Επανυποβολή:</mrk> <mrk mid=\"1731\" mtype=\"seg\">%{user_name}, %{assignment_name}</mrk>"
     assignment_submitted: 
       email: 
         html: 
@@ -8905,7 +8905,7 @@ el:
         turned_in_at: "υποβλήθηκε στις: %{submission_date}"
         user_submitted: "Υποβολή: %{user_name}, %{assignment_name}"
       twitter: 
-        user_submitted: "<mrk mid=\"1734\" mtype=\"seg\">Ειδοποίηση Canvas - Υποβολή:</mrk> <mrk mid=\"1735\" mtype=\"seg\">%{user_name}, %{assignment_name}</mrk>"
+        user_submitted: "<mrk mid=\"1734\" mtype=\"seg\">Ειδοποίηση Witbord - Υποβολή:</mrk> <mrk mid=\"1735\" mtype=\"seg\">%{user_name}, %{assignment_name}</mrk>"
     assignment_submitted_late: 
       email: 
         html: 
@@ -8923,7 +8923,7 @@ el:
         turned_in_at: "υποβλήθηκε στις: %{submission_date}"
         user_submitted: "<mrk mid=\"5564\" mtype=\"seg\">Εκπρόθεσμη Υποβολή:</mrk> <mrk mid=\"5565\" mtype=\"seg\">%{user_name}, %{assignment_name}</mrk>"
       twitter: 
-        user_submitted: "<mrk mid=\"1742\" mtype=\"seg\">Ειδοποίηση Canvas - Εκπρόθεσμη Υποβολή:</mrk> <mrk mid=\"1743\" mtype=\"seg\">%{user_name}, %{assignment_name}</mrk>"
+        user_submitted: "<mrk mid=\"1742\" mtype=\"seg\">Ειδοποίηση Witbord - Εκπρόθεσμη Υποβολή:</mrk> <mrk mid=\"1743\" mtype=\"seg\">%{user_name}, %{assignment_name}</mrk>"
     assignment_unmuted: 
       email: 
         body: |-
@@ -8988,7 +8988,7 @@ el:
             στο %{service} και έχετε προσκληθεί κάνοντας χρήστη της ηλεκτρονικής σας διεύθυνσης, %{email}.</mrk>
         subject: "Πρόσκληση Συνεργασίας: %{course_or_group}"
       twitter: 
-        body: "<mrk mid=\"1761\" mtype=\"seg\">Ειδοποίηση Canvas - Πρόσκληση Συνεργασίας:</mrk> <mrk mid=\"1762\" mtype=\"seg\">%{document}, %{course_or_group}</mrk>"
+        body: "<mrk mid=\"1761\" mtype=\"seg\">Ειδοποίηση Witbord - Πρόσκληση Συνεργασίας:</mrk> <mrk mid=\"1762\" mtype=\"seg\">%{document}, %{course_or_group}</mrk>"
     confirm_email_communication_channel: 
       email: 
         body: "Η ηλεκτρονική διεύθυνση %{email} έχει καταχωριστεί στο %{website} για τον χρήστη %{user}."
@@ -8996,8 +8996,8 @@ el:
         html: 
           body: "Η ηλεκτρονική διεύθυνση %{email} έχει καταχωριστεί στο %{website} για τον χρήστη %{user}."
           details: "Κάντε κλικ εδώ για να επιβεβαιώσετε την εγγραφή"
-          subject: "<mrk mid=\"624\" mtype=\"seg\">Επιβεβαίωση Ηλεκτρονικής Διεύθυνσης:</mrk> <mrk mid=\"625\" mtype=\"seg\">Canvas</mrk>"
-        subject: "<mrk mid=\"4596\" mtype=\"seg\">Επιβεβαίωση Ηλεκτρονικής Διεύθυνσης:</mrk> <mrk mid=\"4597\" mtype=\"seg\">Canvas</mrk>"
+          subject: "<mrk mid=\"624\" mtype=\"seg\">Επιβεβαίωση Ηλεκτρονικής Διεύθυνσης:</mrk> <mrk mid=\"625\" mtype=\"seg\">Witbord</mrk>"
+        subject: "<mrk mid=\"4596\" mtype=\"seg\">Επιβεβαίωση Ηλεκτρονικής Διεύθυνσης:</mrk> <mrk mid=\"4597\" mtype=\"seg\">Witbord</mrk>"
     confirm_registration: 
       email: 
         body: "<mrk mid=\"6873\" mtype=\"seg\">Ευχαριστούμε που εγγραφήκατε στο %{product_name}!</mrk>  <mrk mid=\"6874\" mtype=\"seg\">Αυτό το μήνυμα ηλεκτρονικού ταχυδρομείου επιβεβαιώνει ότι ο χρήστης %{user} εγγράφεται για νέο λογαριασμό στο %{website}.</mrk>"
@@ -9010,7 +9010,7 @@ el:
     confirm_sms_communication_channel: 
       sms: 
         body: |-
-            <mrk mid="4694" mtype="seg">Επιβεβαίωση του κωδικού w/ για εγγραφή στο Canvas:</mrk>
+            <mrk mid="4694" mtype="seg">Επιβεβαίωση του κωδικού w/ για εγγραφή στο Witbord:</mrk>
             
             <mrk mid="4695" mtype="seg">%{confirmation_code}
             
@@ -9046,20 +9046,20 @@ el:
           audio_comment: "Αυτό το μήνυμα περιέχει πολυμεσικά σχόλια. Για να ακούσετε ή να απαντήσετε, κάντε κλικ σε αυτόν τον σύνδεσμο:"
           download: λήψη
           pre_you_can: Μπορείτε
-          subject: "%{user_name}, μόλις στείλατε μήνυμα στο Canvas."
+          subject: "%{user_name}, μόλις στείλατε μήνυμα στο Witbord."
           unknown_user: "Άγνωστος Χρήστης"
           view_message: "Προβολή αυτού του μηνύματος στις Συνομιλίες"
-        subject: "%{user_name}, μόλις στείλατε μήνυμα στο Canvas."
+        subject: "%{user_name}, μόλις στείλατε μήνυμα στο Witbord."
         unknown_user: "Άγνωστος Χρήστης"
         view_message: "Προβολή αυτού του μηνύματος στις Συνομιλίες"
       sms: 
         more_info: "Περισσότερες πληροφορίες στη διεύθυνση  %{url}"
       summary: 
-        body: "%{user_name}, μόλις στείλατε μήνυμα στο Canvas:"
-        subject: "%{user_name}, μόλις στείλατε μήνυμα στο Canvas."
+        body: "%{user_name}, μόλις στείλατε μήνυμα στο Witbord:"
+        subject: "%{user_name}, μόλις στείλατε μήνυμα στο Witbord."
         unknown_user: "Άγνωστος Χρήστης"
       twitter: 
-        tweet: "Ειδοποίηση Canvas - Μήνυμα από τον χρήστη %{user_name}."
+        tweet: "Ειδοποίηση Witbord - Μήνυμα από τον χρήστη %{user_name}."
     conversation_message: 
       email: 
         attached_files: "Επισυναπτόμενα Αρχεία:"
@@ -9069,27 +9069,27 @@ el:
           audio_comment: "Αυτό το μήνυμα περιέχει πολυμεσικά σχόλια. Για να ακούσετε ή να απαντήσετε, κάντε κλικ σε αυτόν τον σύνδεσμο:"
           download: λήψη
           pre_you_can: Μπορείτε
-          subject: "Ο χρήστης %{user_name} μόλις σας έστειλε μήνυμα στο Canvas."
+          subject: "Ο χρήστης %{user_name} μόλις σας έστειλε μήνυμα στο Witbord."
           unknown_user: "Άγνωστος Χρήστης"
           view_message: "Προβολή αυτού του μηνύματος στις Συνομιλίες"
-        subject: "Ο χρήστης %{user_name} μόλις σας έστειλε μήνυμα στο Canvas."
+        subject: "Ο χρήστης %{user_name} μόλις σας έστειλε μήνυμα στο Witbord."
         unknown_user: "Άγνωστος Χρήστης"
         view_message: "Προβολή αυτού του μηνύματος στις Συνομιλίες"
       sms: 
         more_info: "Περισσότερες πληροφορίες στη διεύθυνση %{url}"
         unknown_user: "Άγνωστος Χρήστης"
       summary: 
-        body: "Ο χρήστης %{user_name} μόλις σας έστειλε μήνυμα στο Canvas:"
-        subject: "Ο χρήστης %{user_name} μόλις σας έστειλε μήνυμα στο Canvas."
+        body: "Ο χρήστης %{user_name} μόλις σας έστειλε μήνυμα στο Witbord:"
+        subject: "Ο χρήστης %{user_name} μόλις σας έστειλε μήνυμα στο Witbord."
         unknown_user: "Άγνωστος Χρήστης"
       twitter: 
-        tweet: "Ειδοποίηση Canvas - Μήνυμα από τον χρήστη %{user_name}."
+        tweet: "Ειδοποίηση Witbord - Μήνυμα από τον χρήστη %{user_name}."
     course_already_started: 
       email: 
         body: |-
             <mrk mid="3684" mtype="seg">Γεια σας %{user},
             
-            %{course}, το μάθημά σας στο Canvas, ξεκίνησε πριν μερικές ημέρες, και παρατηρήσαμε ότι δεν έχετε συνδεθεί ακόμη.</mrk> <mrk mid="3685" mtype="seg">Θέλαμε απλώς να σας στείλουμε μια τελευταία υπενθύμιση σε περίπτωση που το ξεχάσατε.</mrk>
+            %{course}, το μάθημά σας στο Witbord, ξεκίνησε πριν μερικές ημέρες, και παρατηρήσαμε ότι δεν έχετε συνδεθεί ακόμη.</mrk> <mrk mid="3685" mtype="seg">Θέλαμε απλώς να σας στείλουμε μια τελευταία υπενθύμιση σε περίπτωση που το ξεχάσατε.</mrk>
             
             <mrk mid="3686" mtype="seg">Για να συνδεθείτε, μεταβείτε στο %{site} και εισαγάγετε το όνομα χρήστη και τον κωδικό πρόσβασής σας.</mrk> <mrk mid="3687" mtype="seg">Αν δεν έχετε ορίσει ακόμη κωδικό πρόσβασης, μπορείτε να ορίσετε εδώ:</mrk> <mrk mid="3688" mtype="seg">%{password_url}
             
@@ -9097,52 +9097,52 @@ el:
             
             <mrk mid="3690" mtype="seg">Ελπίζουμε να σας δούμε σύντομα,
             
-            Η ομάδα του Canvas</mrk>
+            Η ομάδα του Witbord</mrk>
         course_already_started: "Το μάθημά σας έχει ήδη ξεκινήσει"
     course_required_materials: 
       email: 
         body: |-
             <mrk mid="642" mtype="seg">Γεια σας %{user},
             
-            Έχουμε καλά νέα!</mrk> <mrk mid="643" mtype="seg">%{course}, το μάθημα στο οποίο εγγραφήκατε στο Canvas θα ξεκινήσει σύντομα.</mrk>
+            Έχουμε καλά νέα!</mrk> <mrk mid="643" mtype="seg">%{course}, το μάθημα στο οποίο εγγραφήκατε στο Witbord θα ξεκινήσει σύντομα.</mrk>
             
-            <mrk mid="644" mtype="seg">Για να σε βεβαιωθείτε ότι ωφελείστε στον μέγιστο βαθμό από το μάθημα, ελέγξτε μήπως υπάρχουν για αυτό ιδιαίτερες οδηγίες ή υλικό από τον εκπαιδευτή.</mrk>  <mrk mid="645" mtype="seg">Μπορείτε να αναζητήσετε τέτοιο υλικό στις λεπτομέρειες του μαθήματος στο Canvas ή απλώς κάνοντας κλικ στον παρακάτω σύνδεσμο.</mrk>
+            <mrk mid="644" mtype="seg">Για να σε βεβαιωθείτε ότι ωφελείστε στον μέγιστο βαθμό από το μάθημα, ελέγξτε μήπως υπάρχουν για αυτό ιδιαίτερες οδηγίες ή υλικό από τον εκπαιδευτή.</mrk>  <mrk mid="645" mtype="seg">Μπορείτε να αναζητήσετε τέτοιο υλικό στις λεπτομέρειες του μαθήματος στο Witbord ή απλώς κάνοντας κλικ στον παρακάτω σύνδεσμο.</mrk>
             
             <mrk mid="646" mtype="seg">%{url}
             
             Συνεχίστε να μαθαίνετε,
             
-            Η ομάδα του Canvas</mrk>
+            Η ομάδα του Witbord</mrk>
         course_required_materials: "Υλικό και οδηγίες για το μάθημα %{course}"
     course_started: 
       email: 
         body: |-
             <mrk mid="3692" mtype="seg">Γεια σας %{user},
             
-            Αυτή είναι μια φιλική υπενθύμιση ότι το %{course}, το μάθημά σας στο Canvas, ξεκινάει σήμερα.</mrk> <mrk mid="3693" mtype="seg">Μπορείτε να συνδεθείτε στο %{site} και να ξεκινήσετε!</mrk>
+            Αυτή είναι μια φιλική υπενθύμιση ότι το %{course}, το μάθημά σας στο Witbord, ξεκινάει σήμερα.</mrk> <mrk mid="3693" mtype="seg">Μπορείτε να συνδεθείτε στο %{site} και να ξεκινήσετε!</mrk>
             
-            <mrk mid="3694" mtype="seg">Μην ξεχάσετε να ρυθμίσετε το προφίλ σας στο Canvas, ώστε οι υπόλοιποι συμμετέχοντες στο μάθημα να ξέρουν ποιος είστε.</mrk> <mrk mid="3695" mtype="seg">Μπορείτε να ενημερώσετε το προφίλ σας στο %{profile_url}
+            <mrk mid="3694" mtype="seg">Μην ξεχάσετε να ρυθμίσετε το προφίλ σας στο Witbord, ώστε οι υπόλοιποι συμμετέχοντες στο μάθημα να ξέρουν ποιος είστε.</mrk> <mrk mid="3695" mtype="seg">Μπορείτε να ενημερώσετε το προφίλ σας στο %{profile_url}
             
             Συνεχίστε να μαθαίνετε,
             
-            Η ομάδα του Canvas</mrk>
+            Η ομάδα του Witbord</mrk>
         course_starts_today: "Το μάθημά σας ξεκινάει σήμερα"
     course_starts_in_week: 
       email: 
         body: |-
             <mrk mid="3698" mtype="seg">%{user},
             
-            Έφτασε σχεδόν η ώρα!</mrk> <mrk mid="3699" mtype="seg">%{Course}, ένα μάθημα στο οποίο εγγραφήκατε στο Canvas, ξεκινάει την επόμενη εβδομάδα.</mrk> <mrk mid="3700" mtype="seg">Ξέρουμε πόσο ενθουσιασμένος πρέπει να είστε και είμαστε και εμείς ενθουσιασμένοι.</mrk>
+            Έφτασε σχεδόν η ώρα!</mrk> <mrk mid="3699" mtype="seg">%{Course}, ένα μάθημα στο οποίο εγγραφήκατε στο Witbord, ξεκινάει την επόμενη εβδομάδα.</mrk> <mrk mid="3700" mtype="seg">Ξέρουμε πόσο ενθουσιασμένος πρέπει να είστε και είμαστε και εμείς ενθουσιασμένοι.</mrk>
             
             <mrk mid="3701" mtype="seg">Τι μπορείτε να κάνετε για να προετοιμαστείτε;</mrk>
             
-            <mrk mid="3702" mtype="seg">Αν δεν έχετε δημιουργήσει ήδη προφίλ στο Canvas, μπορείτε να συνδεθείτε και να το δημιουργήσετε στο Canvas.net.</mrk> <mrk mid="3703" mtype="seg">Το προφίλ σας θα βοηθήσει άλλους συμμετέχοντες στο μάθημα να ξέρουν ποιος είστε.</mrk> <mrk mid="3704" mtype="seg">Εκεί, θα μπορέσετε να ρυθμίσετε και τις προτιμήσεις ειδοποιήσεών σας.</mrk>
+            <mrk mid="3702" mtype="seg">Αν δεν έχετε δημιουργήσει ήδη προφίλ στο Witbord, μπορείτε να συνδεθείτε και να το δημιουργήσετε στο Witbord.net.</mrk> <mrk mid="3703" mtype="seg">Το προφίλ σας θα βοηθήσει άλλους συμμετέχοντες στο μάθημα να ξέρουν ποιος είστε.</mrk> <mrk mid="3704" mtype="seg">Εκεί, θα μπορέσετε να ρυθμίσετε και τις προτιμήσεις ειδοποιήσεών σας.</mrk>
             
             <mrk mid="3705" mtype="seg">Τέλος, μπορείτε να δείτε το απαιτούμενο υλικό και τις οδηγίες για το μάθημά σας εδώ:</mrk> <mrk mid="3706" mtype="seg">%{url}
             
             Συνεχίστε να μαθαίνετε,
             
-            Η ομάδα του Canvas</mrk>
+            Η ομάδα του Witbord</mrk>
         course_starts_next_week: "Το μάθημά σου ξεκινάει την επόμενη εβδομάδα"
     dialog: 
       title: "Αποστολή απαντητικού μηνύματος"
@@ -9152,7 +9152,7 @@ el:
           link: "Κάντε κλικ εδώ για να συμμετάσχετε στη συνομιλία"
     email: 
       footer: |-
-          <mrk mid="7197" mtype="seg">Λάβατε αυτό το email επειδή συμμετέχετε σε ένα ή περισσότερα μαθήματα μέσω του Canvas.</mrk>  <mrk mid="7198" mtype="seg">Για να αλλάξετε ή να απενεργοποιήσετε τις ειδοποιήσεις ηλεκτρονικού ταχυδρομείου, επισκεφθείτε το:</mrk>
+          <mrk mid="7197" mtype="seg">Λάβατε αυτό το email επειδή συμμετέχετε σε ένα ή περισσότερα μαθήματα μέσω του Witbord.</mrk>  <mrk mid="7198" mtype="seg">Για να αλλάξετε ή να απενεργοποιήσετε τις ειδοποιήσεις ηλεκτρονικού ταχυδρομείου, επισκεφθείτε το:</mrk>
           <mrk mid="7199" mtype="seg">%{url}</mrk>
     enrollment_accepted: 
       email: 
@@ -9218,13 +9218,13 @@ el:
       summary: 
         subject: "Εγγραφή στο Μάθημα"
       twitter: 
-        body: "Ειδοποίηση Canvas - Εγγράφηκε: course ως %{role_type}"
+        body: "Ειδοποίηση Witbord - Εγγράφηκε: course ως %{role_type}"
     enrollment_registration: 
       email: 
-        details: "<mrk mid=\"1834\" mtype=\"seg\">Θα πρέπει να εγγραφείτε στο Canvas πριν συμμετάσχετε στην τάξη.</mrk>  <mrk mid=\"1835\" mtype=\"seg\">Για να ξεκινήσετε, επισκεφθείτε τη σελίδα του μαθήματος εδώ:</mrk>"
+        details: "<mrk mid=\"1834\" mtype=\"seg\">Θα πρέπει να εγγραφείτε στο Witbord πριν συμμετάσχετε στην τάξη.</mrk>  <mrk mid=\"1835\" mtype=\"seg\">Για να ξεκινήσετε, επισκεφθείτε τη σελίδα του μαθήματος εδώ:</mrk>"
         html: 
           body: "<mrk mid=\"4881\" mtype=\"seg\">Έχετε προσκληθεί να συμμετάσχετε σε κάποιο μάθημα στο %{website}.</mrk> <mrk mid=\"4882\" mtype=\"seg\">Το μάθημα αυτό ονομάζεται %{course}.</mrk> <mrk mid=\"4883\" mtype=\"seg\">Ρόλος στο μάθημα:</mrk> <mrk mid=\"4884\" mtype=\"seg\">%{role_type}</mrk>"
-          details: "Θα πρέπει να εγγραφείτε στο Canvas πριν συμμετάσχετε στην τάξη."
+          details: "Θα πρέπει να εγγραφείτε στο Witbord πριν συμμετάσχετε στην τάξη."
           email: "Ηλεκτρονική Διεύθυνση"
           link: "Κάντε κλικ εδώ για να ξεκινήσετε"
           name: Όνομα
@@ -9289,8 +9289,8 @@ el:
           login_at_account: "%{login_email} στον λογαριασμό %{account_name}"
           login_managed_by_account: "Η διαχείριση των διαπιστευτηρίων σύνδεσης γίνεται από τον λογαριασμό %{account_name}"
           password_from_account: "<mrk mid=\"668\" mtype=\"seg\">Θα έπρεπε να έχετε λάβει τον κωδικό πρόσβασης για τη σύνδεση από τους διαχειριστές των υπολογιστικών σας συστημάτων στον λογαριασμό %{account_name} και η Instructure δεν έχει πρόσβαση στον κωδικό πρόσβασής σας.</mrk> <mrk mid=\"669\" mtype=\"seg\">Αν ο κωδικός πρόσβασής σας δεν λειτουργεί, παρακαλώ επικοινωνήστε με τους διαχειριστές των υπολογιστικών συστημάτων για αλλαγή ή επιβεβαίωση του κωδικού σας.</mrk>"
-          requested_password_reset: "Ζητήσατε επιβεβαίωση του κωδικού πρόσβασής σας για να συνδεθείτε στο Canvas."
-          subject: "<mrk mid=\"3727\" mtype=\"seg\">Ξέχασα τον Κωδικό μου:</mrk> <mrk mid=\"3728\" mtype=\"seg\">Canvas</mrk>"
+          requested_password_reset: "Ζητήσατε επιβεβαίωση του κωδικού πρόσβασής σας για να συνδεθείτε στο Witbord."
+          subject: "<mrk mid=\"3727\" mtype=\"seg\">Ξέχασα τον Κωδικό μου:</mrk> <mrk mid=\"3728\" mtype=\"seg\">Witbord</mrk>"
         labels: 
           associated_with_accounts: "Η διεύθυνση αυτή σχετίζεται με τους παρακάτω λογαριασμούς"
           change_password_at: "αλλαγή του κωδικού πρόσβασης αυτής της σύνδεσης σε"
@@ -9298,8 +9298,8 @@ el:
         login_at_account: "%{login_email} στον λογαριασμό %{account_name}"
         login_managed_by_account: "Η διαχείριση των διαπιστευτηρίων σύνδεσης γίνεται από τον λογαριασμό %{account_name}"
         password_from_account: "<mrk mid=\"1861\" mtype=\"seg\">Θα έπρεπε να έχετε λάβει τον κωδικό πρόσβασης για τη σύνδεση από τους διαχειριστές των υπολογιστικών σας συστημάτων στον λογαριασμό %{account_name} και η Instructure δεν έχει πρόσβαση στον κωδικό πρόσβασής σας.</mrk>  <mrk mid=\"1862\" mtype=\"seg\">Αν ο κωδικός πρόσβασής σας δεν λειτουργεί, παρακαλώ επικοινωνήστε με τους διαχειριστές των υπολογιστικών συστημάτων για αλλαγή ή επιβεβαίωση του κωδικού σας.</mrk>"
-        requested_password_reset: "Ζητήσατε επιβεβαίωση του κωδικού πρόσβασής σας για να συνδεθείτε στο Canvas."
-        subject: "<mrk mid=\"1864\" mtype=\"seg\">Ξέχασα τον Κωδικό μου:</mrk> <mrk mid=\"1865\" mtype=\"seg\">Canvas</mrk>"
+        requested_password_reset: "Ζητήσατε επιβεβαίωση του κωδικού πρόσβασής σας για να συνδεθείτε στο Witbord."
+        subject: "<mrk mid=\"1864\" mtype=\"seg\">Ξέχασα τον Κωδικό μου:</mrk> <mrk mid=\"1865\" mtype=\"seg\">Witbord</mrk>"
     grade_weight_changed: 
       email: 
         grade_changed: "Η πολιτική βαθμολόγησης του μαθήματος %{course_name} έχει αλλάξει."
@@ -9325,7 +9325,7 @@ el:
           grades_based_on_percent: "Η βαθμολόγηση βασίζεται στο σταθμισμένο σύνολο για κάθε ομάδα υποβολής"
           subject: "Η Βαρύτητα του Βαθμού Άλλαξε"
       twitter: 
-        grade_changed: "<mrk mid=\"1877\" mtype=\"seg\">Ειδοποίηση Canvas - Η Πολιτική Βαθμολόγησης Άλλαξε:</mrk> <mrk mid=\"1878\" mtype=\"seg\">%{course_name}</mrk>"
+        grade_changed: "<mrk mid=\"1877\" mtype=\"seg\">Ειδοποίηση Witbord - Η Πολιτική Βαθμολόγησης Άλλαξε:</mrk> <mrk mid=\"1878\" mtype=\"seg\">%{course_name}</mrk>"
     group_assignment_submitted_late: 
       email: 
         body: "Η ομάδα %{group_name} μόλις υπέβαλε εκπρόθεσμα την εργασία %{assignment_name} για το μάθημα %{course_name}"
@@ -9343,7 +9343,7 @@ el:
         body: "Η ομάδα %{group_name} υπέβαλε εκπρόθεσμα την εργασία %{assignment_name} για το μάθημα %{course_name}."
         subject: "<mrk mid=\"1885\" mtype=\"seg\">Εκπρόθεσμη Υποβολή:</mrk> <mrk mid=\"1886\" mtype=\"seg\">%{group_name}, %{assignment_name}</mrk>"
       twitter: 
-        subject: "<mrk mid=\"1887\" mtype=\"seg\">Ειδοποίηση Canvas - Εκπρόθεσμη Υποβολή Ομάδας:</mrk> <mrk mid=\"1888\" mtype=\"seg\">%{group_name}, %{assignment_name}</mrk>"
+        subject: "<mrk mid=\"1887\" mtype=\"seg\">Ειδοποίηση Witbord - Εκπρόθεσμη Υποβολή Ομάδας:</mrk> <mrk mid=\"1888\" mtype=\"seg\">%{group_name}, %{assignment_name}</mrk>"
     group_membership_accepted: 
       email: 
         account_group: "Το αίτημά σας να συμμετάσχετε στην ομάδα %{group_name} για τον λογαριασμό %{account_name} έγινε δεκτό."
@@ -9365,7 +9365,7 @@ el:
         course_group: "Το αίτημά σας να συμμετάσχετε στην ομάδα %{group_name} για το μάθημα %{course_name} έγινε δεκτό."
         subject: "<mrk mid=\"1902\" mtype=\"seg\">Η Συνδρομή Ομάδας έγινε Δεκτή:</mrk> <mrk mid=\"1903\" mtype=\"seg\">%{group_name}</mrk>"
       twitter: 
-        account_group: "<mrk mid=\"1904\" mtype=\"seg\">Ειδοποίηση Canvas - Η Συνδρομή Ομάδας έγινε Δεκτή:</mrk> <mrk mid=\"1905\" mtype=\"seg\">%{group_name} για τον λογαριασμό %{account_name}.</mrk>"
+        account_group: "<mrk mid=\"1904\" mtype=\"seg\">Ειδοποίηση Witbord - Η Συνδρομή Ομάδας έγινε Δεκτή:</mrk> <mrk mid=\"1905\" mtype=\"seg\">%{group_name} για τον λογαριασμό %{account_name}.</mrk>"
     group_membership_rejected: 
       email: 
         account_group: "Το αίτημά σας να συμμετάσχετε στην ομάδα %{group_name} για τον λογαριασμό %{account_name} απορρίφθηκε."
@@ -9387,7 +9387,7 @@ el:
         course_group: "Το αίτημά σας να συμμετάσχετε στην ομάδα %{group_name} για το μάθημα %{course_name} απορρίφθηκε."
         subject: "Η Συνδρομή Ομάδας Απορρίφθηκε για την Ομάδα %{group_name}"
       twitter: 
-        account_group: "<mrk mid=\"1921\" mtype=\"seg\">Ειδοποίηση Canvas - Η Συνδρομή Ομάδας Απορρίφθηκε:</mrk> <mrk mid=\"1922\" mtype=\"seg\">%{group_name} για τον λογαριασμό %{account_name}.</mrk>"
+        account_group: "<mrk mid=\"1921\" mtype=\"seg\">Ειδοποίηση Witbord - Η Συνδρομή Ομάδας Απορρίφθηκε:</mrk> <mrk mid=\"1922\" mtype=\"seg\">%{group_name} για τον λογαριασμό %{account_name}.</mrk>"
     html_message: 
       html_not_exist: "Δεν δημιουργήθηκε ούτε στάλθηκε η έκδοση HTML αυτού του μηνύματος."
     index: 
@@ -9399,12 +9399,12 @@ el:
           click_to_preferences: "Ενημέρωση των ρυθμίσεων ειδοποιήσεών σας"
     merge_email_communication_channel: 
       email: 
-        body: "<mrk mid=\"1925\" mtype=\"seg\">Ένας λογαριασμός δημιουργήθηκε για εσάς στο %{host}, αλλά έχετε ήδη λογαριασμό στο Canvas.</mrk>  <mrk mid=\"1926\" mtype=\"seg\">Αν θέλετε να τα συγχωνεύσετε, παρακαλώ επισκεφθείτε το ακόλουθο url:</mrk>"
+        body: "<mrk mid=\"1925\" mtype=\"seg\">Ένας λογαριασμός δημιουργήθηκε για εσάς στο %{host}, αλλά έχετε ήδη λογαριασμό στο Witbord.</mrk>  <mrk mid=\"1926\" mtype=\"seg\">Αν θέλετε να τα συγχωνεύσετε, παρακαλώ επισκεφθείτε το ακόλουθο url:</mrk>"
         html: 
-          account_created: "Ένας λογαριασμός δημιουργήθηκε για εσάς στο %{host}, αλλά έχετε ήδη λογαριασμό στο Canvas."
+          account_created: "Ένας λογαριασμός δημιουργήθηκε για εσάς στο %{host}, αλλά έχετε ήδη λογαριασμό στο Witbord."
           merge2: "Αν επιθυμείτε τη συγχώνευσή τους, *κάντε κλικ εδώ*"
-          subject: "Νέος Λογαριασμός Canvas"
-        subject: "Νέος Λογαριασμός Canvas"
+          subject: "Νέος Λογαριασμός Witbord"
+        subject: "Νέος Λογαριασμός Witbord"
     message: 
       actions: 
         reply: Απάντηση
@@ -9439,7 +9439,7 @@ el:
         body: "Ένας νέος διαχειριστής, ο χρήστης %{user}, προστέθηκε για τον λογαριασμό %{account}"
         subject: "Νέος Λογαριασμός Χρήστη"
       twitter: 
-        body: "<mrk mid=\"1935\" mtype=\"seg\">Ειδοποίηση Canvas - Νέος Διαχειριστής:</mrk> <mrk mid=\"1936\" mtype=\"seg\">%{user}, %{account}</mrk>"
+        body: "<mrk mid=\"1935\" mtype=\"seg\">Ειδοποίηση Witbord - Νέος Διαχειριστής:</mrk> <mrk mid=\"1936\" mtype=\"seg\">%{user}, %{account}</mrk>"
     new_announcement: 
       email: 
         html: 
@@ -9450,7 +9450,7 @@ el:
       sms: 
         details: "Περισσότερες πληροφορίες στη διεύθυνση %{url}"
       twitter: 
-        body: "<mrk mid=\"1940\" mtype=\"seg\">Ειδοποίηση Canvas - Ανακοίνωση:</mrk> <mrk mid=\"1941\" mtype=\"seg\">%{title}, %{course}.</mrk>"
+        body: "<mrk mid=\"1940\" mtype=\"seg\">Ειδοποίηση Witbord - Ανακοίνωση:</mrk> <mrk mid=\"1941\" mtype=\"seg\">%{title}, %{course}.</mrk>"
     new_context_group_membership: 
       email: 
         body_account: "<mrk mid=\"1942\" mtype=\"seg\">Προστεθήκατε σε μια νέα ομάδα για τον λογαριασμό %{account}.</mrk>  <mrk mid=\"1943\" mtype=\"seg\">Το όνομα της ομάδας είναι %{group_name}.</mrk>"
@@ -9472,8 +9472,8 @@ el:
         body_course: "<mrk mid=\"1955\" mtype=\"seg\">Προστεθήκατε σε μια νέα ομάδα για το μάθημα %{course}.</mrk>  <mrk mid=\"1956\" mtype=\"seg\">Το όνομα της ομάδας είναι %{group_name}.</mrk>"
         subject: "Νέα Συνδρομή Ομάδας για το μάθημα/τον λογαριασμό %{course_or_account}"
       twitter: 
-        body_account: "<mrk mid=\"1958\" mtype=\"seg\">Ειδοποίηση Canvas - Νέα Ομάδα:</mrk> <mrk mid=\"1959\" mtype=\"seg\">Ομάδα %{group} για τον λογαριασμό %{account}</mrk>"
-        body_course: "<mrk mid=\"1960\" mtype=\"seg\">Ειδοποίηση Canvas - Νέα Ομάδα:</mrk> <mrk mid=\"1961\" mtype=\"seg\">Ομάδα %{group} για το μάθημα %{course}</mrk>"
+        body_account: "<mrk mid=\"1958\" mtype=\"seg\">Ειδοποίηση Witbord - Νέα Ομάδα:</mrk> <mrk mid=\"1959\" mtype=\"seg\">Ομάδα %{group} για τον λογαριασμό %{account}</mrk>"
+        body_course: "<mrk mid=\"1960\" mtype=\"seg\">Ειδοποίηση Witbord - Νέα Ομάδα:</mrk> <mrk mid=\"1961\" mtype=\"seg\">Ομάδα %{group} για το μάθημα %{course}</mrk>"
     new_context_group_membership_invitation: 
       email: 
         body_account: "Έχετε προσκληθεί να συμμετάσχετε στην ομάδα %{group} για τον λογαριασμό %{account}."
@@ -9495,8 +9495,8 @@ el:
         body_course: "Έχετε προσκληθεί να συμμετάσχετε στην ομάδα %{group} για το μάθημα %{course}."
         subject: "Νέα Συνδρομή Ομάδας για το μάθημα/τον λογαριασμό %{course_or_account}"
       twitter: 
-        body_account: "<mrk mid=\"6079\" mtype=\"seg\">Ειδοποίηση Canvas - Πρόσκληση:</mrk> <mrk mid=\"6080\" mtype=\"seg\">Ομάδα %{group} για τον λογαριασμό %{account}</mrk>"
-        body_course: "<mrk mid=\"6081\" mtype=\"seg\">Ειδοποίηση Canvas - Πρόσκληση:</mrk> <mrk mid=\"6082\" mtype=\"seg\">Ομάδα %{group} για το μάθημα %{course}.</mrk>"
+        body_account: "<mrk mid=\"6079\" mtype=\"seg\">Ειδοποίηση Witbord - Πρόσκληση:</mrk> <mrk mid=\"6080\" mtype=\"seg\">Ομάδα %{group} για τον λογαριασμό %{account}</mrk>"
+        body_course: "<mrk mid=\"6081\" mtype=\"seg\">Ειδοποίηση Witbord - Πρόσκληση:</mrk> <mrk mid=\"6082\" mtype=\"seg\">Ομάδα %{group} για το μάθημα %{course}.</mrk>"
     new_course: 
       email: 
         body: "Ένα μάθημα, %{course}, προστέθηκε για τον λογαριασμό %{account}"
@@ -9522,7 +9522,7 @@ el:
           teachers: Καθηγητές
         subject: "Νέο Μάθημα"
       twitter: 
-        body: "<mrk mid=\"6584\" mtype=\"seg\">Ειδοποίηση Canvas - Νέο Μάθημα:</mrk> <mrk mid=\"6585\" mtype=\"seg\">%{course}, %{account}</mrk>"
+        body: "<mrk mid=\"6584\" mtype=\"seg\">Ειδοποίηση Witbord - Νέο Μάθημα:</mrk> <mrk mid=\"6585\" mtype=\"seg\">%{course}, %{account}</mrk>"
     new_discussion_entry: 
       email: 
         body: "Ο χρήστης %{user} δημοσίευσε ένα νέο σχόλιο στο νήμα %{discussion_topic} για το μάθημα %{course}:"
@@ -9536,7 +9536,7 @@ el:
       summary: 
         subject: "<mrk mid=\"6589\" mtype=\"seg\">Νέο Σχόλιο για το %{discussion_topic}:</mrk> <mrk mid=\"6590\" mtype=\"seg\">%{course}</mrk>"
       twitter: 
-        body: "<mrk mid=\"6594\" mtype=\"seg\">Ειδοποίηση Canvas - Σχόλιο:</mrk> <mrk mid=\"6595\" mtype=\"seg\">%{discussion_topic}, %{course}.</mrk>"
+        body: "<mrk mid=\"6594\" mtype=\"seg\">Ειδοποίηση Witbord - Σχόλιο:</mrk> <mrk mid=\"6595\" mtype=\"seg\">%{discussion_topic}, %{course}.</mrk>"
     new_discussion_mention: 
       email: 
         html: 
@@ -9559,7 +9559,7 @@ el:
       summary: 
         subject: "<mrk mid=\"6603\" mtype=\"seg\">Νέα Συζήτηση - %{discussion_topic}:</mrk> <mrk mid=\"6604\" mtype=\"seg\">%{course}</mrk>"
       twitter: 
-        subject: "<mrk mid=\"6148\" mtype=\"seg\">Ειδοποίηση Canvas - Θέμα:</mrk> <mrk mid=\"6149\" mtype=\"seg\">%{discussion_topic}, %{course}</mrk>"
+        subject: "<mrk mid=\"6148\" mtype=\"seg\">Ειδοποίηση Witbord - Θέμα:</mrk> <mrk mid=\"6149\" mtype=\"seg\">%{discussion_topic}, %{course}</mrk>"
     new_event_created: 
       email: 
         body: "Έχει προγραμματιστεί ένα νέο γεγονός που πρέπει να γνωρίζετε για το μάθημα %{course_name}:"
@@ -9585,7 +9585,7 @@ el:
       twitter: 
         from_to_time: "από %{start_date_time} έως %{end_date_time}"
         no_time_set: "Δεν έχει καθοριστεί ώρα"
-        subject: "<mrk mid=\"6165\" mtype=\"seg\">Ειδοποίηση Canvas - Γεγονός:</mrk> <mrk mid=\"6166\" mtype=\"seg\">%{event_title}, %{course_name}</mrk>"
+        subject: "<mrk mid=\"6165\" mtype=\"seg\">Ειδοποίηση Witbord - Γεγονός:</mrk> <mrk mid=\"6166\" mtype=\"seg\">%{event_title}, %{course_name}</mrk>"
     new_file_added: 
       email: 
         body: "Ένα νέο αρχείο προστέθηκε στο μάθημα %{name}:"
@@ -9601,7 +9601,7 @@ el:
       summary: 
         subject: "<mrk mid=\"6030\" mtype=\"seg\">Νέο Αρχείο Προστέθηκε:</mrk> <mrk mid=\"6031\" mtype=\"seg\">%{title}, %{name}</mrk>"
       twitter: 
-        body: "<mrk mid=\"6032\" mtype=\"seg\">Ειδοποίηση Canvas - Νέο Αρχείο:</mrk> <mrk mid=\"6033\" mtype=\"seg\">%{title} (%{size}) για %{name}:</mrk>"
+        body: "<mrk mid=\"6032\" mtype=\"seg\">Ειδοποίηση Witbord - Νέο Αρχείο:</mrk> <mrk mid=\"6033\" mtype=\"seg\">%{title} (%{size}) για %{name}:</mrk>"
     new_files_added: 
       email: 
         body: "%{count} νέα αρχεία προστέθηκαν στο μάθημα %{name}:"
@@ -9619,7 +9619,7 @@ el:
         link: "Μπορείτε να τα δείτε εδώ"
         subject: "%{count} νέα αρχεία προστέθηκαν στο μάθημα %{name}:"
       twitter: 
-        body: "Ειδοποίηση Canvas - %{count} νέα αρχεία στο %{name}"
+        body: "Ειδοποίηση Witbord - %{count} νέα αρχεία στο %{name}"
     new_student_organized_group: 
       email: 
         body_account: "<mrk mid=\"6167\" mtype=\"seg\">Μια νέα ομάδα που οργανώθηκε από σπουδαστές και ονομάζεται «%{group_name}» δημιουργήθηκε για τον λογαριασμό %{account}.</mrk> <mrk mid=\"6168\" mtype=\"seg\">Το πρώτο μέλος είναι ο/η %{user}.</mrk>"
@@ -9641,8 +9641,8 @@ el:
         body_course: "<mrk mid=\"6181\" mtype=\"seg\">Μια νέα ομάδα που οργανώθηκε από σπουδαστές και ονομάζεται «%{group_name}» δημιουργήθηκε για το μάθημα %{course}.</mrk> <mrk mid=\"6182\" mtype=\"seg\">Το πρώτο μέλος είναι ο/η %{user}.</mrk>"
         subject: "Νέα Ομάδα Σπουδαστών για το μάθημα/τον λογαριασμό %{course_or_account}"
       twitter: 
-        body_account: "<mrk mid=\"6183\" mtype=\"seg\">Ειδοποίηση Canvas - Νέα Ομάδα:</mrk> <mrk mid=\"6184\" mtype=\"seg\">Ομάδα %{group_name} για τον λογαριασμό %{account}</mrk>"
-        body_course: "<mrk mid=\"6185\" mtype=\"seg\">Ειδοποίηση Canvas - Νέα Ομάδα:</mrk> <mrk mid=\"6186\" mtype=\"seg\">%{group_name} για το μάθημα %{course}</mrk>"
+        body_account: "<mrk mid=\"6183\" mtype=\"seg\">Ειδοποίηση Witbord - Νέα Ομάδα:</mrk> <mrk mid=\"6184\" mtype=\"seg\">Ομάδα %{group_name} για τον λογαριασμό %{account}</mrk>"
+        body_course: "<mrk mid=\"6185\" mtype=\"seg\">Ειδοποίηση Witbord - Νέα Ομάδα:</mrk> <mrk mid=\"6186\" mtype=\"seg\">%{group_name} για το μάθημα %{course}</mrk>"
     new_user: 
       email: 
         body: "Ο νέος χρήστης, %{user}, μόλις εγγράφηκε για τον λογαριασμό %{account}"
@@ -9659,7 +9659,7 @@ el:
         body: "Ο νέος χρήστης, %{user}, μόλις εγγράφηκε για τον λογαριασμό %{account}"
         subject: "Νέος Χρήστης"
       twitter: 
-        body: "<mrk mid=\"2050\" mtype=\"seg\">Ειδοποίηση Canvas - Νέος Χρήστης:</mrk> <mrk mid=\"2051\" mtype=\"seg\">%{user}, %{account}</mrk>"
+        body: "<mrk mid=\"2050\" mtype=\"seg\">Ειδοποίηση Witbord - Νέος Χρήστης:</mrk> <mrk mid=\"2051\" mtype=\"seg\">%{user}, %{account}</mrk>"
     page_locked: "Αυτή η σελίδα είναι κλειδωμένη προς το παρόν."
     page_locked_at: "Αυτή η σελίδα ήταν κλειδωμένη %{at}."
     page_locked_until: "Αυτή η σελίδα θα παραμείνει κλειδωμένη μέχρι %{date}."
@@ -9677,40 +9677,40 @@ el:
         body: "<mrk mid=\"1625\" mtype=\"seg\">Έχετε προσκληθεί στην ομότιμη αξιολόγηση με τον/την %{reviewee}.</mrk> <mrk mid=\"1626\" mtype=\"seg\">Ακολουθήστε τον παρακάτω σύνδεσμο για να τις δείτε!</mrk>"
     pseudonym_registration: 
       email: 
-        body: "<mrk mid=\"2053\" mtype=\"seg\">Έχετε εγγραφεί για λογαριασμό στο Canvas στον λογαριασμό %{account}!</mrk>  <mrk mid=\"2054\" mtype=\"seg\">Πριν συνδεθείτε και αρχίσετε να χρησιμοποιείτε το Canvas, θα πρέπει να ολοκληρώσετε τη διαδικασία ρύθμισης.</mrk>"
+        body: "<mrk mid=\"2053\" mtype=\"seg\">Έχετε εγγραφεί για λογαριασμό στο Witbord στον λογαριασμό %{account}!</mrk>  <mrk mid=\"2054\" mtype=\"seg\">Πριν συνδεθείτε και αρχίσετε να χρησιμοποιείτε το Witbord, θα πρέπει να ολοκληρώσετε τη διαδικασία ρύθμισης.</mrk>"
         html: 
-          body: "<mrk mid=\"3772\" mtype=\"seg\">Έχετε εγγραφεί για λογαριασμό στο Canvas στον λογαριασμό %{account}!</mrk> <mrk mid=\"3773\" mtype=\"seg\">Πριν συνδεθείτε και αρχίσετε να χρησιμοποιείτε το Canvas, θα πρέπει να ολοκληρώσετε τη διαδικασία ρύθμισης.</mrk>"
+          body: "<mrk mid=\"3772\" mtype=\"seg\">Έχετε εγγραφεί για λογαριασμό στο Witbord στον λογαριασμό %{account}!</mrk> <mrk mid=\"3773\" mtype=\"seg\">Πριν συνδεθείτε και αρχίσετε να χρησιμοποιείτε το Witbord, θα πρέπει να ολοκληρώσετε τη διαδικασία ρύθμισης.</mrk>"
           link: "Κάντε κλικ εδώ για να ολοκληρώσετε τη διαδικασία εγγραφής"
-          subject: "Ολοκλήρωση Εγγραφής:Canvas"
+          subject: "Ολοκλήρωση Εγγραφής:Witbord"
         link_message: "Για να ολοκληρώσετε τη διαδικασία εγγραφής, παρακαλώ επισκεφθείτε το ακόλουθο url:"
-        subject: "Ολοκλήρωση Εγγραφής:Canvas"
+        subject: "Ολοκλήρωση Εγγραφής:Witbord"
       sms: 
-        body: "<mrk mid=\"7598\" mtype=\"seg\">Έχετε εγγραφεί για λογαριασμό στο Canvas στον λογαριασμό %{account}!</mrk>  <mrk mid=\"7599\" mtype=\"seg\">Πριν συνδεθείτε και αρχίσετε να χρησιμοποιείτε το Canvas, θα πρέπει να ολοκληρώσετε τη διαδικασία ρύθμισης.</mrk>"
+        body: "<mrk mid=\"7598\" mtype=\"seg\">Έχετε εγγραφεί για λογαριασμό στο Witbord στον λογαριασμό %{account}!</mrk>  <mrk mid=\"7599\" mtype=\"seg\">Πριν συνδεθείτε και αρχίσετε να χρησιμοποιείτε το Witbord, θα πρέπει να ολοκληρώσετε τη διαδικασία ρύθμισης.</mrk>"
         link: "<mrk mid=\"7600\" mtype=\"seg\">Κάντε κλικ στο παρακάτω url για να ολοκληρώσετε τη διαδικασία εγγραφής:</mrk> <mrk mid=\"7601\" mtype=\"seg\">%{link}</mrk>"
       summary: 
-        body: "<mrk mid=\"7602\" mtype=\"seg\">Έχετε εγγραφεί για λογαριασμό στο Canvas στον λογαριασμό %{account}!</mrk>  <mrk mid=\"7603\" mtype=\"seg\">Πριν συνδεθείτε και αρχίσετε να χρησιμοποιείτε το Canvas, θα πρέπει να ολοκληρώσετε τη διαδικασία ρύθμισης.</mrk>"
+        body: "<mrk mid=\"7602\" mtype=\"seg\">Έχετε εγγραφεί για λογαριασμό στο Witbord στον λογαριασμό %{account}!</mrk>  <mrk mid=\"7603\" mtype=\"seg\">Πριν συνδεθείτε και αρχίσετε να χρησιμοποιείτε το Witbord, θα πρέπει να ολοκληρώσετε τη διαδικασία ρύθμισης.</mrk>"
         link_message: "Για να ολοκληρώσετε τη διαδικασία εγγραφής, παρακαλώ επισκεφθείτε το ακόλουθο url:"
-        subject: "<mrk mid=\"7605\" mtype=\"seg\">Ολοκλήρωση Εγγραφής:</mrk> <mrk mid=\"7606\" mtype=\"seg\">Canvas</mrk>"
+        subject: "<mrk mid=\"7605\" mtype=\"seg\">Ολοκλήρωση Εγγραφής:</mrk> <mrk mid=\"7606\" mtype=\"seg\">Witbord</mrk>"
       twitter: 
-        body: "Ειδοποίηση Canvas - Έχετε εγγραφεί για λογαριασμό στο Canvas στον λογαριασμό %{account}!"
+        body: "Ειδοποίηση Witbord - Έχετε εγγραφεί για λογαριασμό στο Witbord στον λογαριασμό %{account}!"
     pseudonym_registration_done: 
       email: 
-        body: "Έχετε εγγραφεί για λογαριασμό στο Canvas στον λογαριασμό %{account}!  "
+        body: "Έχετε εγγραφεί για λογαριασμό στο Witbord στον λογαριασμό %{account}!  "
         html: 
-          body: "Έχετε εγγραφεί για λογαριασμό στο Canvas στον λογαριασμό %{account}!"
+          body: "Έχετε εγγραφεί για λογαριασμό στο Witbord στον λογαριασμό %{account}!"
           link: "Κάντε κλικ εδώ για πρόσβαση στον λογαριασμό σας"
-          subject: "Η Εγγραφή στο Canvas Ολοκληρώθηκε"
+          subject: "Η Εγγραφή στο Witbord Ολοκληρώθηκε"
         link_message: "Επισκεφθείτε το παρακάτω url για να μπείτε στον λογαριασμό σας:"
-        subject: "Η Εγγραφή στο Canvas Ολοκληρώθηκε"
+        subject: "Η Εγγραφή στο Witbord Ολοκληρώθηκε"
       sms: 
-        body: "Έχετε εγγραφεί για λογαριασμό στο Canvas στον λογαριασμό %{account}!"
+        body: "Έχετε εγγραφεί για λογαριασμό στο Witbord στον λογαριασμό %{account}!"
         link: "Επισκεφθείτε το παρακάτω url για να μπείτε στον λογαριασμό σας %{link}"
       summary: 
-        body: "Έχετε εγγραφεί για λογαριασμό στο Canvas στον λογαριασμό %{account}!"
+        body: "Έχετε εγγραφεί για λογαριασμό στο Witbord στον λογαριασμό %{account}!"
         link_message: "Επισκεφθείτε το παρακάτω url για να μπείτε στον λογαριασμό σας:"
-        subject: "Η Εγγραφή στο Canvas Ολοκληρώθηκε"
+        subject: "Η Εγγραφή στο Witbord Ολοκληρώθηκε"
       twitter: 
-        body: "Ειδοποίηση Canvas - Έχετε εγγραφεί για λογαριασμό στο Canvas στον λογαριασμό %{account}!"
+        body: "Ειδοποίηση Witbord - Έχετε εγγραφεί για λογαριασμό στο Witbord στον λογαριασμό %{account}!"
     quiz_locked: "Αυτό το κουίζ είναι κλειδωμένο προς το παρόν."
     quiz_locked_at: "Το κουίζ κλειδώθηκε %{at}."
     quiz_locked_module: "Το κουίζ αποτελεί μέρος της μονάδας *%{module}* και δεν έχει ξεκλειδωθεί ακόμα."
@@ -9732,7 +9732,7 @@ el:
         body: "Ολοκληρώθηκε μια αναβαθμολόγηση για το κουίζ σας %{title}."
         subject: "Το Κουίζ Αναβαθμολογήθηκε:  %{quiz}, %{context}"
       twitter: 
-        body: "Ειδοποίηση Canvas - Το Κουίζ Αναβαθμολογήθηκε: %{quiz}"
+        body: "Ειδοποίηση Witbord - Το Κουίζ Αναβαθμολογήθηκε: %{quiz}"
     quiz_unpublished_module: "Αυτό το κουίζ είναι μέρος μιας μη δημοσιευμένης ενότητας και δεν είναι ακόμη διαθέσιμο."
     report_generated: 
       email: 
@@ -9761,7 +9761,7 @@ el:
         body: "<mrk mid=\"2079\" mtype=\"seg\">Σας γίνεται υπενθύμιση για την αξιολόγηση:</mrk> <mrk mid=\"2080\" mtype=\"seg\">%{rubric}, %{context}:</mrk>"
         subject: "<mrk mid=\"2081\" mtype=\"seg\">Υπενθύμιση για Αξιολόγηση:</mrk> <mrk mid=\"2082\" mtype=\"seg\">%{rubric}, %{context}</mrk>"
       twitter: 
-        tweet: "Ειδοποίηση Canvas - Υπενθύμιση: αξιολόγηση %{rubric}, %{context}"
+        tweet: "Ειδοποίηση Witbord - Υπενθύμιση: αξιολόγηση %{rubric}, %{context}"
     rubric_association_created: 
       email: 
         body: "Μια νέα αξιολόγηση δημιουργήθηκε για το %{context}:"
@@ -9778,7 +9778,7 @@ el:
         body: "Μια νέα αξιολόγηση δημιουργήθηκε για το %{context}:"
         subject: "<mrk mid=\"2091\" mtype=\"seg\">Νέα Αξιολόγηση:</mrk> <mrk mid=\"2092\" mtype=\"seg\">%{title}, %{context}</mrk>"
       twitter: 
-        tweet: "<mrk mid=\"2093\" mtype=\"seg\">Ειδοποίηση Canvas - Νέα Αξιολόγηση:</mrk> <mrk mid=\"2094\" mtype=\"seg\">%{title}, %{context}.</mrk>"
+        tweet: "<mrk mid=\"2093\" mtype=\"seg\">Ειδοποίηση Witbord - Νέα Αξιολόγηση:</mrk> <mrk mid=\"2094\" mtype=\"seg\">%{title}, %{context}.</mrk>"
     send_form: 
       labels: 
         message_body: Μήνυμα
@@ -9798,7 +9798,7 @@ el:
         body: "Ο/Η %{author} μόλις προσέθεσε ένα σχόλιο στην υποβολή του χρήστη %{user} για την εργασία %{assignment}."
         subject: "<mrk mid=\"2103\" mtype=\"seg\">Σχόλιο Υποβολής:</mrk> <mrk mid=\"2104\" mtype=\"seg\">%{user}, %{assignment}, %{context}</mrk>"
       twitter: 
-        tweet: "<mrk mid=\"2105\" mtype=\"seg\">Ειδοποίηση Canvas - Σχόλιο:</mrk> <mrk mid=\"2106\" mtype=\"seg\">%{author} για την εργασία %{assignment}, %{user}, %{context}.</mrk>"
+        tweet: "<mrk mid=\"2105\" mtype=\"seg\">Ειδοποίηση Witbord - Σχόλιο:</mrk> <mrk mid=\"2106\" mtype=\"seg\">%{author} για την εργασία %{assignment}, %{user}, %{context}.</mrk>"
     submission_comment_for_teacher: 
       email: 
         body: "Ο/Η %{author} μόλις προσέθεσε ένα σχόλιο στην υποβολή του χρήστη %{user} για την εργασία %{assignment}"
@@ -9818,7 +9818,7 @@ el:
         someone: Κάποιος
         subject: "<mrk mid=\"2116\" mtype=\"seg\">Σχόλιο Υποβολής:</mrk> <mrk mid=\"2117\" mtype=\"seg\">%{user}, %{assignment}, %{context}</mrk>"
       twitter: 
-        tweet: "<mrk mid=\"2118\" mtype=\"seg\">Ειδοποίηση Canvas - Σχόλιο:</mrk> <mrk mid=\"2119\" mtype=\"seg\">%{author} για την εργασία %{assignment}, %{user}, %{context}.</mrk>"
+        tweet: "<mrk mid=\"2118\" mtype=\"seg\">Ειδοποίηση Witbord - Σχόλιο:</mrk> <mrk mid=\"2119\" mtype=\"seg\">%{author} για την εργασία %{assignment}, %{user}, %{context}.</mrk>"
     submission_grade_changed: 
       email: 
         body: "Ο βαθμός για την εργασία σας, %{assignment_title} έχει αλλάξει."
@@ -9860,7 +9860,7 @@ el:
         not_applicable: "Δεν εφαρμόζεται"
         score: "<mrk mid=\"2144\" mtype=\"seg\">βαθμολογία:</mrk>  <mrk mid=\"2145\" mtype=\"seg\">%{score} από %{total}</mrk>"
         score_pending: "(εκκρεμεί αναθεώρηση)"
-        tweet: "<mrk mid=\"2146\" mtype=\"seg\">Ειδοποίηση Canvas - Αλλαγή Βαθμού:</mrk> <mrk mid=\"2147\" mtype=\"seg\">%{date}</mrk>"
+        tweet: "<mrk mid=\"2146\" mtype=\"seg\">Ειδοποίηση Witbord - Αλλαγή Βαθμού:</mrk> <mrk mid=\"2147\" mtype=\"seg\">%{date}</mrk>"
     submission_graded: 
       email: 
         body: "Η εργασία σας %{assignment} έχει βαθμολογηθεί."
@@ -9902,7 +9902,7 @@ el:
         not_applicable: "Δεν εφαρμόζεται"
         score: "<mrk mid=\"2168\" mtype=\"seg\">βαθμολογία:</mrk>  <mrk mid=\"2169\" mtype=\"seg\">%{score} από %{total}</mrk>"
         score_pending_review: "(εκκρεμεί αναθεώρηση)"
-        tweet: "<mrk mid=\"2170\" mtype=\"seg\">Ειδοποίηση Canvas - Βαθμολογήθηκε:</mrk> <mrk mid=\"2171\" mtype=\"seg\">%{assignment}, %{context}</mrk>"
+        tweet: "<mrk mid=\"2170\" mtype=\"seg\">Ειδοποίηση Witbord - Βαθμολογήθηκε:</mrk> <mrk mid=\"2171\" mtype=\"seg\">%{assignment}, %{context}</mrk>"
     submission_needs_grading: 
       email: 
         body: "Ο χρήστης %{user_name} ολοκλήρωσε το κουίζ %{quiz_title} και απαιτείται χειροκίνητη βαθμολόγηση."
@@ -9927,7 +9927,7 @@ el:
         subject: "<mrk mid=\"6706\" mtype=\"seg\">Κουίζ που Υποβλήθηκε:</mrk> <mrk mid=\"6707\" mtype=\"seg\">%{quiz}, %{context}</mrk>"
         submitted_date: "<mrk mid=\"6708\" mtype=\"seg\">υποβλήθηκε:</mrk> <mrk mid=\"6709\" mtype=\"seg\">%{date}</mrk>"
       twitter: 
-        body: "<mrk mid=\"6710\" mtype=\"seg\">Ειδοποίηση Canvas - Υποβλήθηκε Κουίζ:</mrk> <mrk mid=\"6711\" mtype=\"seg\">%{quiz}, %{user_name}</mrk>"
+        body: "<mrk mid=\"6710\" mtype=\"seg\">Ειδοποίηση Witbord - Υποβλήθηκε Κουίζ:</mrk> <mrk mid=\"6711\" mtype=\"seg\">%{quiz}, %{user_name}</mrk>"
     submission_posted: 
       email: 
         body: "<mrk mid=\"613\" mtype=\"seg\">Ο εκπαιδευτής κοινοποίησε αλλαγές στη βαθμολογία και σχόλια για το %{title}.</mrk> <mrk mid=\"614\" mtype=\"seg\">Οι αλλαγές αυτές είναι τώρα ορατές.</mrk>"
@@ -9959,16 +9959,16 @@ el:
         score_pending_review: "εκκρεμεί αναθεώρηση της βαθμολογίας από τον καθηγητή"
     summaries: 
       email: 
-        daily_body: "<mrk mid=\"2172\" mtype=\"seg\">Έχετε εγγραφεί για να λαμβάνετε μια ημερήσια αναφορά ορισμένων ειδοποιήσεων από τον λογαριασμό σας στο Canvas.</mrk>  <mrk mid=\"2173\" mtype=\"seg\">Παρακάτω θα βρείτε την αναφορά για τις %{date}:</mrk>"
+        daily_body: "<mrk mid=\"2172\" mtype=\"seg\">Έχετε εγγραφεί για να λαμβάνετε μια ημερήσια αναφορά ορισμένων ειδοποιήσεων από τον λογαριασμό σας στο Witbord.</mrk>  <mrk mid=\"2173\" mtype=\"seg\">Παρακάτω θα βρείτε την αναφορά για τις %{date}:</mrk>"
         html: 
           click_to_preferences: "Κάντε κλικ εδώ για να επεξεργαστείτε τις προτιμήσεις ειδοποιήσεών σας"
-          daily_body: "<mrk mid=\"3828\" mtype=\"seg\">Έχετε εγγραφεί για να λαμβάνετε μια ημερήσια αναφορά ορισμένων ειδοποιήσεων από τον λογαριασμό σας στο Canvas.</mrk> <mrk mid=\"3829\" mtype=\"seg\">Παρακάτω θα βρείτε την αναφορά για τις %{date}:</mrk>"
-          subject: "Πρόσφατες Ειδοποιήσεις Canvas"
+          daily_body: "<mrk mid=\"3828\" mtype=\"seg\">Έχετε εγγραφεί για να λαμβάνετε μια ημερήσια αναφορά ορισμένων ειδοποιήσεων από τον λογαριασμό σας στο Witbord.</mrk> <mrk mid=\"3829\" mtype=\"seg\">Παρακάτω θα βρείτε την αναφορά για τις %{date}:</mrk>"
+          subject: "Πρόσφατες Ειδοποιήσεις Witbord"
           view: "Κάντε κλικ για προβολή"
-          weekly_body: "<mrk mid=\"3835\" mtype=\"seg\">Έχετε εγγραφεί για να λαμβάνετε μια εβδομαδιαία αναφορά ορισμένων ειδοποιήσεων από τον λογαριασμό σας στο Canvas.</mrk> <mrk mid=\"3836\" mtype=\"seg\">Παρακάτω θα βρείτε την αναφορά για την εβδομάδα που ολοκληρώθηκε στις %{date}:</mrk>"
+          weekly_body: "<mrk mid=\"3835\" mtype=\"seg\">Έχετε εγγραφεί για να λαμβάνετε μια εβδομαδιαία αναφορά ορισμένων ειδοποιήσεων από τον λογαριασμό σας στο Witbord.</mrk> <mrk mid=\"3836\" mtype=\"seg\">Παρακάτω θα βρείτε την αναφορά για την εβδομάδα που ολοκληρώθηκε στις %{date}:</mrk>"
         notifications_link: "Μπορείτε να αλλάξετε τις ρυθμίσεις των ειδοποιήσεών σας μεταβαίνοντας στην ακόλουθη σελίδα:"
-        subject: "Πρόσφατες Ειδοποιήσεις Canvas"
-        weekly_body: "<mrk mid=\"2176\" mtype=\"seg\">Έχετε εγγραφεί για να λαμβάνετε μια εβδομαδιαία αναφορά ορισμένων ειδοποιήσεων από τον λογαριασμό σας στο Canvas.</mrk>  <mrk mid=\"2177\" mtype=\"seg\">Παρακάτω θα βρείτε την αναφορά για την εβδομάδα που ολοκληρώθηκε στις %{date}:</mrk>"
+        subject: "Πρόσφατες Ειδοποιήσεις Witbord"
+        weekly_body: "<mrk mid=\"2176\" mtype=\"seg\">Έχετε εγγραφεί για να λαμβάνετε μια εβδομαδιαία αναφορά ορισμένων ειδοποιήσεων από τον λογαριασμό σας στο Witbord.</mrk>  <mrk mid=\"2177\" mtype=\"seg\">Παρακάτω θα βρείτε την αναφορά για την εβδομάδα που ολοκληρώθηκε στις %{date}:</mrk>"
       sms: 
         notifications_sms: "%{notifications_count} νέες ειδοποιήσεις στο %{url}"
     topic_locked_at: "Αυτό το θέμα κλειδώθηκε %{at}."
@@ -9990,7 +9990,7 @@ el:
       summary: 
         subject: "Η σελίδα ενημερώθηκε: %{title},%{user}"
       twitter: 
-        tweet: "<mrk mid=\"2189\" mtype=\"seg\">Ειδοποίηση Canvas - Η Σελίδα Ενημερώθηκε:</mrk> <mrk mid=\"2190\" mtype=\"seg\">%{title}, %{user}.</mrk>"
+        tweet: "<mrk mid=\"2189\" mtype=\"seg\">Ειδοποίηση Witbord - Η Σελίδα Ενημερώθηκε:</mrk> <mrk mid=\"2190\" mtype=\"seg\">%{title}, %{user}.</mrk>"
     web_conference_invitation: 
       email: 
         body: "Έχετε προσκληθεί να συμμετάσχετε σε με συνεδρία μέσω διαδικτύου, %{title} για %{name}."
@@ -10007,7 +10007,7 @@ el:
         body: "Έχετε προσκληθεί να συμμετάσχετε σε με συνεδρία μέσω διαδικτύου, %{title} για %{name}."
         subject: "<mrk mid=\"2199\" mtype=\"seg\">Πρόσκληση για Συνεδρία μέσω Διαδικτύου:</mrk> <mrk mid=\"2200\" mtype=\"seg\">%{name}</mrk>"
       twitter: 
-        tweet: "Ειδοποίηση Canvas - Πρόσκληση: Παρευρεθείτε στη συνεδρία %{title}, %{name}"
+        tweet: "Ειδοποίηση Witbord - Πρόσκληση: Παρευρεθείτε στη συνεδρία %{title}, %{name}"
     web_conference_recording_ready: 
       email: 
         body: "Η ηχογράφησή σας του %{title} για %{name} είναι έτοιμη."
@@ -10024,7 +10024,7 @@ el:
         body: "Η ηχογράφησή σας του %{title} για %{name} είναι έτοιμη."
         subject: "<mrk mid=\"3635\" mtype=\"seg\">Ηχογράφηση Συνεδρίας μέσω Διαδικτύου Έτοιμη:</mrk> <mrk mid=\"3636\" mtype=\"seg\">%{name}</mrk>"
       twitter: 
-        tweet: "<mrk mid=\"3637\" mtype=\"seg\">Ειδοποίηση Canvas - Η ηχογράφηση είναι έτοιμη:</mrk> <mrk mid=\"3638\" mtype=\"seg\">%{title}, %{name}</mrk>"
+        tweet: "<mrk mid=\"3637\" mtype=\"seg\">Ειδοποίηση Witbord - Η ηχογράφηση είναι έτοιμη:</mrk> <mrk mid=\"3638\" mtype=\"seg\">%{title}, %{name}</mrk>"
   messages_64e7435f: Μηνύματα
   migrate_67c9f753: Μεταφορά
   migration: 
@@ -10212,7 +10212,7 @@ el:
   nav_text_active_a924ae88: "Ενεργό Κείμενο Πλοήγησης"
   navigation_ee9af92d: Πλοήγηση
   near_mastery_f25174a4: "Κοντά στο Επίπεδο Επιδεξιότητας"
-  need_a_canvas_account_221d18ed: "Χρειάζεστε Λογαριασμό Canvas;"
+  need_a_canvas_account_221d18ed: "Χρειάζεστε Λογαριασμό Witbord;"
   never_1ed1244d: ποτέ
   never_df100b49: Ποτέ
   new_13daf639: Νέο
@@ -10315,10 +10315,10 @@ el:
   note_some_items_fall_outside_the_start_and_or_end__feab0642: "Σημείωση: Ορισμένα στοιχεία βρίσκονται εκτός των ημερομηνιών έναρξης ή/και λήξης του μαθήματος"
   note_students_have_submitted_work_for_these_assign_7bc34e28: "<mrk mid=\"7314\" mtype=\"seg\">ΣΗΜΕΙΩΣΗ:</mrk> <mrk mid=\"7315\" mtype=\"seg\">Οι σπουδαστές έχουν υποβάλει υλικό για αυτές τις εργασίες που δεν έχει βαθμολογηθεί.</mrk> <mrk mid=\"7316\" mtype=\"seg\">Αν δημοσιεύσετε αυτούς τους βαθμούς τώρα, θα πρέπει να αναδημοσιεύσετε τις βαθμολογίες τους μετά τη βαθμολόγηση των πιο πρόσφατων υποβολών τους.</mrk>"
   note_sub_account_themes_are_not_active_during_this_a5dd9da: "Σημείωση: Τα θέματα του υπο-λογαριασμού δεν είναι ενεργά κατά τη διάρκεια αυτής της προεπισκόπησης."
-  note_this_login_s_account_uses_delegated_authentic_89227914: "<mrk mid=\"7317\" mtype=\"seg\">Σημείωση:</mrk> <mrk mid=\"7318\" mtype=\"seg\">Αυτός ο λογαριασμός σύνδεσης χρησιμοποιεί έλεγχο ταυτότητας με ανάθεση, αλλά επιτρέπει τον έλεγχο ταυτότητας του εναλλακτικού κωδικού πρόσβασης στο Canvas.</mrk> <mrk mid=\"7319\" mtype=\"seg\">Τα πεδία του κωδικού πρόσβασης σε αυτή τη φόρμα ενημερώνουν τον εναλλακτικό κωδικό πρόσβασης στο Canvas, *όχι* τον έλεγχο ταυτότητας με ανάθεση.</mrk>"
+  note_this_login_s_account_uses_delegated_authentic_89227914: "<mrk mid=\"7317\" mtype=\"seg\">Σημείωση:</mrk> <mrk mid=\"7318\" mtype=\"seg\">Αυτός ο λογαριασμός σύνδεσης χρησιμοποιεί έλεγχο ταυτότητας με ανάθεση, αλλά επιτρέπει τον έλεγχο ταυτότητας του εναλλακτικού κωδικού πρόσβασης στο Witbord.</mrk> <mrk mid=\"7319\" mtype=\"seg\">Τα πεδία του κωδικού πρόσβασης σε αυτή τη φόρμα ενημερώνουν τον εναλλακτικό κωδικό πρόσβασης στο Witbord, *όχι* τον έλεγχο ταυτότητας με ανάθεση.</mrk>"
   notes_c42e0fd5: Σημειώσεις
   nothing_for_now_e3e3ce2a: "Τίποτα για την ώρα"
-  notice_some_notifications_may_contain_confidential_5985f52a: "Ειδοποίηση: Κάποιες ειδοποιήσεις ενδέχεται να περιέχουν εμπιστευτικές πληροφορίες. Επιλέγοντας να λαμβάνετε ειδοποιήσεις σε email άλλο από αυτό που σας έχει δώσει το ίδρυμά σας ενδεχομένως να οδηγήσει στην αποστολή ευαίσθητων πληροφοριών μαθημάτων και ομάδων του Canvas εκτός του συστήματος του ιδρύματος."
+  notice_some_notifications_may_contain_confidential_5985f52a: "Ειδοποίηση: Κάποιες ειδοποιήσεις ενδέχεται να περιέχουν εμπιστευτικές πληροφορίες. Επιλέγοντας να λαμβάνετε ειδοποιήσεις σε email άλλο από αυτό που σας έχει δώσει το ίδρυμά σας ενδεχομένως να οδηγήσει στην αποστολή ευαίσθητων πληροφοριών μαθημάτων και ομάδων του Witbord εκτός του συστήματος του ιδρύματος."
   notification: 
     account_notification_display: "Καθολικές Ανακοινώσεις"
     added_to_conversation_description: "Έχετε προστεθεί σε μια συνομιλία"
@@ -10680,7 +10680,7 @@ el:
   orbis_report_header_course_sis_id: "id sis μαθήματος"
   orbis_report_header_date_submitted: "ημερομηνία υποβολής"
   orbis_report_header_points_possible: "πιθανά μόρια"
-  orbis_report_header_student_canvas_id: "id χρήστη του canvas"
+  orbis_report_header_student_canvas_id: "id χρήστη του Witbord"
   orbis_report_header_student_name: "όνομα μαθητή "
   orbis_report_header_student_sis_id: "sis χρήστη"
   orbis_report_header_submission_score: "βαθμολογία υποβολής"
@@ -10758,7 +10758,7 @@ el:
       instructions: 
         main: 
           manage: 
-            description: "*Τα αποτελέσματα δημιουργούνται εδώ για να παρέχεται η δυνατότητα παρακολούθησης της επίτευξης επιδεξιότητας σε κάποιο μάθημα. Για να ξεκινήσετε, ελέγξτε τη μπάρα του μενού κατά μήκος του επάνω μέρους. Κάντε κλικ στο κουμπί Νέο για να δημιουργήσετε νέο μαθησιακό αποτέλεσμα ή στο κουμπί Νέα Ομάδα για να δημιουργήσετε νέα ομάδα στην οποία θα οργανώσετε τα αποτελέσματά σας. Το κουμπί Εύρεση θα σας επιτρέψει να χρησιμοποιήσετε μαθησιακά αποτελέσματα που δημιούργησε η πολιτεία ή το πανεπιστήμιό σας. Καθώς δημιουργείτε και χρησιμοποιείτε μαθησιακά αποτελέσματα, θα είστε σε θέση να χρησιμοποιείτε το μενού αριστερά για την πλοήγησή σας στα αποτελέσματά σας. Μπορείτε να σέρνετε και να αποθέτετε αποτελέσματα μεταξύ των διαφορετικών επιπέδων για τη δημιουργία δομής.**Και κυρίως, το Canvas σας επιτρέπει να προσθέτετε μαθησιακά αποτελέσματα στις ρουμπρίκες βαθμολόγησής σας ώστε να μπορείτε να αξιολογείτε το επίπεδο επιδεξιότητας ενώ βαθμολογείτε εργασίες. Μόλις ρυθμίσετε τα μαθησιακά αποτελέσματα, κάντε κλικ στην επιλογή Διαχείριση Ρουμπρίκων για να ξεκινήσετε να χρησιμοποιείτε τα αποτελέσματά σας για σκοπούς βαθμολόγησης.*"
+            description: "*Τα αποτελέσματα δημιουργούνται εδώ για να παρέχεται η δυνατότητα παρακολούθησης της επίτευξης επιδεξιότητας σε κάποιο μάθημα. Για να ξεκινήσετε, ελέγξτε τη μπάρα του μενού κατά μήκος του επάνω μέρους. Κάντε κλικ στο κουμπί Νέο για να δημιουργήσετε νέο μαθησιακό αποτέλεσμα ή στο κουμπί Νέα Ομάδα για να δημιουργήσετε νέα ομάδα στην οποία θα οργανώσετε τα αποτελέσματά σας. Το κουμπί Εύρεση θα σας επιτρέψει να χρησιμοποιήσετε μαθησιακά αποτελέσματα που δημιούργησε η πολιτεία ή το πανεπιστήμιό σας. Καθώς δημιουργείτε και χρησιμοποιείτε μαθησιακά αποτελέσματα, θα είστε σε θέση να χρησιμοποιείτε το μενού αριστερά για την πλοήγησή σας στα αποτελέσματά σας. Μπορείτε να σέρνετε και να αποθέτετε αποτελέσματα μεταξύ των διαφορετικών επιπέδων για τη δημιουργία δομής.**Και κυρίως, το Witbord σας επιτρέπει να προσθέτετε μαθησιακά αποτελέσματα στις ρουμπρίκες βαθμολόγησής σας ώστε να μπορείτε να αξιολογείτε το επίπεδο επιδεξιότητας ενώ βαθμολογείτε εργασίες. Μόλις ρυθμίσετε τα μαθησιακά αποτελέσματα, κάντε κλικ στην επιλογή Διαχείριση Ρουμπρίκων για να ξεκινήσετε να χρησιμοποιείτε τα αποτελέσματά σας για σκοπούς βαθμολόγησης.*"
             title: "Ρύθμιση Αποτελεσμάτων"
     mastery_error: "Πρέπει να είναι μεγαλύτερο ή ίσο από 0"
     missing_outcome: "Αδύνατη η εύρεση αυτού του αποτελέσματος εκμάθησης"
@@ -10919,7 +10919,7 @@ el:
     view_more_link: "Εμφάνιση Περισσότερων"
   paginated_view: 
     loading_more_results: "Γίνεται φόρτωση περισσοτέρων αποτελεσμάτων"
-  parent_of_a_canvas_user_afba1624: "Γονέας ή Χρήστης Canvas;"
+  parent_of_a_canvas_user_afba1624: "Γονέας ή Χρήστης Witbord;"
   parent_signup_b7c6bf0a: "Εγγραφή Γονέα"
   parents_sign_up_here_f0aa8f4f: "Οι γονείς εγγράφονται εδώ"
   participated_6279fba: Συμμετείχε
@@ -11032,12 +11032,12 @@ el:
   please_wait_e6355980: "Παρακαλώ περιμένετε..."
   plugins: 
     academic_benchmark_importer: 
-      description: "Επιτρέπει την εισαγωγή προτύπων Academic Benchmark στο Canvas."
+      description: "Επιτρέπει την εισαγωγή προτύπων Academic Benchmark στο Witbord."
     account_reports: 
       description: "Επιλογή αναφορών λογαρισμού"
       name: "Ανοφορές Λογαριασμού"
     app_center: 
-      description: "Κέντρο Εφαρμογών για παρακολούθηση/εγκατάσταση εξωτερικών εργαλείων στο Canvas"
+      description: "Κέντρο Εφαρμογών για παρακολούθηση/εγκατάσταση εξωτερικών εργαλείων στο Witbord"
       name: "Κέντρο Εφαρμογών"
     app_center_settings: 
       labels: 
@@ -11055,7 +11055,7 @@ el:
       no_copying_frozen: "Να μην επιτρέπεται η αντιγραφή εργασιών που έχουν παγώσει."
     banner_grade_exchange_settings: 
       labels: 
-        canvas_source_identifier: "Όνομα της σύνδεσής σας Canvas"
+        canvas_source_identifier: "Όνομα της σύνδεσής σας Witbord"
         sis_source_identifier: "Όνομα της σύνδεσής σας Banner"
     big_blue_button: 
       description: "Υποστήριξη συνεδρίας μέσω διαδικτύου BigBlueButton"
@@ -11086,10 +11086,10 @@ el:
         api_key: "Κλειδί API"
         base_url: "URL βάσης"
     canvas_webhooks: 
-      description: "Προσθήκη webhook για το Canvas"
-      name: "Webhook του Canvas"
+      description: "Προσθήκη webhook για το Witbord"
+      name: "Webhook του Witbord"
     catalog_provisioner: 
-      description: "Πάροχος Λογαριασμού Καταλόγου για το Canvas"
+      description: "Πάροχος Λογαριασμού Καταλόγου για το Witbord"
       name: "Πάροχος Καταλόγου"
     crocodoc: 
       description: "Ενεργοποιήστε το Crocodoc ως επιλογή προεπισκόπησης εγγράφων"
@@ -11198,7 +11198,7 @@ el:
         default_email_domain: "Προεπιλεγμένο domain email"
         email_preference: "Προτίμηση ηλεκτρονικής διεύθυνσης"
         lms_delivery_name: "Όνομα παράδοσης του συστήματος διαχείρισης εκπαίδευσης (LMS)"
-        map_sections_to_courses: "Χαρτογράφηση τομέων IMS στα Μαθήματα του Canvas"
+        map_sections_to_courses: "Χαρτογράφηση τομέων IMS στα Μαθήματα του Witbord"
         section_end_days_adjustment: "Προσαρμογή των ημερών λήξης του τομέα"
         section_name_selection: "Επιλογή ονόματος τμήματος"
         section_start_days_adjustment: "Προσαρμογή των ημερών έναρξης του τομέα"
@@ -11208,8 +11208,8 @@ el:
       author: Συγγραφέας
       description: Περιγραφή
       name: Όνομα
-      no_plugins: "Δεν έχουν εγκατασταθεί προσθήκες του Canvas "
-      page_title: "Προσθήκες του Canvas"
+      no_plugins: "Δεν έχουν εγκατασταθεί προσθήκες του Witbord "
+      page_title: "Προσθήκες του Witbord"
       tag: Ετικέτα
       version: Έκδοση
       website: Ιστοσελίδα
@@ -11228,7 +11228,7 @@ el:
           <mrk mid="2380" mtype="seg">Θα χρειαστεί να διαθέτετε λογαριασμό είτε στο [Kaltura.com](%{kaltura_url})
           είτε σε σύνδεση του Kaltura.</mrk>
           
-          <mrk mid="2381" mtype="seg">**Σημείωση:** Μόλις ρυθμίσετε το Kaltura στο Canvas, θα πρέπει να μεταβείτε στην Κονσόλα Διαχείρισης Kaltiura και στην επιλογή «Ρυθμίσεις -&gt;
+          <mrk mid="2381" mtype="seg">**Σημείωση:** Μόλις ρυθμίσετε το Kaltura στο Witbord, θα πρέπει να μεταβείτε στην Κονσόλα Διαχείρισης Kaltiura και στην επιλογή «Ρυθμίσεις -&gt;
           Ρυθμίσεις Ενσωμάτωσης» να ενεργοποιήσετε τις ειδοποιήσεις διακομιστή με URL Ειδοποίησης:</mrk>
           
           <mrk mid="2382" mtype="seg">%{notification_url}
@@ -11236,7 +11236,7 @@ el:
           Στη συνέχεια, τσεκάρετε τα κουτάκια «Προσθήκη Καταχώρισης» και «Διαγραφή Καταχώρισης» στη στήλη «Εστάλη από τον Διακομιστή».</mrk>
       headers: 
         account_settings: "Ρυθμίσεις Λογαρισμού"
-        canvas_settings: "Ρυθμίσεις Canvas"
+        canvas_settings: "Ρυθμίσεις Witbord"
         domain_settings: "Ρυθμίσεις Domain"
         misc_settings: "<mrk mid=\"3788\" mtype=\"seg\">Διάφορα</mrk> <mrk mid=\"3789\" mtype=\"seg\">Ρυθμίσεις</mrk>"
         ui_conf_ids: "ID Ρύθμισης UI"
@@ -11308,7 +11308,7 @@ el:
     notices: 
       settings_updated: "Οι ρυθμίσεις της προσθήκης ενημερώθηκαν επιτυχώς"
     panda_pub_settings: 
-      description: "Το PandaPub είναι μια υπηρεσία δημοσίευσης/εγγραφής (pub/sub), η οποία, αφού ρυθμιστεί, επιτρέπει σε μερικά τμήματα του Canvas να λαμβάνουν ειδοποιήσεις για γεγονότα εντός του φυλλομετρητή, αντί να γίνεται γκάλοπ για τυχόν αλλαγές."
+      description: "Το PandaPub είναι μια υπηρεσία δημοσίευσης/εγγραφής (pub/sub), η οποία, αφού ρυθμιστεί, επιτρέπει σε μερικά τμήματα του Witbord να λαμβάνουν ειδοποιήσεις για γεγονότα εντός του φυλλομετρητή, αντί να γίνεται γκάλοπ για τυχόν αλλαγές."
       labels: 
         application_id: "Id Εφαρμογής"
         base_url: "URL βάσης"
@@ -11367,7 +11367,7 @@ el:
     webct_scraper_settings: 
       description: |-
           <mrk mid="3508" mtype="seg">Αν το ίδρυμα δεν χρησιμοποιεί τις «Εκπαιδευτικές Ενότητες» του WebCT (συμπεριλαμβανομένων σχολείων που αγόρασαν το WebCT πριν από την έκδοση 4.0, όταν οι ενότητες ήταν πια διαθέσιμες), οι μεταφορές μαθημάτων μπορούν να βελτιωθούν με την εισαγωγή του «Περιεχομένου Μαθήματος»
-          ως Ενότητες στο Canvas αντί για τις «Εκπαιδευτικές Ενότητες».</mrk> <mrk mid="3509" mtype="seg">Αυτή η σελίδα επιτρέπει τη διαμόρφωση της προεπιλεγμένης συμπεριφοράς της λειτουργίας μεταφοράς του WebCT όσον αφορά στις ενότητες περιεχομένου.</mrk> <mrk mid="3510" mtype="seg">Είναι σημαντικό να θυμάστε ότι ενώ κατά τη μεταφορά μεμονωμένου μαθήματος διατηρείτε τη δυνατότητα επιλογής, κατά τη μαζική μεταφορά χρησιμοποιείται πάντα η τιμή που έχει ρυθμιστεί εδώ και δεν είναι δυνατή η αλλαγή της για κάθε μεταφορά.</mrk>
+          ως Ενότητες στο Witbord αντί για τις «Εκπαιδευτικές Ενότητες».</mrk> <mrk mid="3509" mtype="seg">Αυτή η σελίδα επιτρέπει τη διαμόρφωση της προεπιλεγμένης συμπεριφοράς της λειτουργίας μεταφοράς του WebCT όσον αφορά στις ενότητες περιεχομένου.</mrk> <mrk mid="3510" mtype="seg">Είναι σημαντικό να θυμάστε ότι ενώ κατά τη μεταφορά μεμονωμένου μαθήματος διατηρείτε τη δυνατότητα επιλογής, κατά τη μαζική μεταφορά χρησιμοποιείται πάντα η τιμή που έχει ρυθμιστεί εδώ και δεν είναι δυνατή η αλλαγή της για κάθε μεταφορά.</mrk>
       labels: 
         allow_outline_selection: "Προβάλετε την επιλογή χρήσης του Περιεχομένου των Μαθημάτων ως Ενότητες στον οδηγό μεταφοράς"
         folders_as_outline: "Χρήση του «Περιεχομένου Μαθήματος» WebCT για τις ενότητες, ως προεπιλογή"
@@ -11524,7 +11524,7 @@ el:
       registration_failed: "<mrk mid=\"2430\" mtype=\"seg\">Η εγγραφή απέτυχε.</mrk> <mrk mid=\"2431\" mtype=\"seg\">Ελέγξτε το όνομα χρήστη και τον κωδικό πρόσβασης και δοκιμάστε ξανά.</mrk>"
     failed_resending: "Το αίτημα απέτυχε. Δοκιμάστε ξανά"
     labels: 
-      enable_login_for_email: "Θέλω να συνδεθώ στο Canvas κάνοντας χρήστη αυτής της ηλεκτρονικής διεύθυνσης"
+      enable_login_for_email: "Θέλω να συνδεθώ στο Witbord κάνοντας χρήστη αυτής της ηλεκτρονικής διεύθυνσης"
     links: 
       resend_confirmation: "Επαναποστολή Επιβεβαίωσης"
       resend_confirmation_failed: "Το αίτημα απέτυχε. Δοκιμάστε ξανά"
@@ -11539,7 +11539,7 @@ el:
     page_title: "Σπουδαστές υπό Παρατήρηση"
     please_select_an_option: "Παρακαλώ διαλέξτε μια επιλογή"
     profile: 
-      approved_integrations: "Αυτές είναι οι τρίτες εφαρμογές στις οποίες έχετε δώσει εξουσιοδότηση πρόσβασης στην ιστοσελίδα του Canvas εκ μέρους σας:"
+      approved_integrations: "Αυτές είναι οι τρίτες εφαρμογές στις οποίες έχετε δώσει εξουσιοδότηση πρόσβασης στην ιστοσελίδα του Witbord εκ μέρους σας:"
       buttons: 
         add_picture_file: "Προσθήκη Αρχείου"
         authorize_google_drive: "Εξουσιοδότηση Πρόσβασης στο Google Drive"
@@ -11553,15 +11553,15 @@ el:
         save_yo_name: "Αποθήκευση Ονόματος Yo"
         select_image: "Επιλογή Εικόνας"
         update_settings: "Ενημέρωση Ρυθμίσεων"
-      delicious_description: "<mrk mid=\"6746\" mtype=\"seg\">Το Delicious είναι ένα εργαλείο που σας επιτρέπει να αποθηκεύετε και να μοιράζεστε τους σελιδοδείκτες σας με άλλα άτομα.</mrk> <mrk mid=\"6747\" mtype=\"seg\">Ο επεξεργαστής πλούσιου περιεχομένου του Canvas θα σας επιτρέψει να πραγματοποιήσετε αναζήτηση στις καρτέλες σας στο Delicious για να συνδέεστε εύκολα μέσω αυτών από το Canvas σε άλλες πηγές που θεωρείτε χρήσιμες.</mrk>"
-      diigo_description: "<mrk mid=\"6748\" mtype=\"seg\">Το Diigo είναι ένα εργαλείο συλλογικών σελιδοδεικτών ειδικά φτιαγμένο για σκοπούς έρευνας και εκπαίδευσης.</mrk> <mrk mid=\"6749\" mtype=\"seg\">Ο επεξεργαστής πλούσιου περιεχομένου του Canvas θα σας επιτρέψει να πραγματοποιήσετε αναζήτηση στις καρτέλες σας στο Diigo για να συνδέεστε εύκολα μέσω αυτών από το Canvas σε άλλες πηγές που θεωρείτε χρήσιμες.</mrk>"
+      delicious_description: "<mrk mid=\"6746\" mtype=\"seg\">Το Delicious είναι ένα εργαλείο που σας επιτρέπει να αποθηκεύετε και να μοιράζεστε τους σελιδοδείκτες σας με άλλα άτομα.</mrk> <mrk mid=\"6747\" mtype=\"seg\">Ο επεξεργαστής πλούσιου περιεχομένου του Witbord θα σας επιτρέψει να πραγματοποιήσετε αναζήτηση στις καρτέλες σας στο Delicious για να συνδέεστε εύκολα μέσω αυτών από το Witbord σε άλλες πηγές που θεωρείτε χρήσιμες.</mrk>"
+      diigo_description: "<mrk mid=\"6748\" mtype=\"seg\">Το Diigo είναι ένα εργαλείο συλλογικών σελιδοδεικτών ειδικά φτιαγμένο για σκοπούς έρευνας και εκπαίδευσης.</mrk> <mrk mid=\"6749\" mtype=\"seg\">Ο επεξεργαστής πλούσιου περιεχομένου του Witbord θα σας επιτρέψει να πραγματοποιήσετε αναζήτηση στις καρτέλες σας στο Diigo για να συνδέεστε εύκολα μέσω αυτών από το Witbord σε άλλες πηγές που θεωρείτε χρήσιμες.</mrk>"
       error_loading_token_details: "Σφάλμα Φόρτωσης Λεπτομερειών Token"
       feature_options: "Επιλογές χαρακτηριστικών"
       full_token_warning: |-
           <mrk mid="6751" mtype="seg">**Αντιγραφή αυτού του token κάτω τώρα**.</mrk> <mrk mid="6752" mtype="seg">Εφόσον απομακρυνθείτε από αυτή τη σελίδα δεν θα μπορείτε πλέον να
           ανακτήσετε το πλήρες token, θα πρέπει να το δημιουργήσετε εκ νέου για να λάβετε νέα τιμή.</mrk>
       generate_access_token_description: |-
-          <mrk mid="6753" mtype="seg">Τα token πρόσβασης είναι αυτά που επιτρέπουν σε τρίτες εφαρμογές να έχουν πρόσβαση στις πηγές του Canvas εκ μέρους σας.</mrk> <mrk mid="6754" mtype="seg">Τα token συνήθως δημιουργούνται αυτόματα για
+          <mrk mid="6753" mtype="seg">Τα token πρόσβασης είναι αυτά που επιτρέπουν σε τρίτες εφαρμογές να έχουν πρόσβαση στις πηγές του Witbord εκ μέρους σας.</mrk> <mrk mid="6754" mtype="seg">Τα token συνήθως δημιουργούνται αυτόματα για
           εφαρμογές για τις οποίες είναι απαραίτητα, αλλά αν [προγραμματίζετε κάποιο νέο ή περιορισμένο πρότζεκτ](%{documentation_url}) μπορείτε να δημιουργήσετε το token από εδώ.</mrk>
       google_drive_description: "Μόλις μας εξουσιοδοτήσετε να βλέπουμε το Google Drive σας, θα μπορείτε να υποβάλετε τις εργασίες σας απευθείας μέσω του Google Drive και να δημιουργήσετε και να μοιραστείτε έγγραφα με μέλη της τάξης σας."
       headers: 
@@ -11641,7 +11641,7 @@ el:
         view_your_profile: "δείτε το προφίλ σας"
         yo: "Υπηρεσία Yo"
       loading_token_details: "Φόρτωση Λεπτομερεών Token"
-      no_approved_integrations: "<mrk mid=\"2501\" mtype=\"seg\">Οι τρίτες εφαρμογές μπορεί να ζητήσουν άδεια πρόσβασης στην ιστοσελίδα του Canvas εκ μέρους σας.</mrk> <mrk mid=\"2502\" mtype=\"seg\">Όσο εξουσιοδοτείτε εφαρμογές, θα τις βλέπετε να προστίθενται σε λίστα εδώ.</mrk>"
+      no_approved_integrations: "<mrk mid=\"2501\" mtype=\"seg\">Οι τρίτες εφαρμογές μπορεί να ζητήσουν άδεια πρόσβασης στην ιστοσελίδα του Witbord εκ μέρους σας.</mrk> <mrk mid=\"2502\" mtype=\"seg\">Όσο εξουσιοδοτείτε εφαρμογές, θα τις βλέπετε να προστίθενται σε λίστα εδώ.</mrk>"
       no_registered_services: "Δεν υπάρχουν υπηρεσίες στις οποίες έχετε εγγραφεί"
       none: Κανένα
       profile_pictures: "Επιλέξτε την εικόνα που θα θέλατε να χρησιμοποιήσετε ως την φωτογραφία του προφίλ σας, ή μεταφορτώστε μια καινούργια εικόνα:"
@@ -11668,7 +11668,7 @@ el:
           <mrk mid="2518" mtype="seg">Μπορείτε επίσης να εγγραφείτε για την αποστολή ειδοποιήσεων στον λογαριασμό σας στο Twitter.</mrk>
           <mrk mid="2519" mtype="seg">Αυτές οι ειδοποιήσεις θα αποστέλλονται ως άμεσα μηνύματα από εσάς σε εσάς και δεν θα εμφανίζονται στη δημόσια ροή σας.</mrk>
       unknown_service: Άγνωστο
-      web_services: "<mrk mid=\"2520\" mtype=\"seg\">Το Canvas μπορεί να κάνει τη ζωή σας πιο εύκολη συνδεόμενο με τα διαδικτυακά εργαλεία που χρησιμοποιείτε ήδη.</mrk> <mrk mid=\"2521\" mtype=\"seg\">Κάντε κλικ σε οποιαδήποτε από τις υπηρεσίες στην επιλογή «Άλλες Υπηρεσίες» για να καταλάβετε τι εννοούμε.</mrk>"
+      web_services: "<mrk mid=\"2520\" mtype=\"seg\">Το Witbord μπορεί να κάνει τη ζωή σας πιο εύκολη συνδεόμενο με τα διαδικτυακά εργαλεία που χρησιμοποιείτε ήδη.</mrk> <mrk mid=\"2521\" mtype=\"seg\">Κάντε κλικ σε οποιαδήποτε από τις υπηρεσίες στην επιλογή «Άλλες Υπηρεσίες» για να καταλάβετε τι εννοούμε.</mrk>"
       yo_description: |-
           <mrk mid="7030" mtype="seg">Το Yo είναι ένα εργαλείο επικοινωνίας χαρακτήρα μηδέν, με ένα χτύπημα.</mrk>
           <mrk mid="7031" mtype="seg">Αν έχετε λογαριασμό Yo, μπορείτε να τον καταχωρίσετε εδώ.</mrk> <mrk mid="7032" mtype="seg">Στη συνέχεια, αν επιτρέψετε στα
@@ -11696,8 +11696,8 @@ el:
     twitter_select: 
       twitter: Twitter
     ways_to_contact: 
-      bouncing_channel: "<mrk mid=\"6224\" mtype=\"seg\">Δεν ήταν δυνατή η αποστολή μηνυμάτων από το Canvas προς εσάς με χρήση αυτού του τρόπου επικοινωνίας.</mrk> <mrk mid=\"6225\" mtype=\"seg\">Παρακαλώ βεβαιωθείτε ότι οι πληροφορίες επικοινωνίας είναι σωστές για να συνεχίσετε να λαμβάνετε μηνύματα από το Canvas.</mrk>"
-      bouncing_email: "<mrk mid=\"6228\" mtype=\"seg\">Δεν ήταν δυνατή η αποστολή email από το Canvas προς αυτή τη διεύθυνση.</mrk> <mrk mid=\"6229\" mtype=\"seg\">Παρακαλώ βεβαιωθείτε ότι η διεύθυνση είναι σωστή για να συνεχίσετε να λαμβάνετε email από το Canvas.</mrk>"
+      bouncing_channel: "<mrk mid=\"6224\" mtype=\"seg\">Δεν ήταν δυνατή η αποστολή μηνυμάτων από το Witbord προς εσάς με χρήση αυτού του τρόπου επικοινωνίας.</mrk> <mrk mid=\"6225\" mtype=\"seg\">Παρακαλώ βεβαιωθείτε ότι οι πληροφορίες επικοινωνίας είναι σωστές για να συνεχίσετε να λαμβάνετε μηνύματα από το Witbord.</mrk>"
+      bouncing_email: "<mrk mid=\"6228\" mtype=\"seg\">Δεν ήταν δυνατή η αποστολή email από το Witbord προς αυτή τη διεύθυνση.</mrk> <mrk mid=\"6229\" mtype=\"seg\">Παρακαλώ βεβαιωθείτε ότι η διεύθυνση είναι σωστή για να συνεχίσετε να λαμβάνετε email από το Witbord.</mrk>"
       buttons: 
         confirm: Επιβεβαιώστε
         ok_thanks: "ΟΚ, ευχαριστούμε"
@@ -11716,7 +11716,7 @@ el:
         cell_number: "Αριθμός Κινητού"
         country: Χώρα
         email_address: "Ηλεκτρονική Διεύθυνση"
-        enable_login_for_email: "Θέλω να συνδεθώ στο Canvas κάνοντας χρήστη αυτής της ηλεκτρονικής διεύθυνσης"
+        enable_login_for_email: "Θέλω να συνδεθώ στο Witbord κάνοντας χρήστη αυτής της ηλεκτρονικής διεύθυνσης"
         sms_email: "Ηλεκτρονική Διεύθυνση SMS"
       links: 
         add_email_address: "Προσθήκη Ηλεκτρονικής Διεύθυνσης"
@@ -11755,7 +11755,7 @@ el:
     notifications: 
       privacy_notice: 
         ok: οκ
-        privacy_notice: "<mrk mid=\"6994\" mtype=\"seg\">Ειδοποίηση:</mrk> <mrk mid=\"6995\" mtype=\"seg\">Κάποιες ειδοποιήσεις ενδέχεται να περιέχουν εμπιστευτικές πληροφορίες.</mrk> <mrk mid=\"6996\" mtype=\"seg\">Επιλέγοντας να λαμβάνετε ειδοποιήσεις σε email άλλο από αυτό που σας έχει δώσει το ίδρυμά σας ενδεχομένως να οδηγήσει στην αποστολή ευαίσθητων πληροφοριών μαθημάτων και ομάδων του Canvas εκτός του συστήματος του ιδρύματος.</mrk>"
+        privacy_notice: "<mrk mid=\"6994\" mtype=\"seg\">Ειδοποίηση:</mrk> <mrk mid=\"6995\" mtype=\"seg\">Κάποιες ειδοποιήσεις ενδέχεται να περιέχουν εμπιστευτικές πληροφορίες.</mrk> <mrk mid=\"6996\" mtype=\"seg\">Επιλέγοντας να λαμβάνετε ειδοποιήσεις σε email άλλο από αυτό που σας έχει δώσει το ίδρυμά σας ενδεχομένως να οδηγήσει στην αποστολή ευαίσθητων πληροφοριών μαθημάτων και ομάδων του Witbord εκτός του συστήματος του ιδρύματος.</mrk>"
         privacy_notice_title: "Σημείωση περί Απορρήτου"
     take_picture_view: 
       retry: "Δοκιμάστε ξανά"
@@ -11945,7 +11945,7 @@ el:
       give_everyone_full_credit: "Πείτε μπράβο σε όλους για αυτή την ερώτηση"
       no_scores_reduced: "Δώστε μόρια τόσο για τη διορθωμένη απάντηση όσο και για την προηγούμενη σωστή (*δεν θα μειωθούν οι βαθμοί*)"
       regrade_disabled: "Δεν επιτρέπεται η αναβαθμολόγηση αυτής της ερώτησης, επειδή είτε η απάντηση έχει αφαιρεθεί είτε έχει αλλάξει ο τύπος της ερώτησης μετά την ολοκλήρωση της υποβολής από τον σπουδαστή."
-      regrade_options: "<mrk mid=\"6262\" mtype=\"seg\">Επιλέξτε μια επιλογή αναβαθμολόγησης για τους σπουδαστές που έχουν ήδη κάνει το κουίζ.</mrk> <mrk mid=\"6263\" mtype=\"seg\">Το Canvas θα αναβαθμολογήσει όλες τις υποβολές σας αφού αποθηκεύσετε το κουίζ (οι βαθμολογίες των σπουδαστών ενδέχεται να επηρεαστούν).</mrk>"
+      regrade_options: "<mrk mid=\"6262\" mtype=\"seg\">Επιλέξτε μια επιλογή αναβαθμολόγησης για τους σπουδαστές που έχουν ήδη κάνει το κουίζ.</mrk> <mrk mid=\"6263\" mtype=\"seg\">Το Witbord θα αναβαθμολογήσει όλες τις υποβολές σας αφού αποθηκεύσετε το κουίζ (οι βαθμολογίες των σπουδαστών ενδέχεται να επηρεαστούν).</mrk>"
       some_scores_reduced: "Δώστε μόρια μόνο για τη σωστή απάντηση (*οι βαθμολογίες μερικών σπουδαστών ίσως μειωθούν*)"
       update_question_without_regrading: "Ενημέρωση ερώτησης χωρίς αναβαθμολόγηση"
   quiz_40ee61b1: κουίζ
@@ -11960,7 +11960,7 @@ el:
         action_log: "Καταγραφή Ενεργειών"
       notices: 
         no_events_available: "Δεν καταγράφηκαν γεγονότα κατά τη συνεδρία απάντησης στο κουίζ."
-      page_blurred: "Η προβολή της σελίδας συμπλήρωσης του κουίζ στο Canvas διακόπηκε..."
+      page_blurred: "Η προβολή της σελίδας συμπλήρωσης του κουίζ στο Witbord διακόπηκε..."
       page_focused: Συνέχεια.
       question_answered: 
         one: "Ερώτηση που απαντήθηκε:"
@@ -12187,7 +12187,7 @@ el:
     ldb_login_popup: 
       email: "Ηλεκτρονική Διεύθυνση"
       log_in: Σύνδεση
-      logged_out_of_canvas: "<mrk mid=\"5125\" mtype=\"seg\">*Έχετε αποσυνδεθεί από το Canvas.*</mrk> <mrk mid=\"5126\" mtype=\"seg\">Παρακαλώ συνδεθείτε για να συνεχίσετε.</mrk>"
+      logged_out_of_canvas: "<mrk mid=\"5125\" mtype=\"seg\">*Έχετε αποσυνδεθεί από το Witbord.*</mrk> <mrk mid=\"5126\" mtype=\"seg\">Παρακαλώ συνδεθείτε για να συνεχίσετε.</mrk>"
       password: "Κωδικός πρόσβασης"
       titles: 
         log_in: "Παρακαλώ συνδεθείτε"
@@ -12833,7 +12833,7 @@ el:
         labels: 
           started: Εκκίνηση
           times_up: "<mrk mid=\"5510\" mtype=\"seg\">Τέλος Χρόνου!</mrk> <mrk mid=\"5511\" mtype=\"seg\">Υποβολή αποτελεσμάτων</mrk>"
-        logged_out_of_canvas: "<mrk mid=\"5512\" mtype=\"seg\">*Έχετε αποσυνδεθεί από το Canvas.*</mrk> <mrk mid=\"5513\" mtype=\"seg\">Παρακαλώ συνδεθείτε για να συνεχίσετε</mrk>"
+        logged_out_of_canvas: "<mrk mid=\"5512\" mtype=\"seg\">*Έχετε αποσυνδεθεί από το Witbord.*</mrk> <mrk mid=\"5513\" mtype=\"seg\">Παρακαλώ συνδεθείτε για να συνεχίσετε</mrk>"
         login_required: "Απαιτείται να συνδεθείτε"
         not_saved: "Δέν αποθηκεύτηκε"
         quiz_instructions: "Οδηγίες Κουίζ"
@@ -13124,7 +13124,7 @@ el:
     updated_at: "Ημερομηνία Τροποποίησης"
     updated_at_short: Τροποποιήθηκε
   recaptcha_not_configured_3a6ef9ee: "Δεν έχουν ρυθμιστεί τα recaptcha"
-  recent_canvas_notifications_81395de6: "Πρόσφατες Ειδοποιήσεις Canvas"
+  recent_canvas_notifications_81395de6: "Πρόσφατες Ειδοποιήσεις Witbord"
   recent_student: 
     last_logged_in: "πιο πρόσφατη σύνδεση στις %{last_login}"
   recentint_remainderint_decaying_average_79bc09fb: "%{recentInt}/%{remainderInt} Υπολογισμός Με Μεγαλύτερο Βάρος στις Πιο Πρόσφατες Βαθμολογίες"
@@ -13208,7 +13208,7 @@ el:
       labels: 
         email: "Ηλεκτρονική Διεύθυνση"
         name: Όνομα
-    welcome_to_canvas: "Καλώς ορίσατε στο Canvas!"
+    welcome_to_canvas: "Καλώς ορίσατε στο Witbord!"
   registration_url_60e0eaaa: "URL Εγγραφής"
   regrading_is_not_allowed_on_this_question_because__2ac314cb: "Δεν επιτρέπεται η αναβαθμολόγηση αυτής της ερώτησης, επειδή είτε η απάντηση έχει αφαιρεθεί είτε έχει αλλάξει ο τύπος της ερώτησης μετά την ολοκλήρωση της υποβολής από τον σπουδαστή."
   regular_style_checkbox_ee3d71c1: "Κουτάκι επιλογής κανονικής εμφάνισης"
@@ -13252,7 +13252,7 @@ el:
   replies_4a8577c8: Απαντήσεις
   reply_389d6fb9: Απάντηση
   reply_all_80298bee: "Απάντηση όλων"
-  reply_from_name: "%{name} μέσω των Ειδοποιήσεων του Canvas"
+  reply_from_name: "%{name} μέσω των Ειδοποιήσεων του Witbord"
   reply_to_9fa43ebe: Απάντηση-Προς
   reply_to_comment_72d96728: "Απάντηση στο Σχόλιο"
   reply_to_current_message_55391f5b: "Απάντηση στο Τρέχον Μήνυμα"
@@ -13318,7 +13318,7 @@ el:
       manage_announcements: "Διαχείριση καθολικών ανακοινώσεων"
       manage_assignments: "Διαχείριση (προσθήκη/επεξεργασία/διαγραφή) εργασιών και κουίζ"
       manage_calendar: "Προσθήκη, επεξεργασία και διαγραφή γεγονότων στο ημερολόγιο του μαθήματος"
-      manage_canvasnet_courses: "Διαχείριση των μαθημάτων του Canvas"
+      manage_canvasnet_courses: "Διαχείριση των μαθημάτων του Witbord"
       manage_catalog: "Διαχείριση καταλόγου"
       manage_content: "Διαχείριση όλου του υπόλοιπου περιεχομένου του μαθήματος"
       manage_courses: "Διαχείριση (προσθήκη/επεξεργασία/διαγραφή) μαθημάτων"
@@ -13751,7 +13751,7 @@ el:
         decrosslist_section: "Επαναφορά αυτού του Τομέα στη Λίστα"
   sections_94731e51: Τμήματα
   sections_are_an_additional_way_to_organize_users_t_57551e0: "<mrk mid=\"6641\" mtype=\"seg\">Οι τομείς είναι άλλος ένας τρόπος οργάνωσης των χρηστών.</mrk> <mrk mid=\"6642\" mtype=\"seg\">Σας επιτρέπει να διδάσκετε πολλαπλές ομάδες για το ίδιο μάθημα, ώστε όλο το περιεχόμενο του μαθήματος να βρίσκεται σε ένα σημείο.</mrk> <mrk mid=\"6643\" mtype=\"seg\">Παρακάτω μπορείτε να μεταφέρετε κάποιον χρήστη σε διαφορετικό τομέα ή/και να προσθέσετε/αφαιρέσετε εγγραφές στον τομέα.</mrk> <mrk mid=\"6644\" mtype=\"seg\">Οι χρήστες θα πρέπει να βρίσκονται όλοι τουλάχιστον σε έναν τομέα την ίδια στιγμή.</mrk>"
-  see_some_lti_tools_that_work_great_with_canvas_16ef75a0: "*Δείτε μερικά εργαλεία LTI* που λειτουργούν τέλεια με το Canvas."
+  see_some_lti_tools_that_work_great_with_canvas_16ef75a0: "*Δείτε μερικά εργαλεία LTI* που λειτουργούν τέλεια με το Witbord."
   see_this_assignment_in_speedgrader_14b8abaf: "Εμφάνιση της εργασίας στο speedgrader"
   see_vericite_results_b44dd8c8: "Προβολή των αποτελεσμάτων του VeriCite"
   select_a_course_40bc3229: "Επιλέξτε ένα μάθημα"
@@ -14104,7 +14104,7 @@ el:
       sample_course_code: Μάθημα-101
       start_a_new_course: "Ξεκινήστε Νέο Μάθημα"
     new_nav_header: 
-      default_page_title: "Σύστημα Διαχείρισης Εκπαιδευτικού Περιεχομένου Canvas"
+      default_page_title: "Σύστημα Διαχείρισης Εκπαιδευτικού Περιεχομένου Witbord"
       links: 
         dashboard: Εργαλειοθήκη
         skip_to_content: "Μεταφορά προς το Περιεχόμενο"
@@ -14130,9 +14130,9 @@ el:
       links_title: Τίτλος
       links_url: URL
       manage_settings: "Διαχείριση Υπηρεσιών στις οποίες έχετε Εγγραφεί"
-      message_me: "στείλτε μου μήνυμα στο Canvas"
+      message_me: "στείλτε μου μήνυμα στο Witbord"
       message_title: Μήνυμα
-      message_user_canvas: "Στείλτε μήνυμα στον χρήστη %{user} στο Canvas"
+      message_user_canvas: "Στείλτε μήνυμα στον χρήστη %{user} στο Witbord"
       name: Όνομα
       no_links: "Ο/Η %{name} δεν έχει προσθέσει συνδέσμους"
       nothing_in_common: "Δεν έχετε τίποτα κοινό"
@@ -14151,9 +14151,9 @@ el:
       links_title: Τίτλος
       links_url: URL
       manage_settings: "Διαχείριση Υπηρεσιών στις οποίες έχετε Εγγραφεί"
-      message_me: "στείλτε μου μήνυμα στο Canvas"
+      message_me: "στείλτε μου μήνυμα στο Witbord"
       message_title: Μήνυμα
-      message_user_canvas: "Στείλτε μήνυμα στον χρήστη %{user} στο Canvas"
+      message_user_canvas: "Στείλτε μήνυμα στον χρήστη %{user} στο Witbord"
       name: Όνομα
       nothing_in_common: "Δεν έχετε τίποτα κοινό"
       save_profile: "Αποθήκευση Προφίλ"
@@ -14439,7 +14439,7 @@ el:
   shared_secret_892c88f2: "Διαμοιρασμένο Μυστικό"
   shift_dates_746698a5: "Αλλαγή ημερομηνιών"
   should_be_10_digit_number_d30ef02d: "πρέπει να είναι 10ψήφιος αριθμός"
-  should_be_self_evident_the_canvas_id_of_the_report_44378262: "θα πρέπει να είναι αυταπόδεικτο, το ID στο Canvas του χρήστη που αναφέρει το σφάλμα"
+  should_be_self_evident_the_canvas_id_of_the_report_44378262: "θα πρέπει να είναι αυταπόδεικτο, το ID στο Witbord του χρήστη που αναφέρει το σφάλμα"
   show_and_hide_courses_menu_9e09d1d0: "Εμφάνιση και απόκρυψη μενού μαθημάτων"
   show_by_date_e3967761: "Εμφάνιση βάσει Ημερομηνίας"
   show_by_type_c5d61732: "Εμφάνιση βάσει Τύπου"
@@ -14507,14 +14507,14 @@ el:
     view_privacy_policy: "Προβολή Πολιτικής Απορρήτου"
   site_admin: 
     domain_not_found: 
-      body_description: "<mrk mid=\"5529\" mtype=\"seg\">Παρακαλώ ελέγξτε το URL σας για το Canvas και προσπαθήστε ξανά.</mrk> <mrk mid=\"5530\" mtype=\"seg\">Αν δεν γνωρίζετε το URL σας για το Canvas, παρακαλώ επικοινωνήστε με το ίδρυμά σας ή τον εκπαιδευτή του μαθήματος.</mrk>"
+      body_description: "<mrk mid=\"5529\" mtype=\"seg\">Παρακαλώ ελέγξτε το URL σας για το Witbord και προσπαθήστε ξανά.</mrk> <mrk mid=\"5530\" mtype=\"seg\">Αν δεν γνωρίζετε το URL σας για το Witbord, παρακαλώ επικοινωνήστε με το ίδρυμά σας ή τον εκπαιδευτή του μαθήματος.</mrk>"
       body_reference: "Αν επιθυμείτε να δημιουργήσετε λογαριασμό ανεξάρτητο από κάποιο ίδρυμα, μπορείτε να εγγραφείτε στο"
       links: 
-        canvas_instructure: canvas.instructure.com
-      page_title: "Ωχ, όχι! Το Canvas δεν μπορεί να βρει τη σελίδα σύνδεσής σας."
+        canvas_instructure: Witbord.instructure.com
+      page_title: "Ωχ, όχι! Το Witbord δεν μπορεί να βρει τη σελίδα σύνδεσής σας."
       you_typed: Πληκτρολογήσατε
     institution_suspended: 
-      body: "<mrk mid=\"3962\" mtype=\"seg\">Ο λογαριασμός του σχολείου σας στο Canvas έχει ανασταλεί προσωρινά.</mrk> <mrk mid=\"3963\" mtype=\"seg\">Παρακαλώ επικοινωνήστε με τον διαχειριστή σας στο Canvas.</mrk>"
+      body: "<mrk mid=\"3962\" mtype=\"seg\">Ο λογαριασμός του σχολείου σας στο Witbord έχει ανασταλεί προσωρινά.</mrk> <mrk mid=\"3963\" mtype=\"seg\">Παρακαλώ επικοινωνήστε με τον διαχειριστή σας στο Witbord.</mrk>"
       links: 
         logout: Αποσύνδεση
         stop_masquerading: "[Τερματισμός Μεταμφίεσης]"
@@ -15005,7 +15005,7 @@ el:
   teacher_activity_report_abf49a06: "Αναφορά Δραστηριότητας Καθηγητή"
   teachers_52e2423f: Καθηγητές
   teal_f729a294: Γαλαζοπράσινο
-  tell_us_how_and_when_you_would_like_to_be_notified_de3ed2bc: "Πείτε μας πώς και πότε θέλετε να ειδοποιείστε για νέα γεγονότα στο Canvas."
+  tell_us_how_and_when_you_would_like_to_be_notified_de3ed2bc: "Πείτε μας πώς και πότε θέλετε να ειδοποιείστε για νέα γεγονότα στο Witbord."
   term_e1c1d390: "Ακαδημιακό Χρονικό Διάστημα"
   terms: 
     index: 
@@ -15117,7 +15117,7 @@ el:
   the_connection_either_timed_out_or_was_refused_thi_570177f7: "Η σύνδεση είτε υπέρβει το χρονικό της όριο είτε απορρίφτηκε. Θέματα που μπορείτε να εξετάσετε:"
   the_end_date_for_submissions_66168efa: "Η καταληκτική ημερομηνία για υποβολές"
   the_error_stack_trace_if_there_is_one_b7e008a1: "Τα ίχνη στοίβας για το σφάλμα, αν υπάρχουν"
-  the_files_tab_is_the_place_to_share_lecture_slides_95a93bce: "<mrk mid=\"1159\" mtype=\"seg\">Η ετικέτα Αρχεία είναι ο χώρος όπου μπορείτε να μοιραστείτε διαφάνειες από παραδόσεις, πρότυπα έγγραφα, βοηθήματα μελέτης, οτιδήποτε θα θέλουν να κατεβάσουν οι σπουδαστές.</mrk>  <mrk mid=\"1160\" mtype=\"seg\">Η μεταφόρτωση και η οργάνωση των αρχείων σας είναι εύκολη με το Canvas.</mrk>  <mrk mid=\"1161\" mtype=\"seg\">Θα σας δείξουμε πώς γίνεται.</mrk>"
+  the_files_tab_is_the_place_to_share_lecture_slides_95a93bce: "<mrk mid=\"1159\" mtype=\"seg\">Η ετικέτα Αρχεία είναι ο χώρος όπου μπορείτε να μοιραστείτε διαφάνειες από παραδόσεις, πρότυπα έγγραφα, βοηθήματα μελέτης, οτιδήποτε θα θέλουν να κατεβάσουν οι σπουδαστές.</mrk>  <mrk mid=\"1160\" mtype=\"seg\">Η μεταφόρτωση και η οργάνωση των αρχείων σας είναι εύκολη με το Witbord.</mrk>  <mrk mid=\"1161\" mtype=\"seg\">Θα σας δείξουμε πώς γίνεται.</mrk>"
   the_following_fields_are_invalid_fields_b3565800: "<mrk mid=\"6483\" mtype=\"seg\">Τα ακόλουθα πεδία δεν είναι έγκυρα:</mrk> <mrk mid=\"6484\" mtype=\"seg\">%{fields}</mrk>"
   the_full_hostname_for_the_account_instance_somethi_e325da1f: "Το πλήρες όνομα του διακομιστή για τη σύνδεση στον λογαριασμό (π.χ. something.instructure.com)"
   the_grading_period_was_deleted_7814a349: "Η περίοδος βαθμολόγησης διαγράφηκε"
@@ -15127,10 +15127,10 @@ el:
   the_material_is_licensed_under_creative_commons_3242cb5e: "Το υλικό φέρει άδεια Creative Commons"
   the_material_is_subject_to_fair_use_exception_41bc6a4b: "Το υλικό υπόκειται σε εξαίρεση θεμιτής χρήσης"
   the_message_titled_subject_could_not_be_delivered__f063857e: |-
-      <mrk mid="7642" mtype="seg">Δεν ήταν δυνατή η αποστολή του μηνύματος με τίτλο «%{subject}», επειδή το θέμα συζήτησης έχει διαγραφεί.</mrk> <mrk mid="7643" mtype="seg">Αν προσπαθείτε να επικοινωνήσετε με κάποιον μέσω του Canvas, μπορείτε να δοκιμάσετε να συνδεθείτε στον λογαριασμό σας και να του στείλετε μήνυμα χρησιμοποιώντας το εργαλείο «Εισερχόμενα».</mrk>
+      <mrk mid="7642" mtype="seg">Δεν ήταν δυνατή η αποστολή του μηνύματος με τίτλο «%{subject}», επειδή το θέμα συζήτησης έχει διαγραφεί.</mrk> <mrk mid="7643" mtype="seg">Αν προσπαθείτε να επικοινωνήσετε με κάποιον μέσω του Witbord, μπορείτε να δοκιμάσετε να συνδεθείτε στον λογαριασμό σας και να του στείλετε μήνυμα χρησιμοποιώντας το εργαλείο «Εισερχόμενα».</mrk>
       
       <mrk mid="7644" mtype="seg">Ευχαριστούμε,
-      Η ομάδα υποστήριξης του Canvas</mrk>
+      Η ομάδα υποστήριξης του Witbord</mrk>
   the_module_item_is_locked_27fe420b: "Το στοιχείο της ενότητας είναι κλειδωμένο."
   the_most_recent_scores_for_user_current_user_name__ea82f0b6: "Οι πιο πρόσφατες βαθμολογίες του χρήστη %{current_user_name} και του αποτελέσματος %{outcome_name}."
   the_profile_picture_has_been_reported_d609d6dd: "Η εικόνα προφίλ έχει αναφερθεί"
@@ -15179,7 +15179,7 @@ el:
   this_course_cannot_be_added_to_the_courses_menu_at_a3fbb11e: "Αυτό το μάθημα δεν μπορεί να προστεθεί στο μενού των μαθημάτων αυτή τη στιγμή."
   this_course_does_not_allow_score_uploads_4b35fe07: "Αυτό το μάθημα δεν επιτρέπει τη μεταφόρτωση βαθμολογίας."
   this_course_hasn_t_started_yet_you_will_not_be_abl_c828c423: "<mrk mid=\"4593\" mtype=\"seg\">Αυτό το μάθημα δεν έχει ξεκινήσει ακόμη.</mrk> <mrk mid=\"4594\" mtype=\"seg\">Δεν θα μπορείτε να συμμετάσχετε στο μάθημα έως τις %{date}.</mrk>"
-  this_course_is_claimed_and_ready_but_you_ll_need_t_25b95a0a: "<mrk mid=\"1167\" mtype=\"seg\">Αυτό το μάθημα είναι ήδη κατοχυρωμένο και έτοιμο, αλλά θα πρέπει πρώτα να ολοκληρώσετε τη διαδικασία εγγραφής πριν δημοσιεύσετε το μάθημα.</mrk>  <mrk mid=\"1168\" mtype=\"seg\">Πρέπει να έχετε λάβει ένα μήνυμα ηλεκτρονικού ταχυδρομείου από το Canvas με έναν σύνδεσμο για να ολοκληρώσετε τη διαδικασία.</mrk>  <mrk mid=\"1169\" mtype=\"seg\">Βεβαιωθείτε ότι ελέγχετε τα spam σας.</mrk>"
+  this_course_is_claimed_and_ready_but_you_ll_need_t_25b95a0a: "<mrk mid=\"1167\" mtype=\"seg\">Αυτό το μάθημα είναι ήδη κατοχυρωμένο και έτοιμο, αλλά θα πρέπει πρώτα να ολοκληρώσετε τη διαδικασία εγγραφής πριν δημοσιεύσετε το μάθημα.</mrk>  <mrk mid=\"1168\" mtype=\"seg\">Πρέπει να έχετε λάβει ένα μήνυμα ηλεκτρονικού ταχυδρομείου από το Witbord με έναν σύνδεσμο για να ολοκληρώσετε τη διαδικασία.</mrk>  <mrk mid=\"1169\" mtype=\"seg\">Βεβαιωθείτε ότι ελέγχετε τα spam σας.</mrk>"
   this_course_is_visible_only_to_teachers_until_it_i_ce972f0: "Αυτό το μάθημα είναι ορατό μόνο από καθηγητές μέχρι να δημοσιευθεί."
   this_email_address_is_unconfirmed_f0fc8c6e: "Αυτή η ηλεκτρονική διεύθυνση δεν έχει επιβεβαιωθεί"
   this_enables_users_to_generate_and_download_course_4c69c531: "Αυτό επιτρέπει στους χρήστες να δημιουργήσουν και να κατεβάσουν το ePub του μαθήματος."
@@ -15192,7 +15192,7 @@ el:
   this_grade_differs_from_the_student_s_view_of_the__56742bd0: "Ο βαθμός αυτός διαφέρει από τον βαθμό που βλέπει ο σπουδαστής, επειδή κάποιες εργασίες είναι σε σίγαση"
   this_grade_is_currently_dropped_for_this_student_7bc78b78: "Αυτός ο βαθμός έχει, προς το παρόν, απορριφθεί για αυτόν τον φοιτητή/τρια."
   this_image_appears_as_a_background_watermark_to_yo_1c6b4497: "<mrk mid=\"1753\" mtype=\"seg\">Αυτή η εικόνα εμφανίζεται ως υδατογράφημα φόντου στη σελίδα σας.</mrk> <mrk mid=\"1754\" mtype=\"seg\">Αποδεκτοί τύποι αρχείων: png, svg, gif, jpeg</mrk>"
-  this_is_a_comma_separated_list_of_url_s_to_trust_t_a6611f4: "<mrk mid=\"5832\" mtype=\"seg\">Αυτή είναι μια αξιόπιστη λίστα URL οριοθετούμενων από κόμματα.</mrk> <mrk mid=\"5833\" mtype=\"seg\">Αν θεωρηθεί αξιόπιστο κάθε URL που βρίσκεται σε αυτή τη λίστα, αυτό θα οδηγήσει στο να προσπεραστεί κάθε CSRF token κατά τη σύνδεσή σας στο Canvas.</mrk>"
+  this_is_a_comma_separated_list_of_url_s_to_trust_t_a6611f4: "<mrk mid=\"5832\" mtype=\"seg\">Αυτή είναι μια αξιόπιστη λίστα URL οριοθετούμενων από κόμματα.</mrk> <mrk mid=\"5833\" mtype=\"seg\">Αν θεωρηθεί αξιόπιστο κάθε URL που βρίσκεται σε αυτή τη λίστα, αυτό θα οδηγήσει στο να προσπεραστεί κάθε CSRF token κατά τη σύνδεσή σας στο Witbord.</mrk>"
   this_is_a_full_batch_update_99d726e0: "Πρόκειται για μαζική ενημέρωση των τμημάτων"
   this_is_a_group_discussion_2f9acdae: "Αυτή είναι μια Ομαδική Συζήτηση"
   this_is_a_media_comment_click_here_to_view_c297bf62: "Αυτό είναι ένα πολυμεσικό σχόλιο, *κάντε κλικ εδώ για προβολή*."
@@ -15215,7 +15215,7 @@ el:
   this_quiz_has_been_excused_d89d2b74: "Αυτό το κουίζ έχει παραλειφθεί"
   this_quiz_is_unpublished_only_teachers_can_see_the_51d281b1: "*Αυτό το κουίζ δεν έχει δημοσιευθεί* Μόνο καθηγητές μπορούν να δουν το κουίζ μέχρι να δημοσιευθεί."
   this_recorder_uses_flash_as_a_result_you_may_find__427d2ddb: "<mrk mid=\"214\" mtype=\"seg\">Αυτός ο καταγραφέας χρησιμοποιεί Flash.</mrk> <mrk mid=\"215\" mtype=\"seg\">Κατά συνέπεια, ίσως είναι πιο εύκολο να πραγματοποιήσετε κάποια ηχογράφηση τοπικά στη συσκευή σας και κατόπιν να χρησιμοποιήσετε την καρτέλα μεταφόρτωσης αρχείου πολυμέσων για να τη μεταφορτώσετε.</mrk>"
-  this_sample_page_includes_common_ui_elements_in_ca_331f4ac4: "Αυτή η σελίδα-δείγμα περιλαμβάνει συνήθη στοιχεία του UI του Canvas για να σας βοηθήσει να δημιουργήσετε τη δική σας προσαρμοσμένη σήμανση. Μόλις αρχίσετε να κάνετε αλλαγές στα χρώματα και τις εικόνες στην αριστερή πλευρική μπάρα, θα δείτε ένα κουμπί *Προεπισκόπηση των Αλλαγών Σας*. Κάντε κλικ για να ανανεώσετε τη σελίδα και να δείτε πώς φαίνονται οι αλλαγές σας."
+  this_sample_page_includes_common_ui_elements_in_ca_331f4ac4: "Αυτή η σελίδα-δείγμα περιλαμβάνει συνήθη στοιχεία του UI του Witbord για να σας βοηθήσει να δημιουργήσετε τη δική σας προσαρμοσμένη σήμανση. Μόλις αρχίσετε να κάνετε αλλαγές στα χρώματα και τις εικόνες στην αριστερή πλευρική μπάρα, θα δείτε ένα κουμπί *Προεπισκόπηση των Αλλαγών Σας*. Κάντε κλικ για να ανανεώσετε τη σελίδα και να δείτε πώς φαίνονται οι αλλαγές σας."
   this_student_f8239fed: "Αυτός ο Σπουδαστής"
   this_student_wrote_f1a3f22d: "Ο σπουδαστής έγραψε:"
   this_submission_has_already_been_graded_and_is_rea_8ec61c52: "Αυτή η υποβολή έχει ήδη βαθμολογηθεί και είναι έτοιμη για επανέλεγχο."
@@ -15224,7 +15224,7 @@ el:
   this_user_has_not_yet_accepted_the_invitation_to_t_7aef5391: "Ο χρήστης δεν έχει ακόμη αποδεχθεί την πρόσκληση για το μάθημα"
   this_user_is_currently_not_able_to_access_the_cour_39cabed1: "Αυτός ο χρήστης δεν έχει, προς το παρόν, πρόσβαση στο μάθημα "
   this_was_only_a_connection_test_ssl_certificates_w_79ec9c54: "Αυτός ήταν μόνο ένας έλεγχος σύνδεσης. Τα πιστοποιητικά SSL δεν είναι επικυρωμένα."
-  this_will_allow_you_to_authenticate_canvas_for_pos_fdfca40: "Αυτό θα σας επιτρέψει να επαληθεύσετε το Canvas για τη δημοσίευση βαθμών στο SIS"
+  this_will_allow_you_to_authenticate_canvas_for_pos_fdfca40: "Αυτό θα σας επιτρέψει να επαληθεύσετε το Witbord για τη δημοσίευση βαθμών στο SIS"
   ticketing_system_52205bff: "Σύστημα Υποβολής Ticket"
   ticketing_system_configurations_c4fecd96: "Ρυθμίσεις συστήματος υποβολής ticket"
   time: 
@@ -15403,7 +15403,7 @@ el:
       alt_help_text: "Περιγράψτε την εικόνα για βελτίωση της προσβασιμότητας"
       alt_text: "Alt text (εναλλακτικό κείμενο)"
       attributes: Πεδία
-      canvas: Canvas
+      canvas: Witbord
       dimension_help_text: "Ο λόγος του μήκους της εικόνας προς το ύψος της θα διατηρηθεί"
       dimensions: Διαστάσεις
       flickr: Flickr
@@ -15451,7 +15451,7 @@ el:
   to_minscore_43e5452e: "σε %{minScore}%"
   to_pin_a_discussion_to_the_top_of_the_page_drag_a__bfe476c3: "Για να καρφιτσώσετε μια συζήτηση στο επάνω μέρος της σελίδας, σύρετε τη συζήτηση εδώ ή επιλέξτε Καρφίτσωμα από το μενού ρυθμίσεων της συζήτησης."
   to_restrict_to_users_from_specific_google_apps_dom_3a57f0fd: "Για να περιορίσετε χρήστες από το συγκεκριμένο domain Google Apps, εισαγάγετε το domain εδώ."
-  to_view_all_notifications_sent_to_a_canvas_user_se_6172daa: "Για να δείτε όλες τις ειδοποιήσεις που έχουν σταλεί σε ένα χρήστη του Canvas, επιλέξτε τον χρήστη και το εύρος ημερομηνιών για την αναζήτησή σας."
+  to_view_all_notifications_sent_to_a_canvas_user_se_6172daa: "Για να δείτε όλες τις ειδοποιήσεις που έχουν σταλεί σε ένα χρήστη του Witbord, επιλέξτε τον χρήστη και το εύρος ημερομηνιών για την αναζήτησή σας."
   today_b7202098: σήμερα
   toggle_editing_answer_text_as_html_9a93fe6: "Εναλλαγή της επεξεργασίας του κειμένου απάντησης σε HTML"
   token_9a020862: Token
@@ -15613,7 +15613,7 @@ el:
   use_default_890939b7: "Χρήση Προεπιλογής"
   use_new_folder_tree_in_files_bc0ea09f: "Χρήση Νέας Δομής Φακέλων στα Αρχεία"
   use_remote_service_for_notifications_9fe667c6: "Χρήση της απομακρυσμένης υπηρεσίας για τις ειδοποιήσεις"
-  use_the_new_quiz_lti_tool_in_place_of_regular_canv_d7cb0c7f: "Χρησιμοποιήστε εργαλείο LTI του νέου κουίζ αντί για τα συνηθισμένα κουίζ του Canvas"
+  use_the_new_quiz_lti_tool_in_place_of_regular_canv_d7cb0c7f: "Χρησιμοποιήστε εργαλείο LTI του νέου κουίζ αντί για τα συνηθισμένα κουίζ του Witbord"
   use_this_rubric_for_assignment_grading_a02fd079: "Χρήση αυτής της ρουμπρίκας για τη βαθμολόγηση του μαθήματος"
   use_this_same_grade_for_the_resubmission_eaa6bf55: "Χρήση του ίδιου βαθμού για την επανυποβολή"
   used_by_permission_314a78dd: "Χρησιμοποιήθηκε κατόπιν Άδειας"
@@ -15708,10 +15708,10 @@ el:
   user_name_dc9baa66: "Όνομα Χρήστη"
   user_name_fe5887fb: "όνομα χρήστη"
   user_name_has_just_turned_in_a_late_submission_for_874a9a31: "Ο χρήστης %{user_name} μόλις υπέβαλε εκπρόθεσμα την εργασία %{assignment_name} για το μάθημα %{course_name}"
-  user_name_just_added_you_to_a_conversation_in_canv_7b278b51: "<mrk mid=\"1519\" mtype=\"seg\">Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Canvas.</mrk> <mrk mid=\"1520\" mtype=\"seg\">Για να προβάλετε τη συζήτηση, κάντε κλικ σε αυτόν τον σύνδεσμο:</mrk> <mrk mid=\"1521\" mtype=\"seg\">%{link}.</mrk>"
-  user_name_just_sent_you_a_message_in_canvas_a2cb3bf4: "Ο χρήστης %{user_name} μόλις σας έστειλε μήνυμα στο Canvas."
+  user_name_just_added_you_to_a_conversation_in_canv_7b278b51: "<mrk mid=\"1519\" mtype=\"seg\">Ο χρήστης %{user_name} μόλις σας προσέθεσε σε μια συνομιλία στο Witbord.</mrk> <mrk mid=\"1520\" mtype=\"seg\">Για να προβάλετε τη συζήτηση, κάντε κλικ σε αυτόν τον σύνδεσμο:</mrk> <mrk mid=\"1521\" mtype=\"seg\">%{link}.</mrk>"
+  user_name_just_sent_you_a_message_in_canvas_a2cb3bf4: "Ο χρήστης %{user_name} μόλις σας έστειλε μήνυμα στο Witbord."
   user_name_just_turned_in_their_assignment_late_ass_a54b128a: "Ο χρήστης %{user_name} μόλις υπέβαλε την εργασία του (εκπρόθεσμα), %{assignment_name}"
-  user_name_you_just_sent_a_message_in_canvas_b1fd4598: "%{user_name}, μόλις στείλατε μήνυμα στο Canvas."
+  user_name_you_just_sent_a_message_in_canvas_b1fd4598: "%{user_name}, μόλις στείλατε μήνυμα στο Witbord."
   user_name_you_ll_need_to_log_in_before_you_can_vie_164c8e30: "%{user_name}, πρέπει να *συνδεθείτε* πριν μπορέσετε να δείτε αυτή τη σελίδα."
   user_navigation_a097be0f: "Πλοήγηση Χρήστη"
   user_not_authorized_to_manage_sis_data_account_sis_47bd4eec: "Μη εξουσιοδοτημένος χρήστης για τη διαχείριση δεδομένων SIS - [sis_account_id] λογαριασμού"
@@ -15943,7 +15943,7 @@ el:
         name_and_email: "Όνομα και Ηλεκτρονική Διεύθυνση"
       update_instructions: "Μπορείτε να ενημερώσετε μερικές από τις πληροφορίες αυτού του χρήστη, αλλά ο ίδιος μπορεί να τις επαναφέρει αν θέλει."
     new: 
-      create_a_canvas_account: "Δημιουργία Λογαριασμού Canvas"
+      create_a_canvas_account: "Δημιουργία Λογαριασμού Witbord"
       privacy_policy: "Πολιτική Απορρήτου"
       terms_of_use: "Όροι Χρήσης"
     no_self_registration: "Δεν έχει ενεργοποιηθεί η αυτο-εγγραφή για αυτόν τον λογαριασμό"
@@ -16062,11 +16062,11 @@ el:
   warning_for_improved_accessibility_please_use_the__1075c150: "<mrk mid=\"1764\" mtype=\"seg\">Προειδοποίηση:</mrk> <mrk mid=\"1765\" mtype=\"seg\">Για βελτιωμένη προσβασιμότητα, παρακαλώ χρησιμοποιήστε την «Προβολή ατζέντας» στο Ημερολόγιο.</mrk>"
   warnings: 
     test_install: 
-      periodic_message: "Αυτή η εγκατάσταση Canvas είναι δοκιμαστική μόνο και θα γίνεται επαναφορά της περιοδικά."
-      title: "Εγκατάσταση Τεστ του Canvas"
+      periodic_message: "Αυτή η εγκατάσταση Witbord είναι δοκιμαστική μόνο και θα γίνεται επαναφορά της περιοδικά."
+      title: "Εγκατάσταση Τεστ του Witbord"
       weekly_message: 
-        one: "Αυτή η εγκατάσταση Canvas είναι δοκιμαστική μόνο και θα γίνεται επαναφορά της κάθε εβδομάδα."
-        other: "Αυτή η εγκατάσταση Canvas είναι δοκιμαστική μόνο και θα γίνεται επαναφορά της κάθε %{count} εβδομάδες."
+        one: "Αυτή η εγκατάσταση Witbord είναι δοκιμαστική μόνο και θα γίνεται επαναφορά της κάθε εβδομάδα."
+        other: "Αυτή η εγκατάσταση Witbord είναι δοκιμαστική μόνο και θα γίνεται επαναφορά της κάθε %{count} εβδομάδες."
   watermark_c93fae0d: Υδατογράφημα
   watermark_opacity_ce3d3097: "Αδιαφάνεια Υδατογραφήματος"
   watermarks_other_images_e970fc6a: "Υδατογραφήματα & Άλλες Εικόνες"
@@ -16096,7 +16096,7 @@ el:
   week_1f945ddd: Εβδομάδα
   week_s_cb1492ee: Εβδομάδα/ες
   weight_final_grade_based_on_assignment_groups_3124161: "Καθορισμός βαρύτητας τελικού βαθμού με βάση τις ομάδες υποβολής"
-  welcome_to_the_canvas_theme_editor_73091d1: "Καλώς ορίσατε στον Επεξεργαστή Θέματος (Theme Editor) του Canvas"
+  welcome_to_the_canvas_theme_editor_73091d1: "Καλώς ορίσατε στον Επεξεργαστή Θέματος (Theme Editor) του Witbord"
   welcome_to_your_courses_to_customize_the_list_of_c_22de652e: "<mrk mid=\"6789\" mtype=\"seg\">Καλώς ορίσατε στα μαθήματά σας!</mrk> <mrk mid=\"6790\" mtype=\"seg\">Για παραμετροποίηση της λίστας των μαθημάτων σας, κάντε κλικ στον σύνδεσμο «Όλα τα Μαθήματα» και βάλτε αστερίσκο στα μαθήματα που θέλετε να προβάλετε.</mrk>"
   well_below_mastery_37664bdc: "Αρκετά Κάτω από το Επίπεδο Επιδεξιότητας"
   what_should_the_csv_file_look_like_985a59ac: "Πως πρέπει να είναι το CSV αρχείο;"
@@ -16288,7 +16288,7 @@ el:
   you_are_logged_in_at_institution1_using_your_crede_3f5bb205: "Έχετε συνδεθεί ως %{institution1} χρησιμοποιώντας τα διαπιστευτήριά σας από το %{institution2}"
   you_are_subscribed_and_will_be_notified_of_new_com_60b5b62b: "<mrk mid=\"6845\" mtype=\"seg\">Έχετε εγγραφεί και θα ειδοποιείστε για νέα σχόλια.</mrk> <mrk mid=\"6846\" mtype=\"seg\">Κάντε κλικ για να απεγγραφείτε</mrk>"
   you_are_the_group_leader_for_this_group_b8629b70: "είσαστε ο/η αρχηγός ομάδας για αυτή την ομάδα"
-  you_are_trying_to_launch_insecure_content_from_wit_5c1c692b: "<mrk mid=\"6787\" mtype=\"seg\">Προσπαθείτε να ανοίξετε μη ασφαλές περιεχόμενο από ασφαλή ιστοσελίδα (canvas).</mrk> <mrk mid=\"6788\" mtype=\"seg\">Ορισμένοι φυλλομετρητές μπορεί να εμποδίζουν τη φόρτωση αυτού του περιεχομένου.</mrk>"
+  you_are_trying_to_launch_insecure_content_from_wit_5c1c692b: "<mrk mid=\"6787\" mtype=\"seg\">Προσπαθείτε να ανοίξετε μη ασφαλές περιεχόμενο από ασφαλή ιστοσελίδα (Witbord).</mrk> <mrk mid=\"6788\" mtype=\"seg\">Ορισμένοι φυλλομετρητές μπορεί να εμποδίζουν τη φόρτωση αυτού του περιεχομένου.</mrk>"
   you_are_unsubscribed_and_will_not_be_notified_of_n_bf4b96a2: "<mrk mid=\"6849\" mtype=\"seg\">Έχετε απεγγραφεί και δεν θα ειδοποιείστε για νέα σχόλια.</mrk> <mrk mid=\"6850\" mtype=\"seg\">Κάντε κλικ για να εγγραφείτε</mrk>"
   you_can_also_manage_access_at_this_time_105a2530: "Αυτή τη στιγμή, μπορείτε, ακόμη, να διαχειριστείτε την πρόσβαση:"
   you_can_check_out_other_groups_by_clicking_this_li_1c09e4fb: "<mrk mid=\"1524\" mtype=\"seg\">Μπορείτε να δείτε άλλες ομάδες κάνοντας κλικ σε αυτόν τον σύνδεσμο:</mrk> <mrk mid=\"1525\" mtype=\"seg\">%{link}</mrk>"
@@ -16328,8 +16328,8 @@ el:
   you_must_select_a_course_to_copy_content_from_e7bd9e09: "Πρέπει να επιλέξετε ένα μάθημα απ' το οποίο θα γίνει αντιγραφή περιεχομένου"
   you_must_select_a_file_to_import_content_from_28a242ff: "Πρέπει να επιλέξετε ένα αρχείο απ' το οποίο θα γίνει εισαγωγή περιεχομένου"
   you_must_specify_a_usage_right_5eb57f87: "Πρέπει να προσδιορίσετε ένα δικαίωμα χρήσης."
-  you_re_editing_your_canvas_theme_apply_or_cancel_c_1633384e: "<mrk mid=\"7535\" mtype=\"seg\">Επεξεργάζεστε το Θέμα σας στο Canvas!</mrk> <mrk mid=\"7536\" mtype=\"seg\">Εφαρμόστε ή ακυρώστε τις αλλαγές μέσω του *Επεξεργαστή Θέματος (Theme Editor)*.</mrk>"
-  you_re_editing_your_canvas_theme_the_changes_have__c0ae1bd1: "<mrk mid=\"4519\" mtype=\"seg\">Επεξεργάζεστε το Θέμα σας στο Canvas!</mrk> <mrk mid=\"4520\" mtype=\"seg\">Οι αλλαγές δεν έχουν εφαρμοστεί ακόμη.</mrk>"
+  you_re_editing_your_canvas_theme_apply_or_cancel_c_1633384e: "<mrk mid=\"7535\" mtype=\"seg\">Επεξεργάζεστε το Θέμα σας στο Witbord!</mrk> <mrk mid=\"7536\" mtype=\"seg\">Εφαρμόστε ή ακυρώστε τις αλλαγές μέσω του *Επεξεργαστή Θέματος (Theme Editor)*.</mrk>"
+  you_re_editing_your_canvas_theme_the_changes_have__c0ae1bd1: "<mrk mid=\"4519\" mtype=\"seg\">Επεξεργάζεστε το Θέμα σας στο Witbord!</mrk> <mrk mid=\"4520\" mtype=\"seg\">Οι αλλαγές δεν έχουν εφαρμοστεί ακόμη.</mrk>"
   you_scored_a_score_a5dd5561: "Έχετε συγκεντρώσει βαθμολογία %{score}."
   you_ve_been_enrolled_in_the_course_course_67b2e1b7: "Έχετε εγγραφεί στο μάθημα, %{course}."
   you_ve_been_enrolled_in_the_course_course_course_r_2b2f00f9: "<mrk mid=\"4919\" mtype=\"seg\">Έχετε εγγραφεί στο μάθημα, %{course}.</mrk> <mrk mid=\"4920\" mtype=\"seg\">Ρόλος στο μάθημα:</mrk> <mrk mid=\"4921\" mtype=\"seg\">%{role_type}</mrk>"
@@ -16362,7 +16362,7 @@ el:
       Μόλις δημιουργήσετε την εφαρμογή, σημειώστε το Κλειδί Καταναλωτή και το Μυστικό Καταναλωτή και εισαγάγετέ τα εδώ.</mrk>
   you_will_not_be_able_to_preview_your_changes_f7b868fb: "Δεν θα μπορείτε να κάνετε προεπισκόπηση των αλλαγών σας"
   your_answer_8dad6ea4: "Η Απάντησή σας:"
-  your_browser_does_not_meet_the_minimum_requirement_2fa7c11f: "Ο browser σας δεν πληροί τις ελάχιστες απαιτήσεις για το Canvas. Παρακαλούμε επισκευθείτε την *Κοινότητα Canvas* για μια λίστα με όλους τους υποστηριζόμενους browsers."
+  your_browser_does_not_meet_the_minimum_requirement_2fa7c11f: "Ο browser σας δεν πληροί τις ελάχιστες απαιτήσεις για το Witbord. Παρακαλούμε επισκευθείτε την *Κοινότητα Witbord* για μια λίστα με όλους τους υποστηριζόμενους browsers."
   your_comment_was_auto_saved_as_a_draft_c49d3510: "Το σχόλιο σας αποθηκεύτηκε αυτόματα σαν προσχέδιο"
   your_content_has_been_exported_bbb57764: "Το περιεχόμενο σας έχει εξαχθεί."
   your_course_db806851: "Το Μάθημά σας"

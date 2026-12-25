@@ -77,7 +77,7 @@ export default function ThemeEditorSidebar({
               <div>
                 <p className="Theme__editor-upload-warning_text-emphasis">
                   {I18n.t(
-                    'Custom CSS and Javascript may cause accessibility issues or conflicts with future Canvas updates!',
+                    `Custom CSS and Javascript may cause accessibility issues or conflicts with future ${window.ENV?.PRODUCT_NAME || 'Witbord'} updates!`,
                   )}
                 </p>
                 <p
@@ -94,7 +94,7 @@ export default function ThemeEditorSidebar({
             </div>
 
             <div className="Theme__editor-upload-overrides_header">
-              {I18n.t('File(s) will be included on all pages in the Canvas desktop application.')}
+              {I18n.t('File(s) will be included on all pages in the %{productName} desktop application.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
             </div>
 
             <div className="Theme__editor-upload-overrides_form">
@@ -124,8 +124,7 @@ export default function ThemeEditorSidebar({
           <div className="Theme__editor-upload-overrides">
             <div className="Theme__editor-upload-overrides_header">
               {I18n.t(
-                'File(s) will be included when user content is displayed within the Canvas iOS or Android apps, and in third-party apps built on our API.',
-              )}
+                'File(s) will be included when user content is displayed within the %{productName} iOS or Android apps, and in third-party apps built on our API.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
             </div>
 
             <div className="Theme__editor-upload-overrides_form">

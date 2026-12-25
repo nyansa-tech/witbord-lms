@@ -175,7 +175,7 @@ const RegisterCommunication = ({
                         {...field}
                         label={I18n.t(
                           'labels.enable_login_for_email',
-                          'I want to log in to Canvas using this email address',
+                          `I want to log in to ${window.ENV?.PRODUCT_NAME || 'Witbord'} using this email address`,
                         )}
                         value="medium"
                       />

@@ -33,11 +33,11 @@ const ImportTray = () => (
     }}
     links={[
       {
-        label: I18n.t('How do I copy a Canvas course into a new course shell?'),
+        label: I18n.t('How do I copy a %{productName} course into a new course shell?', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
         href: I18n.t('#community.instructor_copy_course'),
       },
       {
-        label: I18n.t('How do I import a Canvas course export package?'),
+        label: I18n.t('How do I import a %{productName} course export package?', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
         href: I18n.t('#community.instructor_import_package'),
       },
       {
@@ -50,8 +50,8 @@ const ImportTray = () => (
       },
     ]}
   >
-    {I18n.t(`Easily import or copy content from another Canvas course into
-        your course, or import content from other formats, such as Moodle or QTI.`)}
+    {I18n.t(`Easily import or copy content from another %{productName} course into
+        your course, or import content from other formats, such as Moodle or QTI.`, {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
   </TutorialTrayContent>
 )
 

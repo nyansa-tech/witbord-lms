@@ -37,13 +37,12 @@ const Header = React.forwardRef(({children}, ref) => (
     <hr aria-hidden="true" style={{marginTop: '8px'}} />
     <p>
       {I18n.t(
-        'Apps are an easy way to add new features to Canvas. They can be added to individual courses, or to all courses in an account. Once configured, you can link to them through course modules and create assignments for assessment tools.',
-      )}
+        'Apps are an easy way to add new features to %{productName}. They can be added to individual courses, or to all courses in an account. Once configured, you can link to them through course modules and create assignments for assessment tools.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
     </p>
     <p>
       <Link ref={ref} href="https://www.eduappcenter.com/">
         <ScreenReaderContent>{I18n.t('Link to lti tools.')}</ScreenReaderContent>
-        {I18n.t('See some LTI tools that work great with Canvas.')}
+        {I18n.t('See some LTI tools that work great with %{productName}.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
       </Link>
     </p>
   </View>

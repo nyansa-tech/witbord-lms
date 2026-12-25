@@ -28,7 +28,7 @@ const I18n = createI18nScope('upload_file')
 // error messages.
 function preflightFailed(err) {
   if (err.message === 'Network Error') {
-    const wrapped = new Error(I18n.t('Canvas failed to initiate the upload.'))
+    const wrapped = new Error(I18n.t('%{productName} failed to initiate the upload.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}))
     wrapped.originalError = err
     return Promise.reject(wrapped)
   }
@@ -43,8 +43,7 @@ function fileUploadFailed(err) {
     // fault
     const wrapped = new Error(
       I18n.t(
-        'Unable to transmit file to the storage service. The service may be down or you may need to re-login to Canvas.',
-      ),
+        'Unable to transmit file to the storage service. The service may be down or you may need to re-login to %{productName}.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
     )
     wrapped.originalError = err
     return Promise.reject(wrapped)
@@ -54,7 +53,7 @@ function fileUploadFailed(err) {
 
 function postUploadFailed(err) {
   if (err.message === 'Network Error') {
-    const wrapped = new Error(I18n.t('Canvas failed to complete the upload.'))
+    const wrapped = new Error(I18n.t('%{productName} failed to complete the upload.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}))
     wrapped.originalError = err
     return Promise.reject(wrapped)
   }

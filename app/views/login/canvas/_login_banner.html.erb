@@ -29,7 +29,7 @@
           :class =>  "ic-Login__link ic-Login__register-banner",
           data: reg_link_data(nil)  do %>
       <div class="ic-Login__banner-title">
-        <%= t('Parent of a Canvas User?') %>
+        <%= t('Parent of a %{product_name} User?', product_name: product_name) %>
       </div>
       <div class="ic-Login__banner-subtitle">
         <%= t('Click Here For an Account') %>
@@ -40,7 +40,7 @@
                 :id => 'register_link',
                 :class => "ic-Login__link ic-Login__register-banner" do %>
       <div class="ic-Login__banner-title">
-        <%= t('Need a Canvas Account?') %>
+        <%= t('Need a %{product_name} Account?', product_name: product_name) %>
       </div>
       <div class="ic-Login__banner-subtitle">
         <%= t("Click Here, It's Free!") %>

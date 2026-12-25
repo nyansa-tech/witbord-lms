@@ -107,12 +107,12 @@ module FeatureFlags
     def self.k6_theme_hook(_user, _context, _from_state, transitions)
       transitions["on"] ||= {}
       transitions["on"]["message"] =
-        I18n.t("Enabling the Elementary Theme will change the font in the Canvas interface and simplify " \
-               "the Course Navigation Menu for all users in your course.")
+        I18n.t("Enabling the Elementary Theme will change the font in the %{product_name} interface and simplify " \
+               "the Course Navigation Menu for all users in your course.", product_name: Account.default.product_name)
       transitions["on"]["reload_page"] = true
       transitions["off"] ||= {}
       transitions["off"]["message"] =
-        I18n.t("Disabling the Elementary Theme will change the font in the Canvas interface for all users in your course.")
+        I18n.t("Disabling the Elementary Theme will change the font in the %{product_name} interface for all users in your course.", product_name: Account.default.product_name)
       transitions["off"]["reload_page"] = true
     end
 

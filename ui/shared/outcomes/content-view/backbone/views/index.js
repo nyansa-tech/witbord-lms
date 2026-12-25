@@ -106,7 +106,7 @@ export default class ContentView extends Backbone.View {
       if (this.innerView) {
         return this.innerView.render().el
       } else if (this.renderInstructions) {
-        return this.instructionsTemplate()
+        return this.instructionsTemplate({productName: window.ENV?.PRODUCT_NAME || 'Witbord'})
       }
     })()
     this.$el.html(html)

@@ -73,11 +73,11 @@ const header = () => (
     <View display="block">
       {I18n.t(
         'One or more content items sent by this external app failed to process correctly. ' +
-          'These have not been saved by Canvas, and the reasons for failure are listed below.',
+          `These have not been saved by ${window.ENV?.PRODUCT_NAME || 'Witbord'}, and the reasons for failure are listed below.`,
       )}
     </View>
     <View display="block" margin="small 0 0 0">
-      {I18n.t('All items marked "processed" have been saved by Canvas.')}
+      {I18n.t('All items marked "processed" have been saved by %{productName}.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
     </View>
   </View>
 )

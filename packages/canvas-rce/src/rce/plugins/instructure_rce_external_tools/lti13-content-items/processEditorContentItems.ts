@@ -63,8 +63,8 @@ export default function processEditorContentItems(
       } else if (!unsupportedItemWarningShown) {
         showFlashAlert({
           message: formatMessage(
-            'Could not insert content: "{itemType}" items are not currently supported in Canvas.',
-            {itemType: inputItem.type ?? 'unknown'},
+            'Could not insert content: "{itemType}" items are not currently supported in {productName}.',
+            {itemType: inputItem.type ?? 'unknown', productName: window.ENV?.PRODUCT_NAME || 'Witbord'},
           ),
           type: 'warning',
           err: null,

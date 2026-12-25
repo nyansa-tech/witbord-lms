@@ -61,8 +61,7 @@ async function confirmSaveIfSiteAdmin(displayName) {
       featureOption: displayName,
     }),
     message: I18n.t(
-      'Changing Site Admin Feature Options impacts all customers. To proceed, please confirm the current Canvas environment by typing it in the box below.',
-    ),
+      'Changing Site Admin Feature Options impacts all customers. To proceed, please confirm the current %{productName} environment by typing it in the box below.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
     label: I18n.t('Environment'),
     placeholder: ENV.RAILS_ENVIRONMENT,
     hintText: I18n.t('The current environment is %{env}, case-insensitive', {

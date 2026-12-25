@@ -48,8 +48,7 @@ const ListItems: ListItem[] = [
     },
     get text() {
       return I18n.t(
-        "If you've been using another course management system, you probably have stuff in there that you're going to want moved over to Canvas. We can walk you through the process of easily migrating your content into Canvas.",
-      )
+        "If you've been using another course management system, you probably have stuff in there that you're going to want moved over to %{productName}. We can walk you through the process of easily migrating your content into %{productName}.", {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})
     },
     get url() {
       // @ts-expect-error - ENV.COURSE_WIZARD not typed in GlobalEnv
@@ -108,8 +107,7 @@ const ListItems: ListItem[] = [
     },
     get text() {
       return I18n.t(
-        "The Files tab is the place to share lecture slides, example documents, study helps -- anything your students will want to download.  Uploading and organizing your files is easy with Canvas.  We'll show you how.",
-      )
+        "The Files tab is the place to share lecture slides, example documents, study helps -- anything your students will want to download.  Uploading and organizing your files is easy with %{productName}.  We'll show you how.", {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})
     },
     get url() {
       // @ts-expect-error - ENV.COURSE_WIZARD not typed in GlobalEnv
@@ -209,8 +207,7 @@ const ListItems: ListItem[] = [
     },
     get non_registered_text() {
       return I18n.t(
-        "This course is claimed and ready, but you'll need to finish the registration process before you can publish the course.  You should have received an email from Canvas with a link to finish the process.  Be sure to check your spam box.",
-      )
+        "This course is claimed and ready, but you'll need to finish the registration process before you can publish the course.  You should have received an email from %{productName} with a link to finish the process.  Be sure to check your spam box.", {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})
     },
     iconClass: 'icon-publish icon-Solid',
   },

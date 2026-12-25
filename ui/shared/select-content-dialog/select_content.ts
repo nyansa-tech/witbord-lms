@@ -48,7 +48,7 @@ export default class {
     }
 
     if (!item.url) {
-      return I18n.t('Error: The tool did not return a URL to Canvas')
+      return I18n.t('Error: The tool did not return a URL to %{productName}', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})
     }
 
     return I18n.t('Error embedding content from tool')

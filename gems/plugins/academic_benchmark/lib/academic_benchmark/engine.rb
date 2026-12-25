@@ -25,7 +25,7 @@ module AcademicBenchmark
       Canvas::Plugin.register :academic_benchmark_importer, :export_system, {
         name: proc { I18n.t(:name, "Academic Benchmark Importer") },
         author: "Instructure",
-        description: proc { t(:description, "This enables importing Academic Benchmark standards into Canvas.") },
+        description: proc { I18n.t(:description, "This enables importing Academic Benchmark standards into %{product_name}.", product_name: Account.default.product_name) },
         version: "1.1.0",
         settings_partial: "academic_benchmark/plugin_settings",
         hide_from_users: true,

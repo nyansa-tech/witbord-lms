@@ -67,7 +67,7 @@ allow_attachment_association_creation:
   shadow: true
   applies_to: RootAccount
   display_name: Allow Attachment Association Creation
-  description: Allow attachment associations creation for any attachments on Canvas assets
+  description: Allow attachment associations creation for any attachments on Witbord assets
   environments:
     development:
       state: allowed_on

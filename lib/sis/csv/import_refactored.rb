@@ -435,7 +435,7 @@ module SIS
                   false
                 end
               end
-              SisBatch.add_error(csv, I18n.t("Couldn't find Canvas CSV import headers"), sis_batch: @batch, failure: true) if importer.nil?
+              SisBatch.add_error(csv, I18n.t("Couldn't find %{product_name} CSV import headers", product_name: Account.default.product_name), sis_batch: @batch, failure: true) if importer.nil?
               break
             end
           rescue ::CSV::MalformedCSVError

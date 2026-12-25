@@ -103,7 +103,7 @@ function reportsForAssets(
       return [
         {
           key: 'online_text_entry',
-          displayName: I18n.t('Text submitted to Canvas'),
+          displayName: I18n.t('Text submitted to %{productName}', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
           reports: reportsForProc.filter(r => r.asset.submissionAttempt?.toString() === attempt),
         },
       ]

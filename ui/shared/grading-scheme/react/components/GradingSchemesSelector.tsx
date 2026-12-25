@@ -361,14 +361,14 @@ export const GradingSchemesSelector = ({
         gradingSchemeSummary => gradingSchemeSummary.id === courseDefaultSchemeId,
       )
       if (courseDefaultSchemeId === '0') {
-        defaultSchemeLabel = t('Canvas Grading Scheme (course default)')
+        defaultSchemeLabel = t('%{productName} Grading Scheme (course default)', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})
       } else if (matchingSummaries.length > 0) {
         defaultSchemeLabel = `${matchingSummaries[0].title} ${t('(course default)')}`
       } else {
         defaultSchemeLabel = t('Course Default Grading Scheme')
       }
     } else {
-      defaultSchemeLabel = t('Default Canvas Grading Scheme')
+      defaultSchemeLabel = t('Default %{productName} Grading Scheme', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})
     }
     return (
       <>

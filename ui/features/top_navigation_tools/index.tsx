@@ -54,7 +54,7 @@ ready(() => {
         tool={selectedTool}
         // @ts-expect-error
         pageContent={canvasApplicationBody}
-        pageContentTitle={I18n.t('Canvas LMS')}
+        pageContentTitle={I18n.t('%{productName} LMS', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
         pageContentMinWidth="40rem"
         // @ts-expect-error
         pageContentHeight={window.innerHeight}

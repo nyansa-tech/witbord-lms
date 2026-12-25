@@ -49,7 +49,7 @@ const MicrosoftSync = ({group, loading, children}) => {
 
   return (
     <>
-      <Text>{I18n.t('Sync and Provision Microsoft Teams with your Canvas Course')}</Text>
+      <Text>{I18n.t('Sync and Provision Microsoft Teams with your %{productName} Course', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}</Text>
       <br />
       <Text>
         {I18n.t(

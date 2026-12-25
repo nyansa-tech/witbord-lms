@@ -65,7 +65,7 @@ disable_keyboard_shortcuts:
   state: hidden
   display_name: Disable Keyboard Shortcuts
   description: |-
-    Disable Canvas keyboard shortcuts. Some users using screenreaders or keyboard navigation
+    Disable Witbord keyboard shortcuts. Some users using screenreaders or keyboard navigation
     will have an improved experience with these shortcuts turned off.
   applies_to: User
 disable_lti_post_only:
@@ -85,7 +85,7 @@ encrypted_sourcedids:
   type: setting
   state: allowed
   display_name: Encrypted Sourcedids for Basic Outcomes
-  description: If enabled, Sourcedids used by Canvas for Basic Outcomes will be encrypted.
+  description: If enabled, Sourcedids used by Witbord for Basic Outcomes will be encrypted.
   applies_to: RootAccount
   root_opt_in: true
 epub_export:
@@ -205,8 +205,8 @@ new_sis_integrations:
   display_name: Enable new SIS integration settings
   description:
     new_sis_integrations: |-
-      This feature applies to institutions with an existing SIS Canvas integration.
-      Any customers that are currently using grade passback solutions in Canvas or
+      This feature applies to institutions with an existing SIS Witbord integration.
+      Any customers that are currently using grade passback solutions in Witbord or
       partner products should enable this feature for enhanced assignment data
       validation workflows. When enabled, this feature displays the new SIS
       Integration settings for SIS Sync (Assignment Level Grade Passback) in Account
@@ -218,7 +218,7 @@ new_user_tutorial:
   type: setting
   state: allowed
   display_name: New User Tutorial
-  description: Provide tutorial information for instructors new to Canvas.
+  description: Provide tutorial information for instructors new to Witbord.
   applies_to: RootAccount
   root_opt_in: true
 new_user_tutorial_on_off:
@@ -226,8 +226,8 @@ new_user_tutorial_on_off:
   state: allowed_on
   display_name: Course Set-up Tutorial
   description: Course set-up tutorial provides tips on how to leverage the feature
-    opportunities on each page in Canvas. It is especially useful when you are new
-    to Canvas or are setting up a new course for the first time in a long time.
+    opportunities on each page in Witbord. It is especially useful when you are new
+    to Witbord or are setting up a new course for the first time in a long time.
   applies_to: User
 newquizzes_on_quiz_page:
   state: hidden
@@ -284,7 +284,7 @@ quizzes_next:
     features.quizzes.next: New Quizzes
   description:
     wrapper: <a target="blank" href="https://community.instructure.com/en/kb/articles/664245-faq-new-quizzes?utm_source=community-search&utm_medium=organic-search&utm_term=new+quizzes">\1</a>
-    new_quizzes_description: This feature enhances the Canvas experience for quizzing.
+    new_quizzes_description: This feature enhances the Witbord experience for quizzing.
       When this flag is enabled, the New Quizzes tool will be available. For full details,
       please see the *New Quizzes FAQ* in the Instructure Community.
   applies_to: Course
@@ -391,7 +391,7 @@ new_quiz_public_api:
   applies_to: SiteAdmin
   state: hidden
   display_name: New Quizzes Public API
-  description: Enables access to the New Quizzes Public API through Canvas.
+  description: Enables access to the New Quizzes Public API through Witbord.
   environments:
     ci:
       state: allowed_on

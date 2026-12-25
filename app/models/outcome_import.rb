@@ -152,7 +152,7 @@ class OutcomeImport < ApplicationRecord
                             delay_for: 0,
                             context: nil,
                             path_type: "email",
-                            from_name: "Instructure Canvas"
+                            from_name: Account.default.product_name
                           })
     message.communication_channel = user.email_channel
     message.user = user
@@ -208,7 +208,7 @@ class OutcomeImport < ApplicationRecord
       user_name = user.name.split("@").first
       doc_url = "#{HostUrl.protocol}://#{HostUrl.context_host(context)}/doc/api/file.outcomes_csv.html"
       row = n_errors(1).map { |r, m| I18n.t("Row %{row}: %{message}", row: r, message: m) }.first
-      body = I18n.t(<<~TEXT, name: user_name, row:, doc_url:, url:).gsub(/^ +/, "")
+      body = I18n.t(<<~TEXT, name: user_name, row:, doc_url:, url:, product_name: Account.default.product_name).gsub(/^ +/, "")
         Hello %{name},
 
         Your outcomes import failed due to an error with your import. Please examine your file and attempt the upload again at %{url}
@@ -216,7 +216,7 @@ class OutcomeImport < ApplicationRecord
         The following error occurred:
         %{row}
 
-        To view the proper import format, please review the Canvas API Docs at %{doc_url}
+        To view the proper import format, please review the %{product_name} API Docs at %{doc_url}
 
         Thank you,
         Instructure

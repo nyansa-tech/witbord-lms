@@ -66,7 +66,7 @@ export const PlacementInfoTooltip = memo(({placement}: PlacementInfoTooltipProps
                     data-testid={`placement-img-${placement}`}
                     constrain="contain"
                     src={`/doc/api/images/placements/${placement}.png`}
-                    alt={I18n.t('An image showing the %{placement} placement within Canvas', {
+                    alt={I18n.t('An image showing the %{placement} placement within %{productName}', {productName: window.ENV?.PRODUCT_NAME || 'Witbord', 
                       placement: i18nLtiPlacement(placement),
                     })}
                   />

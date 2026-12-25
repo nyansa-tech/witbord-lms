@@ -305,12 +305,12 @@ class CommunicationChannel < ApplicationRecord
     m.notification = Notification.new(name: "dsr_request", category: "Registration")
     m.data = { download_url:, request_time: }
     m.parse!("email")
-    m.subject = I18n.t("Canvas DSR Report")
+    m.subject = I18n.t("%{product_name} DSR Report", product_name: Account.default.product_name)
     Mailer.deliver(Mailer.create_message(m))
   end
 
   def send_otp!(code, account = nil)
-    message = t :body, "Your Canvas verification code is %{verification_code}", verification_code: code
+    message = t :body, "Your %{product_name} verification code is %{verification_code}", verification_code: code, product_name: Account.default.product_name
     case path_type
     when TYPE_SMS
       if Setting.get("mfa_via_sms", true) == "true" && e164_path && account&.feature_enabled?(:notification_service)
@@ -342,7 +342,7 @@ class CommunicationChannel < ApplicationRecord
       m.notification = Notification.new(name: "2fa", category: "Registration")
       m.data = { verification_code: code }
       m.parse!("email")
-      m.subject = "Canvas Verification Code"
+      m.subject = "#{Account.default.product_name} Verification Code"
       Mailer.deliver(Mailer.create_message(m))
     else
       raise "OTP not supported for #{path_type}"

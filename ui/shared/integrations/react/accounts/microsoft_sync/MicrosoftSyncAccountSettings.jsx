@@ -125,7 +125,7 @@ export default function MicrosoftSyncAccountSettings() {
                 <span>{I18n.t('Login Attribute')}</span>
                 <Tooltip
                   renderTip={I18n.t(
-                    'The attribute to use when associating a Canvas User with a Microsoft User',
+                    `The attribute to use when associating a ${window.ENV?.PRODUCT_NAME || 'Witbord'} User with a Microsoft User`,
                   )}
                   placement="top"
                   on={['hover', 'focus']}
@@ -186,7 +186,7 @@ export default function MicrosoftSyncAccountSettings() {
                 <span>{I18n.t('Active Directory Lookup Attribute')}</span>
                 <Tooltip
                   renderTip={I18n.t(
-                    'The Active Directory attribute that will be used to match a Canvas user to a Microsoft user',
+                    `The Active Directory attribute that will be used to match a ${window.ENV?.PRODUCT_NAME || 'Witbord'} user to a Microsoft user`,
                   )}
                   on={['hover', 'focus']}
                 >
@@ -239,8 +239,7 @@ export default function MicrosoftSyncAccountSettings() {
         <View display="block" margin="small 0 0 0">
           <Text>
             {I18n.t(
-              "Modifying existing settings will affect courses once an enrollment changes. Consider manually triggering a sync on the Course Settings page. Note that incorrect settings may result in Canvas users not mapping to Microsoft users, which may cause users to be removed from a course's existing Microsoft group.",
-            )}
+              "Modifying existing settings will affect courses once an enrollment changes. Consider manually triggering a sync on the Course Settings page. Note that incorrect settings may result in %{productName} users not mapping to Microsoft users, which may cause users to be removed from a course's existing Microsoft group.", {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
           </Text>
         </View>
       </View>

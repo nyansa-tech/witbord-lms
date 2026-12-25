@@ -57,7 +57,7 @@
       <% end %>
     </a>
   <% else %>
-    <span class="mobile-header-title"><%= (yield :page_title).presence || @page_title || t('default_page_title', "Canvas LMS") %></span>
+    <span class="mobile-header-title"><%= (yield :page_title).presence || @page_title || t('default_page_title', "%{product_name} LMS", product_name: product_name) %></span>
   <% end %>
 
   <div id="nutrition_facts_mobile_container"></div>

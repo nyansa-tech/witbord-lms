@@ -763,7 +763,7 @@ class AssignmentsController < ApplicationController
 
     if @context.feature_enabled?(:peer_review_allocation_and_grading) && @assignment.peer_review_sub_assignment.present?
       unless @assignment.grants_right?(@current_user, session, :grade) && !user_assigned_as_student?
-        @unauthorized_message = t("Please contact your Canvas Administrator, as one or more of the following feature options is not enabled to view this Peer Review Assignment:")
+        @unauthorized_message = t("Please contact your %{product_name} Administrator, as one or more of the following feature options is not enabled to view this Peer Review Assignment:", product_name: product_name)
         @unauthorized_details = [
           t("Peer Review Allocation and Grading"),
           t("Assignment Enhancements - Student"),

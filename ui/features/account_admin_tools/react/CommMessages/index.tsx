@@ -57,8 +57,7 @@ export default function CommMessagesView({accountId}: CommMessagesViewProps): JS
       <View margin="sectionElements none" as="div">
         <Text variant="descriptionSection">
           {I18n.t(
-            'To view all notifications sent to a Canvas user, select the user and then a date range.',
-          )}
+            'To view all notifications sent to a %{productName} user, select the user and then a date range.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
         </Text>
       </View>
       <CommMessageUserList accountId={accountId} onUserAndDateSelected={handleSelect} />

@@ -85,7 +85,7 @@ const NotificationAlert: React.FC<NotificationAlertProps> = ({notification, onDi
     <Text size="small">
       {I18n.t('This is an announcement from ')}
       <Text weight="bold" size="small">
-        {I18n.t('Canvas Administration')}
+        {I18n.t('%{productName} Administration', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
       </Text>
     </Text>
   ) : (

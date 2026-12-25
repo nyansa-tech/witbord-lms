@@ -36,7 +36,7 @@ module Messages
     def reply_to_name
       return nil unless asset && named_source?
 
-      I18n.t(:reply_from_name, "%{name} via Canvas Notifications", name: from_name)
+      I18n.t(:reply_from_name, "%{name} via %{product_name} Notifications", name: from_name, product_name: Account.default.product_name)
     end
 
     private

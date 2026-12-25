@@ -72,8 +72,8 @@ function QuizEngineModal({setOpen, onDismiss}) {
   const description = (
     <div style={{paddingBottom: '1.5rem', maxWidth: '25rem'}}>
       <Text>
-        {I18n.t(`Canvas now has two quiz engines. Please choose which
-        you'd like to use.`)}
+        {I18n.t(`%{productName} now has two quiz engines. Please choose which
+        you'd like to use.`, {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
         &nbsp;{link}
       </Text>
     </div>

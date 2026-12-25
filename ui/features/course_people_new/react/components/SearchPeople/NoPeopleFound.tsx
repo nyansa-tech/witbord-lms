@@ -57,7 +57,7 @@ const NoPeopleFound: FC = () => {
               noneSpacing: '0px',
             }}
           >
-            {I18n.t('Canvas User ID')}
+            {I18n.t('%{productName} User ID', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
           </InlineList.Item>
         </InlineList>
       </Flex.Item>

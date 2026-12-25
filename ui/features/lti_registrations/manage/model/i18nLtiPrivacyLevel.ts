@@ -30,13 +30,11 @@ export const LtiPrivacyLevelTranslations: Record<LtiPrivacyLevel, string> = {
 
 const LtiPrivacyLevelDescriptions: Record<LtiPrivacyLevel, string> = {
   [LtiPrivacyLevels.Public]: I18n.t(
-    'Includes: Canvas ID, Name, First Name, Last Name, SIS ID, Avatar, and Email Address',
-  ),
+    'Includes: %{productName} ID, Name, First Name, Last Name, SIS ID, Avatar, and Email Address', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
   [LtiPrivacyLevels.NameOnly]: I18n.t(
-    'Includes: Canvas ID, Name, First Name, Last Name, SIS ID, and Avatar',
-  ),
-  [LtiPrivacyLevels.EmailOnly]: I18n.t('Includes: Canvas ID and Email Address'),
-  [LtiPrivacyLevels.Anonymous]: I18n.t('Includes: Canvas ID'),
+    'Includes: %{productName} ID, Name, First Name, Last Name, SIS ID, and Avatar', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
+  [LtiPrivacyLevels.EmailOnly]: I18n.t('Includes: %{productName} ID and Email Address', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
+  [LtiPrivacyLevels.Anonymous]: I18n.t('Includes: %{productName} ID', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'}),
 }
 
 /**

@@ -71,8 +71,7 @@ export default function QuizRegradeModal({
           data-testid="regrade-warning"
         >
           {t(
-            "Choose a regrade option for students who have already taken the quiz. Canvas will regrade all your submissions after you save the quiz (students' scores MAY be affected).",
-          )}
+            "Choose a regrade option for students who have already taken the quiz. %{productName} will regrade all your submissions after you save the quiz (students' scores MAY be affected).", {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
         </Alert>
 
         {regradeDisabled ? (

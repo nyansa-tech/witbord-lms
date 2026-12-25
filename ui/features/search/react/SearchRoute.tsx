@@ -39,8 +39,7 @@ export function Component(): JSX.Element | null {
         isTrainedWithUserData={false}
         dataSharedWithModel={I18n.t('Course')}
         dataSharedWithModelDescription={I18n.t(
-          'Course content is indexed by the model and then stored in the Canvas database.',
-        )}
+          'Course content is indexed by the model and then stored in the %{productName} database.', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
         dataRetention={I18n.t('Data is not stored or reused by the model,')}
         dataLogging={I18n.t('Does Not Log Data')}
         regionsSupported={I18n.t('US, Canada, EMEA, APAC, LATAM')}

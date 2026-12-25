@@ -63,9 +63,9 @@ class Login::SamlController < ApplicationController
     if aac.nil?
       logger.error "Attempted SAML login for #{issuer} on account without that IdP"
       flash[:delegated_message] = if @domain_root_account.auth_discovery_url
-                                    t("Canvas did not recognize your identity provider")
+                                    t("%{product_name} did not recognize your identity provider", product_name: product_name)
                                   elsif saml_response.issuer
-                                    t("Canvas is not configured to receive logins from %{issuer}.", issuer:)
+                                    t("%{product_name} is not configured to receive logins from %{issuer}.", issuer:, product_name: product_name)
                                   else
                                     t("The institution you logged in from is not configured on this account.")
                                   end
@@ -184,8 +184,8 @@ class Login::SamlController < ApplicationController
       message = "Received SAML login request for unknown user: #{unique_id}"
       logger.warn message
       aac.debug_set(:canvas_login_fail_message, message) if debugging
-      redirect_to_unknown_user_url(t("Canvas doesn't have an account for user: %{user}",
-                                     user: unique_id))
+      redirect_to_unknown_user_url(t("%{product_name} doesn't have an account for user: %{user}",
+                                     user: unique_id, product_name: product_name))
       increment_statsd(:failure, reason: :unknown_user)
     end
   end

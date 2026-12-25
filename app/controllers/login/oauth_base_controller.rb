@@ -66,8 +66,8 @@ class Login::OAuthBaseController < ApplicationController
     if unique_id.nil?
       logger.warn "Received OAuth2 login with no unique_id"
       return redirect_to_unknown_user_url(
-        t("Authentication with %{provider} was successful, but no unique ID for logging in to Canvas was provided.",
-          provider: @aac.class.display_name)
+        t("Authentication with %{provider} was successful, but no unique ID for logging in to %{product_name} was provided.",
+          provider: @aac.class.display_name, product_name: product_name)
       )
     end
 
@@ -105,7 +105,7 @@ class Login::OAuthBaseController < ApplicationController
       successful_login(user, pseudonym, otp_passed: @aac.try(:mfa_passed?, token))
     else
       logger.warn "Received OAuth2 login for unknown user: #{unique_ids.inspect}"
-      redirect_to_unknown_user_url(t("Canvas doesn't have an account for user: %{user}", user: unique_id))
+      redirect_to_unknown_user_url(t("%{product_name} doesn't have an account for user: %{user}", user: unique_id, product_name: product_name))
       increment_statsd(:failure, reason: :unknown_user)
     end
   end

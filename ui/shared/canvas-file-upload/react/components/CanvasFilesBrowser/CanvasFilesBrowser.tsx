@@ -97,7 +97,7 @@ const CanvasFilesBrowser: React.FC<CanvasFilesBrowserProps> = ({
         onReportError={reportError}
         translations={canvasErrorPageTranslations}
         errorSubject={error.message}
-        errorCategory={I18n.t('Canvas File Browser Error')}
+        errorCategory={I18n.t('%{productName} File Browser Error', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
       />
     )
   }

@@ -150,8 +150,8 @@ export default function UserSuspendLink() {
       actionFunc = handleAction.bind(null, REACTIVATE)
       actionName = 'Reactivate'
       actionText = I18n.t(
-        'Reactivation will allow all logins for %{name} to log in to Canvas and regain access to previously authorized API integrations.',
-        {name},
+        'Reactivation will allow all logins for %{name} to log in to %{productName} and regain access to previously authorized API integrations.',
+        {productName: window.ENV?.PRODUCT_NAME || 'Witbord', name},
       )
       infoText = I18n.t(
         'You must be authorized to manage SIS in order to reactivate logins with an associated SIS ID.',

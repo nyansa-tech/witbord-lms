@@ -2,7 +2,7 @@
 canvas_k6_theme:
   type: setting
   state: allowed
-  display_name: Canvas Elementary Theming
+  display_name: Witbord Elementary Theming
   description: |-
     Elementary friendly theme, font, and limited course navigation.
     The font update only applies to languages that use the Latin Alphabet.

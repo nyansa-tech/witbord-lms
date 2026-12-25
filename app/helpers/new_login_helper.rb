@@ -95,7 +95,7 @@ module NewLoginHelper
 
   # white-label product name (Witbord by default)
   def product_name
-    @domain_root_account.product_name.presence
+    @domain_root_account&.product_name.presence || Account.default.product_name
   end
 
   # background color for the login page from brand variables

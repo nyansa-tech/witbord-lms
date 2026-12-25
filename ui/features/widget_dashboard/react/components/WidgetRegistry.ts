@@ -72,7 +72,7 @@ const widgetRegistry: WidgetRegistry = {
   [WIDGET_TYPES.INBOX]: {
     component: InboxWidget,
     displayName: 'Inbox',
-    description: 'View recent messages from your Canvas conversations',
+    description: `View recent messages from your ${window.ENV?.PRODUCT_NAME || 'Witbord'} conversations`,
   },
   [WIDGET_TYPES.EDUCATOR_ANNOUNCEMENT_CREATION]: {
     component: EducatorAnnouncementCreationWidget,

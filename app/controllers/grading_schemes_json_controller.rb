@@ -301,7 +301,7 @@ class GradingSchemesJsonController < ApplicationController
   def self.default_canvas_grading_standard(context)
     grading_standard_data = GradingStandard.default_grading_standard
     props = {}
-    props["title"] = I18n.t("Default Canvas Grading Scheme")
+    props["title"] = I18n.t("Default %{product_name} Grading Scheme", product_name: product_name)
     props["data"] = grading_standard_data
     props["scaling_factor"] = 1.0
     props["points_based"] = false

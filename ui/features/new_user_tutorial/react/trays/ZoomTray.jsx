@@ -77,8 +77,8 @@ const ZoomTray = () => (
   >
     {I18n.t(`Zoom is a real-time video conferencing tool that brings
     teachers and students together. You can schedule and run
-    video meetings directly within Canvas by adding a Zoom link
-    in a Canvas Course, Course Announcement, Module, or via Calendar.`)}
+    video meetings directly within %{productName} by adding a Zoom link
+    in a %{productName} Course, Course Announcement, Module, or via Calendar.`, {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
   </TutorialTrayContent>
 )
 

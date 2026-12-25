@@ -113,7 +113,7 @@
         },
         "isCanvas": false,
         "props": {
-          "src": "/images/block_editor/templates/canvas_logo.svg",
+          "src": "/images/witbord/witbord-logo.svg",
           "variant": "default",
           "constraint": "contain",
           "maintainAspectRatio": false,
@@ -966,7 +966,7 @@
         },
         "isCanvas": false,
         "props": {
-          "src": "/images/block_editor/templates/canvas_logo.svg",
+          "src": "/images/witbord/witbord-logo.svg",
           "variant": "default",
           "constraint": "contain",
           "maintainAspectRatio": false,

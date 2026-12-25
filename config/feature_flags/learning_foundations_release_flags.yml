@@ -191,7 +191,7 @@ module_external_url_seamless_redirect:
   display_name: Seamless External URL Redirect for Modules
   description: |-
     When enabled, external URL module items set to "Load in New Tab" will open
-    seamlessly in a new tab. The Canvas intermediate page (which tracks progression)
+    seamlessly in a new tab. The Witbord intermediate page (which tracks progression)
     will automatically redirect to the external URL using native browser navigation.
   applies_to: SiteAdmin
   environments:
@@ -217,7 +217,7 @@ use_dyslexic_font:
   state: allowed
   display_name: Use a dyslexia friendly font
   description: |-
-    When enabled, this setting replaces the default font in Canvas with OpenDyslexic,
+    When enabled, this setting replaces the default font in Witbord with OpenDyslexic,
     an open source font created to help increase readability for readers with dyslexia.
   applies_to: User
 

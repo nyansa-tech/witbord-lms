@@ -59,7 +59,7 @@
     <%= f.text_area :message, :value => announcement.message, :id => "account_notification_message_#{announcement.id}", :class => 'alert_message edit_notification_form' %>
     <% if @account.site_admin? %>
       <p><%= t("Enter \"{{ACCOUNT_DOMAIN}}\" to substitute the user's root account domain") %></p>
-      <p><%= t("Enter \"{{CANVAS_USER_ID}}\" to substitute the user's unique Canvas ID") %></p>
+      <p><%= t("Enter \"{{CANVAS_USER_ID}}\" to substitute the user's unique %{product_name} ID", product_name: product_name) %></p>
     <% end %>
   </div>
 
