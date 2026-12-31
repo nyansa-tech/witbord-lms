@@ -51,6 +51,8 @@ terraform output bucket_name
 
 Wait **2–5 minutes** after apply for user-data (Docker + 8 GB swap).
 
+The instance AMI is pinned (`ami_id`), termination protection is on, and the root volume is kept if the instance is terminated. `terraform apply` should only change settings in place. Review the plan: it must not say the instance will be replaced or destroyed.
+
 ## SSH and first boot
 
 ```bash

@@ -4,6 +4,8 @@
 aws_region     = "af-south-1"
 project_name   = "witbord-lms"
 instance_type  = "t3.xlarge"
+# Pinned AMI for the live instance. Do not change unless you intend a planned rebuild.
+ami_id         = "ami-0508f9ad3105f4776"
 root_volume_gb = 60
 
 # Must be globally unique across all AWS accounts

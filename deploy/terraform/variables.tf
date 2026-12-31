@@ -10,6 +10,12 @@ variable "project_name" {
   default     = "witbord-lms"
 }
 
+variable "ami_id" {
+  description = "Pinned Ubuntu 24.04 AMI in af-south-1 (currently on the live instance). Changing it does not rebuild the instance."
+  type        = string
+  default     = "ami-0508f9ad3105f4776"
+}
+
 variable "instance_type" {
   description = "EC2 instance type (pilot default: t3.xlarge = 4 vCPU / 16 GB)"
   type        = string

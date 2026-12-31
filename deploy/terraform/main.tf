@@ -16,35 +16,6 @@ data "aws_subnets" "default" {
   }
 }
 
-data "aws_ami" "ubuntu" {
-  most_recent = true
-  owners      = ["099720109477"] # Canonical
-
-  filter {
-    name   = "name"
-    values = ["ubuntu/images/hvm-ssd-gp3/ubuntu-noble-24.04-amd64-server-*"]
-  }
-
-  filter {
-    name   = "virtualization-type"
-    values = ["hvm"]
-  }
-
-  filter {
-    name   = "architecture"
-    values = ["x86_64"]
-  }
-
-  filter {
-    name   = "root-device-type"
-    values = ["ebs"]
-  }
-
-  filter {
-    name   = "state"
-    values = ["available"]
-  }
-}
 
 # ---------------------------------------------------------------------------
 # S3 — Canvas file storage
@@ -225,7 +196,9 @@ resource "aws_security_group" "lms" {
 # ---------------------------------------------------------------------------
 
 resource "aws_instance" "lms" {
-  ami                         = data.aws_ami.ubuntu.id
+  # Pinned on purpose. A newer Ubuntu image would force a replacement, which
+  # destroys the root volume holding Postgres, deploy/.env, and certs.
+  ami                         = var.ami_id
   instance_type               = var.instance_type
   key_name                    = var.key_name
   subnet_id                   = data.aws_subnets.default.ids[0]
@@ -233,13 +206,20 @@ resource "aws_instance" "lms" {
   iam_instance_profile        = aws_iam_instance_profile.ec2.name
   associate_public_ip_address = true
   user_data                   = file("${path.module}/user_data.sh")
-  user_data_replace_on_change = true
+  user_data_replace_on_change = false
+  disable_api_termination     = true
 
   root_block_device {
     volume_size           = var.root_volume_gb
     volume_type           = "gp3"
     encrypted             = true
-    delete_on_termination = true
+    delete_on_termination = false
+  }
+
+  lifecycle {
+    prevent_destroy = true
+    # AMI and user_data only apply at launch. A later config change must not replace the live box.
+    ignore_changes = [ami, user_data]
   }
 
   metadata_options {
