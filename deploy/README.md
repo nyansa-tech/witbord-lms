@@ -18,6 +18,8 @@
 | [`VANITY_DOMAINS.md`](VANITY_DOMAINS.md) | School hosts like `knust.witbord.com` |
 | [`GHANA_ROLLOUT.md`](GHANA_ROLLOUT.md) | Universities pilot + SHS/private account tree |
 | [`SMOKE.md`](SMOKE.md) | Post-go-live verification |
+| [`HOWTO_DEVOPS.md`](HOWTO_DEVOPS.md) | How to run and maintain the live infra |
+| [`HOWTO_ADMIN.md`](HOWTO_ADMIN.md) | How to add people, schools, courses, and features |
 
 ## End-to-end (laptop → live)
 

@@ -25,7 +25,7 @@ Full steps: [terraform/README.md](terraform/README.md).
 
 Terraform creates:
 
-- [x] Default-VPC EC2 (`t3.xlarge`, 60 GB gp3, Ubuntu 24.04)
+- [x] Default-VPC EC2 (`t3.xlarge`, 60 GB gp3, pinned Ubuntu 24.04 AMI, termination protection)
 - [x] Security group `witbord-lms-sg` (SSH from admin CIDR; 80/443 open)
 - [x] Elastic IP
 - [x] IAM instance profile with S3 access
