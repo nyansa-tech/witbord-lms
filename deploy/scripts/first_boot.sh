@@ -87,7 +87,9 @@ docker compose -f deploy/docker-compose.prod.yml --env-file deploy/.env run --rm
 # Do not re-run yarn here — the prod image has no node_modules.
 
 echo "==> Witbord branding"
-docker compose -f deploy/docker-compose.prod.yml --env-file deploy/.env run --rm \
+# Theme CSS is written inside the container, so run this in the live web
+# container; a throwaway `run --rm` container would discard the files.
+docker compose -f deploy/docker-compose.prod.yml --env-file deploy/.env exec -T \
   -e RAILS_ENV=production \
   web bundle exec rake witbord:setup
 

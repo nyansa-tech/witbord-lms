@@ -19,7 +19,7 @@ curl -sI https://learn.witbord.com/login | head -5
 
 ```bash
 cd /opt/witbord-lms
-docker compose -f deploy/docker-compose.prod.yml --env-file deploy/.env run --rm \
+docker compose -f deploy/docker-compose.prod.yml --env-file deploy/.env exec -T \
   -e RAILS_ENV=production \
   web bundle exec rake witbord:setup
 ```
