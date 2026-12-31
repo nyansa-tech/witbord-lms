@@ -79,7 +79,8 @@ class ExternalContentFileSubmissionView extends ExternalContentHomeworkSubmissio
     windowAlert(
       I18n.t(
         'processing_submission',
-        `${window.ENV?.PRODUCT_NAME || 'Witbord'} is currently processing your submission. You can safely navigate away from this page and we will email you if the submission fails to process.`,
+        '%{productName} is currently processing your submission. You can safely navigate away from this page and we will email you if the submission fails to process.',
+        {productName: window.ENV?.PRODUCT_NAME || 'Witbord'},
       ),
     )
     reloadWindow()

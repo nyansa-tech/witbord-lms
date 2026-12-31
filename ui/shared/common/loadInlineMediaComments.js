@@ -92,7 +92,9 @@ $(document).on('click', 'a.instructure_inline_media_comment', function (event) {
   event.preventDefault()
   if (!INST.kalturaSettings) {
     window.alert(
-      I18n.t('alerts.kaltura_disabled', `Kaltura has been disabled for this ${window.ENV?.PRODUCT_NAME || 'Witbord'} site`),
+      I18n.t('alerts.kaltura_disabled', 'Kaltura has been disabled for this %{productName} site', {
+        productName: window.ENV?.PRODUCT_NAME || 'Witbord',
+      }),
     )
     return
   }

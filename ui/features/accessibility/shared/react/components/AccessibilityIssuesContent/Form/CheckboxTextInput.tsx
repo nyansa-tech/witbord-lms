@@ -237,7 +237,8 @@ const CheckboxTextInput: React.FC<FormComponentProps & React.RefAttributes<FormC
                     size="small"
                   >
                     {I18n.t(
-                      `AI alt text generation is only available for images uploaded to ${window.ENV?.PRODUCT_NAME || 'Witbord'}.`,
+                      'AI alt text generation is only available for images uploaded to %{productName}.',
+                      {productName: window.ENV?.PRODUCT_NAME || 'Witbord'},
                     )}
                   </Text>
                 )}

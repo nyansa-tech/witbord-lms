@@ -97,15 +97,21 @@ export default function TerminateSessions({user}: TerminateSessionsProps) {
               dangerouslySetInnerHTML={{
                 __html: raw(
                   I18n.t(
-                    `This will terminate all user sessions for *%{userName}*. This includes all browser-based sessions and all access tokens, including manually generated ones and ${window.ENV?.PRODUCT_NAME || 'Witbord'} mobile apps.`,
-                    {userName: user.name, wrapper: '<b>$1</b>'},
+                    'This will terminate all user sessions for *%{userName}*. This includes all browser-based sessions and all access tokens, including manually generated ones and %{productName} mobile apps.',
+                    {
+                      productName: window.ENV?.PRODUCT_NAME || 'Witbord',
+                      userName: user.name,
+                      wrapper: '<b>$1</b>',
+                    },
                   ),
                 ),
               }}
             />
             <Text>
               {I18n.t(
-                'The user can immediately re-authenticate to access %{productName} again if they have valid credentials. This action cannot be undone. All integrations will need to be re-authorized individually by the user to restore access. ', {productName: window.ENV?.PRODUCT_NAME || 'Witbord'})}
+                'The user can immediately re-authenticate to access %{productName} again if they have valid credentials. This action cannot be undone. All integrations will need to be re-authorized individually by the user to restore access. ',
+                {productName: window.ENV?.PRODUCT_NAME || 'Witbord'},
+              )}
             </Text>
           </Flex>
         </Modal.Body>

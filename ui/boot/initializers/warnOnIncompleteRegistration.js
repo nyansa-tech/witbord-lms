@@ -25,7 +25,7 @@ if (ENV.INCOMPLETE_REGISTRATION) {
   $(template({email: ENV.USER_EMAIL}))
     .appendTo($('body'))
     .dialog({
-      title: I18n.t('welcome_to_canvas', `Welcome to ${window.ENV?.PRODUCT_NAME || 'Witbord'}!`, {
+      title: I18n.t('welcome_to_canvas', 'Welcome to %{productName}!', {
         productName: ENV.PRODUCT_NAME || 'Witbord',
       }),
       width: 400,

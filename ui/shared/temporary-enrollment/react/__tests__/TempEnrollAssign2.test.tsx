@@ -247,7 +247,7 @@ describe('TempEnrollAssign', () => {
       const roleSelect = (await findByPlaceholderText('Select a Role')) as HTMLInputElement
       expect(roleSelect.value).toBe('')
       expect((await findByTestId('temp-enroll-summary')).textContent).toMatch(
-        /^Canvas will enroll Melvin as a ROLE/,
+        /^Witbord will enroll Melvin as a ROLE/,
       )
     })
 

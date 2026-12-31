@@ -111,8 +111,9 @@ module Accessibility
       def why
         [I18n.t("Text is difficult to read without sufficient contrast between the text and the background, especially for those with low vision."),
          I18n.t(
-           "Note that we can only accurately detect color contrast issues in content created in #{Account.default.product_name} using the Rich Content Editor (using in-line CSS and Hex code values for colors.) " \
-           "If colors in this content are defined by internal or external CSS, or color values other than Hex code, results may be inaccurate."
+           "Note that we can only accurately detect color contrast issues in content created in %{product_name} using the Rich Content Editor (using in-line CSS and Hex code values for colors.) " \
+           "If colors in this content are defined by internal or external CSS, or color values other than Hex code, results may be inaccurate.",
+           product_name: Account.default.product_name
          )]
       end
 

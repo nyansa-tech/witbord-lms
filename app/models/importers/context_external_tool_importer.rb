@@ -282,7 +282,8 @@ module Importers
       if tool.use_1_3? && tool.developer_key.blank?
         migration.add_error(t("#migration.external_tool_blank_developer_key",
                               "The tool %{tool_title} doesn't have any developer key associated with it and cannot be imported. Any assignments, module items, or links that reference it likely won't work. Please contact your administrator to have them create a registration for this tool and then install the tool in this course.",
-                              tool_title: tool[:title]))
+                              tool_title: tool[:title],
+                              product_name: Account.default.product_name))
         return
       elsif tool.use_1_3? && !tool.developer_key.usable_in_context?(migration.context)
         migration.add_error(t("#migration.external_tool_developer_key_unusable",
@@ -297,8 +298,9 @@ module Importers
           Sentry.capture_message("ContextExternalToolImporter#import_from_migration Developer Key and Tool without matching lti_registration", level: :error)
         end
         migration.add_error(t("#migration.external_tool_missing_lti_registration_id",
-                              "The developer key associated with %{tool_title} is invalid. Please contact have your administrator contact #{Account.default.product_name} Support for assistance and include the import file that caused this error.",
-                              tool_title: tool[:title]))
+                              "The developer key associated with %{tool_title} is invalid. Please contact have your administrator contact %{product_name} Support for assistance and include the import file that caused this error.",
+                              tool_title: tool[:title],
+                              product_name: Account.default.product_name))
         return
       end
 

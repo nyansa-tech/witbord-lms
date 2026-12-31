@@ -341,7 +341,8 @@ const AddEditPseudonym = ({
               color="secondary"
               dangerouslySetInnerHTML={{
                 __html: I18n.t(
-                  `Note: This login's account uses delegated authentication, but allows fallback ${window.ENV?.PRODUCT_NAME || 'Witbord'} password authentication. The password fields in this form update the fallback ${window.ENV?.PRODUCT_NAME || 'Witbord'} password, <b>not</b> the delegated authentication.`,
+                  "Note: This login's account uses delegated authentication, but allows fallback %{productName} password authentication. The password fields in this form update the fallback %{productName} password, <b>not</b> the delegated authentication.",
+                  {productName: window.ENV?.PRODUCT_NAME || 'Witbord'},
                 ),
               }}
             />

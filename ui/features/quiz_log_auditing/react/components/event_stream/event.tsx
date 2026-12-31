@@ -130,7 +130,9 @@ class Event extends React.Component<EventProps> {
         )
 
       case K.EVT_PAGE_BLURRED:
-        return I18n.t('page_blurred', `Stopped viewing the ${window.ENV?.PRODUCT_NAME || 'Witbord'} quiz-taking page...`)
+        return I18n.t('page_blurred', 'Stopped viewing the %{productName} quiz-taking page...', {
+          productName: window.ENV?.PRODUCT_NAME || 'Witbord',
+        })
 
       case K.EVT_PAGE_FOCUSED:
         return I18n.t('page_focused', 'Resumed.')

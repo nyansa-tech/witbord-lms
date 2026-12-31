@@ -73,7 +73,8 @@ module Accessibility
             "Using correct heading levels in a logical order (like H2, H3, etc.) ensures your course is clear, organized, and accessible to everyone."
           ),
           I18n.t(
-            "Each page on #{Account.default.product_name} already has a main title (H1), so your content should start with an H2 to keep the structure clear."
+            "Each page on %{product_name} already has a main title (H1), so your content should start with an H2 to keep the structure clear.",
+            product_name: Account.default.product_name
           )
         ]
       end

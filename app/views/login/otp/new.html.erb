@@ -39,8 +39,8 @@
           **Using an authenticator app is strongly recommended for enhanced security.**
           MESSAGE
         %>
-        <%= mt(<<~BODY, otp_via_sms_message:)
-            Multi-Factor Authentication (MFA) enhances security by requiring a physical device and your #{product_name} login password.
+        <%= mt(<<~BODY, product_name: product_name, otp_via_sms_message:)
+            Multi-Factor Authentication (MFA) enhances security by requiring a physical device and your %{product_name} login password.
             %{otp_via_sms_message}
 
             Configure MFA by scanning the QR code with a Time-based One-Time Password (TOTP) app on iPhone or Android

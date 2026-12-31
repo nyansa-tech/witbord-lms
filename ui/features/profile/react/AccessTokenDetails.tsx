@@ -197,8 +197,9 @@ const AccessTokenDetails = ({
             dangerouslySetInnerHTML={{
               __html: raw(
                 I18n.t(
-                  `Access tokens can be used to allow other applications to make API calls on your behalf. You can also generate access tokens and *use the ${window.ENV?.PRODUCT_NAME || 'Witbord'} Open API* to come up with your own integrations.`,
+                  'Access tokens can be used to allow other applications to make API calls on your behalf. You can also generate access tokens and *use the %{productName} Open API* to come up with your own integrations.',
                   {
+                    productName: window.ENV?.PRODUCT_NAME || 'Witbord',
                     wrapper:
                       '<a href="https://developerdocs.instructure.com/services/canvas" class="external" target="_blank" rel="noreferrer noopener">$1</a>',
                   },

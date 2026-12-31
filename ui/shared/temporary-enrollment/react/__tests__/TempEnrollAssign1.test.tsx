@@ -182,7 +182,7 @@ describe('TempEnrollAssign', () => {
     it('initializes with ROLE as the default role in the summary', async () => {
       const {findByText} = render(<TempEnrollAssign {...props} />)
       const defaultMessage = await findByText(
-        /Canvas will enroll .+ as a .+ in the selected courses of .+ from .+ - .+/,
+        /Witbord will enroll .+ as a .+ in the selected courses of .+ from .+ - .+/,
       )
 
       expect(defaultMessage).toBeInTheDocument()
@@ -195,7 +195,7 @@ describe('TempEnrollAssign', () => {
       }
       const {findByText} = render(<TempEnrollAssign {...modifiedProps} />)
 
-      const summaryMsg = await findByText(/Canvas will enroll 2 users/)
+      const summaryMsg = await findByText(/Witbord will enroll 2 users/)
       const readyMsg = await findByText(/2 users will receive/)
 
       expect(summaryMsg).toBeInTheDocument()
@@ -226,15 +226,15 @@ describe('TempEnrollAssign', () => {
       const screen = render(<TempEnrollAssign {...props} />)
       const roleSelect = await screen.findByPlaceholderText('Select a Role')
 
-      expect(screen.getByText(/Canvas will enroll Melvin as a Teacher/)).toBeInTheDocument()
+      expect(screen.getByText(/Witbord will enroll Melvin as a Teacher/)).toBeInTheDocument()
 
       fireEvent.click(roleSelect)
 
       const options = await screen.findAllByRole('option')
       fireEvent.click(options[0]) // select the "Student" option
 
-      // Format: Canvas will enroll %{recipient} as a %{role} in %{source}'s selected courses from %{start} - %{end}
-      expect(await screen.findByText(/Canvas will enroll Melvin as a Student/)).toBeInTheDocument()
+      // Format: Witbord will enroll %{recipient} as a %{role} in %{source}'s selected courses from %{start} - %{end}
+      expect(await screen.findByText(/Witbord will enroll Melvin as a Student/)).toBeInTheDocument()
     })
 
     it('displays Local and Account datetime in correct timezones', async () => {
@@ -381,7 +381,7 @@ describe('TempEnrollAssign', () => {
       const summary = getByTestId('temp-enroll-summary')
 
       // Verify the summary contains the expected text
-      expect(summary.textContent).toContain('Canvas will enroll Melvin')
+      expect(summary.textContent).toContain('Witbord will enroll Melvin')
       expect(summary.textContent).toContain('in the selected courses of John Smith')
       expect(summary.textContent).toContain('with an ending enrollment state of Deleted')
 

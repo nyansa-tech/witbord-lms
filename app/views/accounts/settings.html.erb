@@ -560,7 +560,7 @@
                 <div id="personal_pronouns_options" <%= hidden(include_style: true) unless @account.settings[:can_add_pronouns] %>>
                   <div id="change_personal_pronouns">
                     <%= settings.check_box :can_change_pronouns, :checked => @account.can_change_pronouns? %>
-                    <%= settings.label :can_change_pronouns, en: "Allow users to change their pronouns in #{product_name}" %>
+                    <%= settings.label :can_change_pronouns, t("Allow users to change their pronouns in %{product_name}", product_name: product_name) %>
                   </div>
                     <% js_env({ PRONOUNS_LIST: ((@account.pronouns.presence || Pronouns.default_pronouns)) })
                     js_bundle :available_pronouns_list %>
@@ -687,7 +687,7 @@
                 <i class='icon-warning-borderless'></i>
                 <div class="account_settings__k5-help-text-container">
                   <p>
-                    <%= t ("This setting significantly changes the %{product_name} experience for students and teachers.", product_name: product_name)%>
+                    <%= t("This setting significantly changes the %{product_name} experience for students and teachers.", product_name: product_name)%>
                   </p>
                   <p>
                     <%= t do %>
@@ -799,7 +799,7 @@
                   <%= settings.label :global_includes, :en => "Custom CSS/JavaScript overrides" %>
                   <div id="global_includes_warning_message" class="account_settings__help-text">
                     <p>
-                      <%= t ("Custom CSS and Javascript may cause accessibility issues or conflicts with future %{product_name} updates!", product_name: product_name)%>
+                      <%= t("Custom CSS and Javascript may cause accessibility issues or conflicts with future %{product_name} updates!", product_name: product_name)%>
                     </p>
                     <p>
                       <%= t do %>
@@ -814,7 +814,7 @@
                 </div>
                 <div>
                   <%= settings.check_box :limit_parent_app_web_access, :checked => @account.settings[:limit_parent_app_web_access] %>
-                  <%= settings.label :limit_parent_app_web_access, :en => "Limit access to #{product_name} web from the #{product_name} Parent app" %>
+                  <%= settings.label :limit_parent_app_web_access, t("Limit access to %{product_name} web from the %{product_name} Parent app", product_name: product_name) %>
                 </div>
                 <div>
                   <%= settings.check_box :suppress_assignments, :checked => @account.suppress_assignments? %>
@@ -1085,13 +1085,13 @@
               <!-- put all of the helpful dialogs describing what each service does in here
                    the magic is in giving it an id of "<name_of_service>_help_dialog" and class="service_help_dialog" -->
               <div class="service_help_dialog" title="<%= t(:about_google_docs_tooltip, "About Google Docs Previews") %>" id="google_docs_previews_help_dialog">
-                <%= mt(:about_google_docs, <<~TEXT, :terms_url => "https://www.google.com/drive/terms-of-service")
+                <%= mt(:about_google_docs, <<~TEXT, product_name: product_name, :terms_url => "https://www.google.com/drive/terms-of-service")
 Google Docs Previews allow users to view documents from
-within #{product_name}, rather than having to download them and
+within %{product_name}, rather than having to download them and
 open the corresponding program (e.g. Word or Excel).
 
 Google Docs Previews can also render file types
-not supported by the #{product_name} document previewer.
+not supported by the %{product_name} document previewer.
 
 By using this service you
 acknowledge that you have read and agreed to the

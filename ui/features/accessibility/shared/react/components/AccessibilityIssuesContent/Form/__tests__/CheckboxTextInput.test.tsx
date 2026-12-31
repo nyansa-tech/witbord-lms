@@ -202,7 +202,7 @@ describe('CheckboxTextInput', () => {
       const message = screen.getByTestId('alt-text-generation-not-available-message')
       expect(message).toBeInTheDocument()
       expect(message).toHaveTextContent(
-        'AI alt text generation is only available for images uploaded to Canvas.',
+        'AI alt text generation is only available for images uploaded to Witbord.',
       )
     })
 

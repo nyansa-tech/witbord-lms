@@ -98,8 +98,9 @@ export const ToolAvailability = (props: ToolAvailabilityProps) => {
                 <Text
                   dangerouslySetInnerHTML={{
                     __html: I18n.t(
-                      `Control %{app_name}'s availability and exceptions in ${window.ENV?.PRODUCT_NAME || 'Witbord'}, including setting exceptions for specific sub-accounts or courses. You can *view all of your sub-accounts* or **consult the documentation** for more information.`,
+                      "Control %{app_name}'s availability and exceptions in %{productName}, including setting exceptions for specific sub-accounts or courses. You can *view all of your sub-accounts* or **consult the documentation** for more information.",
                       {
+                        productName: window.ENV?.PRODUCT_NAME || 'Witbord',
                         app_name: registration.name,
                         wrappers: [
                           `<a id='view-subaccount-link' href='/accounts/${registration.account_id}/sub_accounts' style='text-decoration: underline'>$1</a>`,

@@ -309,8 +309,8 @@
 <% unless (@domain_root_account && @domain_root_account.service_enabled?(:none)) %>
 <a name="registered_web_services"></a>
 <h2><%= t('headers.web_services', "Web Services") %></h2>
-<p><%= t(:web_services, <<~TEXT)
-#{product_name} can make your life a lot easier by tying itself in with the web tools
+<p><%= t(:web_services, <<~TEXT, product_name: product_name)
+%{product_name} can make your life a lot easier by tying itself in with the web tools
 you already use.  Click any of the services in "Other Services" to see what we mean.
 TEXT
 %></p>
@@ -377,17 +377,17 @@ TEXT
 <h2><%= before_label(:'headers.approved_integrations', "Approved Integrations") %></h2>
 <div style="margin-<%= direction('left') %>: 20px;">
   <% if AccessToken.visible_tokens(@user.access_tokens).empty? %>
-    <div id="no_approved_integrations"><%= t(:no_approved_integrations, <<~TEXT)
+    <div id="no_approved_integrations"><%= t(:no_approved_integrations, <<~TEXT, product_name: product_name)
       Third-party applications can request permission to access
-      the #{product_name} site on your behalf.  As you begin authorizing
+      the %{product_name} site on your behalf.  As you begin authorizing
       applications you will see them listed here.
       TEXT
     %></div>
   <% end %>
   <div id="access_tokens_holder" style="<%= hidden if AccessToken.visible_tokens(@user.access_tokens).empty? %>">
-    <%= t(:approved_integrations, <<~TEXT)
+    <%= t(:approved_integrations, <<~TEXT, product_name: product_name)
     These are the third-party applications you have authorized
-    to access the #{product_name} site on your behalf:
+    to access the %{product_name} site on your behalf:
     TEXT
     %>
     <table id="access_tokens" class="summary" style="margin-top: 10px;">

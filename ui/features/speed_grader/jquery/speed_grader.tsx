@@ -3493,8 +3493,9 @@ EG = {
 
     const canvadocMessage = I18n.t(
       'canvadoc_expiring',
-      `Your ${window.ENV?.PRODUCT_NAME || 'Witbord'} DocViewer session is expiring soon.  Please ` +
+      'Your %{productName} DocViewer session is expiring soon.  Please ' +
         'reload the window to avoid losing any work.',
+      {productName: window.ENV?.PRODUCT_NAME || 'Witbord'},
     )
 
     if (attachment.canvadoc_url) {

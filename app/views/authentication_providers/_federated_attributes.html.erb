@@ -18,9 +18,9 @@
 
 <div class="federated_attributes">
   <h4><%= t 'Federated Attributes' %></h4>
-  <p><%= t <<~TEXT
+  <p><%= t <<~TEXT, product_name: product_name
 Federated attributes are information sent from your authentication provider that can be used
-to automatically update corresponding information for users in #{product_name} each time they log in.
+to automatically update corresponding information for users in %{product_name} each time they log in.
 TEXT
 %></p>
   <table class="ic-Table" style="<%= hidden unless aac.federated_attributes.present? %>">
@@ -33,7 +33,7 @@ TEXT
           class="icon-info"
           tabindex="0"
           data-tooltip='{"tooltipClass":"popover popover-padded", "position":"right"}'
-          title= "<%= t <<~TEXT
+          title= "<%= t <<~TEXT, product_name: product_name
         If an attribute is marked as provisioning only, then it will only be used when Just in Time
         Provisioning creates a new user, and will not be kept up to date each time the user logs in.
         TEXT
@@ -48,7 +48,7 @@ TEXT
           class="icon-info"
           tabindex="0"
           data-tooltip='{"tooltipClass":"popover popover-padded", "position":"right"}'
-          title= "<%= t <<~TEXT
+          title= "<%= t <<~TEXT, product_name: product_name
         If the email attribute is not set to autoconfirm, users will be sent an email to confirm
         ownership of their email address. This should only be enabled if you are confident that
         your authentication provider is providing email addresses that are both valid and not
