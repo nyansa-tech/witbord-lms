@@ -78,7 +78,7 @@ Full checklist: [SMOKE.md](SMOKE.md).
 |---------|-------------|
 | Cloudflare **521** | Origin is down. SSH in and run `docker compose ... ps`. Restart the stack if needed. |
 | Login page loads, CSS is missing, background is white | Brand CSS was lost when the web container was recreated. Regenerate it ([section 5](#5-regenerate-theme-css)). |
-| Site loads, mail never arrives | SES sandbox, SMTP region `eu-west-1`, jobs logs. See [SMOKE.md](SMOKE.md). |
+| Site loads, mail never arrives | Check the mail queue ([section 15](#15-check-the-mail-queue)), then SES / SMTP. See also [SMOKE.md](SMOKE.md). |
 | SSH timeout | Update `admin_cidr` from your laptop. |
 
 ## 3. Deploy a code change
@@ -295,11 +295,62 @@ Leave `ENCRYPTION_KEY` unchanged after the first boot. Leave `JWT_ENCRYPTION_KEY
 - DNS, origin certs, SSL mode **Full (strict)**: [CLOUDFLARE.md](CLOUDFLARE.md)
 - School hosts such as `knust.witbord.com`: [VANITY_DOMAINS.md](VANITY_DOMAINS.md)
 - SES SMTP is in **eu-west-1**. Cape Town has the SES API but no SMTP hostname.
+- Mail Manager SMTP usernames start with `inp-`. Those credentials must use the Mail Manager host from the SES CSV, not `email-smtp.eu-west-1.amazonaws.com`.
+- `deploy/.env` lives on the server at `/opt/witbord-lms/deploy/.env`. It is not in the laptop checkout.
 
 After replacing origin certs:
 
 ```bash
 docker compose -f deploy/docker-compose.prod.yml --env-file deploy/.env up -d nginx
+```
+
+## 15. Check the mail queue
+
+SSH to the server, then run these from `/opt/witbord-lms`. Each Rails command takes about a minute.
+
+```bash
+ssh -i ~/.ssh/witbord-pilot/witbord-pilot.pem ubuntu@15.240.191.204
+cd /opt/witbord-lms
+```
+
+### Invitation emails
+
+```bash
+docker compose -f deploy/docker-compose.prod.yml --env-file deploy/.env exec -T \
+  -e RAILS_ENV=production web bundle exec rails runner '
+Message.order(:id).each do |m|
+  puts [m.id, m.to, m.workflow_state, m.subject, m.sent_at, m.dispatch_at, m.transmission_errors].inspect
+end
+'
+```
+
+| `workflow_state` | Meaning |
+|------------------|---------|
+| `staged` | Still waiting or retrying |
+| `sent` | Canvas handed it to SMTP |
+| `transmission_error` | Delivery failed |
+
+### Retry jobs
+
+```bash
+docker compose -f deploy/docker-compose.prod.yml --env-file deploy/.env exec -T \
+  -e RAILS_ENV=production web bundle exec rails runner '
+Delayed::Job.where(tag: "MessageDispatcher::DeliverWorker#perform").order(:id).each do |j|
+  puts [j.id, j.attempts, j.run_at, j.failed_at, j.last_error.to_s.lines.first].inspect
+end
+'
+```
+
+`run_at` is when Canvas will try again. `attempts` is how many times it has already tried.
+
+### If the shell is already in `deploy/`
+
+```bash
+cd /opt/witbord-lms/deploy
+docker compose -f docker-compose.prod.yml --env-file .env exec -T \
+  -e RAILS_ENV=production web bundle exec rails runner '
+Message.order(:id).each { |m| puts [m.id, m.to, m.workflow_state, m.sent_at].inspect }
+'
 ```
 
 ## Related guides

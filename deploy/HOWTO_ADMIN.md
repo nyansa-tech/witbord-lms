@@ -49,7 +49,7 @@ Use this to create a login on a school (or on Witbord, if they need root access)
 
 The person appears on that account’s People list. Creating the user does **not** put them in a course. Enroll them next ([section 6](#6-enroll-people-in-a-course)).
 
-If the invitation email never arrives, outbound mail may still be in the SES sandbox, or the address is unverified. Ask DevOps to check [SMOKE.md](SMOKE.md).
+If the invitation email never arrives, ask DevOps to check the mail queue in [HOWTO_DEVOPS.md](HOWTO_DEVOPS.md#15-check-the-mail-queue).
 
 To find someone later: **Admin** → the school → **People**, then search.
 
@@ -243,7 +243,7 @@ To reset a password as admin: open the user from **People**, then use the user�
 | User cannot log in | Confirm the Witbord ID, that the user exists on the right school, and that they finished the invitation email. |
 | User logs in but sees no courses | The course is unpublished, or they are not enrolled. Check **People** on the course. |
 | School login page has Witbord branding | The vanity host is missing, or the school theme is not applied. |
-| Invitation or reset mail never arrives | Ask DevOps to check SES and the `jobs` container. |
+| Invitation or reset mail never arrives | Ask DevOps to check the mail queue in [HOWTO_DEVOPS.md](HOWTO_DEVOPS.md#15-check-the-mail-queue). |
 | Site down or Cloudflare 521 | This is infrastructure. Hand off to [HOWTO_DEVOPS.md](HOWTO_DEVOPS.md). |
 | You need SSH, Terraform, or a deploy | That is DevOps work, not an admin UI task. |
 
