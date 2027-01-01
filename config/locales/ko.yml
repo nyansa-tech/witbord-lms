@@ -7168,7 +7168,7 @@ ko:
       labels: 
         password: 암호
         personal_email: "개인 이메일(선택 사항)"
-        subscribe_to_emails: "Instructure에서 제공하는 정보, 뉴스 및 팁 받겠습니다"
+        subscribe_to_emails: "Witbord에서 제공하는 정보, 뉴스 및 팁 받겠습니다"
         time_zone: "표준 시간대"
         unique_id: 로그인
       page_title: "%{email} 등록"
@@ -10789,7 +10789,7 @@ ko:
       school_administrator: "학교 관리자"
       sign_up_to_canvas: "Witbord 체험 등록"
       student: 학생
-      subscribe: "Instructure로부터 뉴스, 정보, 팁 받기"
+      subscribe: "Witbord로부터 뉴스, 정보, 팁 받기"
       support: "사용자 지원"
       teacher_instructor: 교사/강사
       technologist: 기술자
@@ -24228,7 +24228,7 @@ ko:
       page_title: "사용자 설정"
       profile_pictures: "프로필 사진으로 사용할 이미지를 선택하거나 새 이미지를 업로드:"
       skype_description: "Skype는 무료 온라인 음성 및 화상 통화를 제공합니다. 많은 학생이 Skype를 손쉬운 의사소통 방법으로 사용하고 있습니다. Skype 이름을 등록하고 표시하도록 설정하면 다른 학생이 연락처를 쉽게 찾아 Skype에 추가하거나 통화할 수 있습니다."
-      subscribe_to_emails: "Instructure에서 제공하는 정보, 뉴스 및 팁을 받겠습니다"
+      subscribe_to_emails: "Witbord에서 제공하는 정보, 뉴스 및 팁을 받겠습니다"
       titles: 
         access_token_details: "액세스 토큰 세부 정보"
         authorize_google_docs: "Google Docs 승인"

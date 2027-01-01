@@ -6850,7 +6850,7 @@ ms:
       labels: 
         password: "Kata Laluan"
         personal_email: "E-mel Peribadi (pilihan)"
-        subscribe_to_emails: "Saya mahu menerima maklumat, berita dan petua daripada Instructure"
+        subscribe_to_emails: "Saya mahu menerima maklumat, berita dan petua daripada Witbord"
         time_zone: "Zon Masa"
         unique_id: "Log masuk"
       titles: 
@@ -23033,7 +23033,7 @@ ms:
       none: Tiada
       profile_pictures: "Pilih imej yang ingin anda gunakan sebagai gambar profil anda atau muat naik imej baharu:"
       skype_description: "Skype menawarkan suara dalam talian dan panggilan video percuma. Banyak pelajar menggunakan Skype sebagai cara mudah dan percuma untuk berkomunikasi. Jika anda mendaftarkan Nama Skype anda dan mendayakan kebolehlihatan, maka pelajar lain dapat mencari maklumat hubungan anda, menelefon atau menambah anda dengan mudah menggunakan Skype."
-      subscribe_to_emails: "Saya mahu menerima maklumat, berita dan petua daripada Instructure"
+      subscribe_to_emails: "Saya mahu menerima maklumat, berita dan petua daripada Witbord"
       titles: 
         access_token_details: "Butiran Token Akses"
         authorize_google_drive: "Benarkan Google Drive"

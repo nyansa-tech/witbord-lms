@@ -8834,7 +8834,7 @@ ar:
       labels: 
         password: "كلمة المرور"
         personal_email: "البريد الإلكتروني الشخصي (اختياري)"
-        subscribe_to_emails: "أودّ أن أتلقى معلومات وأخبارًا وتلميحات عن Instructure"
+        subscribe_to_emails: "أودّ أن أتلقى معلومات وأخبارًا وتلميحات عن Witbord"
         time_zone: "منطقة زمنية"
         unique_id: "عنوان البريد الإلكتروني"
       page_title: "تسجيل %{email}"
@@ -13432,7 +13432,7 @@ ar:
       sign_up_to_canvas: "قم بتسجيل الدخول لتجربة Witbord"
       south_america_central_america_and_caribbean: "أمريكا الشمالية وأمريكا الوسطى ومنطقة الكاريبي"
       student: الطالب
-      subscribe: "أودّ أن أتلقى معلومات وأخبارًا وتلميحات عن Instructure"
+      subscribe: "أودّ أن أتلقى معلومات وأخبارًا وتلميحات عن Witbord"
       superintendent: مشرف
       support: الدعم
       teacher_instructor: مدرس/معلم
@@ -29958,7 +29958,7 @@ ar:
       page_title: "ملف التعريف"
       profile_pictures: "حدد الصورة التي تود استخدامها كصورة ملف التعريف الخاص بك، أو قم بتحميل صورة جديدة:"
       skype_description: "يقدم Skype مكالمات صوتية وفيديو عبر الإنترنت مجانًا. ويستخدم كثير من الطلاب Skype كطريقة مجانية وسهلة للتواصل. وفي حالة تسجيل اسم Skype الخاص بك وتمكين الرؤية، عندئذ يستطيع الطلاب الآخرون العثور بسهولة على جهة الاتصال والاتصال بك أو إضافتك باستخدام Skype."
-      subscribe_to_emails: "أريد تلقي معلومات وأخبارًا ونصائح من Instructure"
+      subscribe_to_emails: "أريد تلقي معلومات وأخبارًا ونصائح من Witbord"
       titles: 
         access_token_details: "تفاصيل رمز الوصول المميز"
         authorize_google_docs: "تخويل Google Docs"

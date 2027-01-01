@@ -8607,7 +8607,7 @@ nb:
       labels: 
         password: Passord
         personal_email: "Personlig e-post (valgfritt)"
-        subscribe_to_emails: "Jeg vil motta informasjon, nyheter og tips fra Instructure"
+        subscribe_to_emails: "Jeg vil motta informasjon, nyheter og tips fra Witbord"
         time_zone: Tidssone
         unique_id: Innlogging
       page_title: "Registrer %{email}"
@@ -28772,7 +28772,7 @@ nb:
       page_title: Brukerinnstillinger
       profile_pictures: "Velg hva du vil ha som profilbilde, eller last opp et nytt bilde:"
       skype_description: "Skype tilbyr gratis stemme- og videosamtaler. Mange studenter bruker Skype som en gratis og enkel måte å kommunisere. Om du registrerer Skype-navnet ditt og slår på synlighet vil andre studenter lett kunne finne deg og kontakte deg via Skype."
-      subscribe_to_emails: "Jeg vil motta informasjon, nyheter og tips fra Instructure"
+      subscribe_to_emails: "Jeg vil motta informasjon, nyheter og tips fra Witbord"
       titles: 
         access_token_details: Tilgangsnøkkeldetaljer
         authorize_google_docs: "Godkjenn Google Docs"

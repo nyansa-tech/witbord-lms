@@ -7796,7 +7796,7 @@ fi:
       labels: 
         password: Salasana
         personal_email: "Henkilökohtainen sähköpostiosoite (valinnainen)"
-        subscribe_to_emails: "Haluan saada tietoa, uutisia ja vinkkejä Instructurelta"
+        subscribe_to_emails: "Haluan saada tietoa, uutisia ja vinkkejä Witbordilta"
         time_zone: Aikavyöhyke
         unique_id: Sisäänkirjautuminen
       page_title: "Rekisteröi %{email}"
@@ -25633,7 +25633,7 @@ fi:
       none: "Ei mitään"
       profile_pictures: "Valitse kuva, jota haluat käyttää profiilikuvanasi tai lataa uusi kuva:"
       skype_description: "Skype tarjoaa ilmaiset ääni- ja videopuhelut. Monet opiskelijat käyttävät Skypeä ilmaisena ja helppona viestintätapana. Jos rekisteröit Skype-nimesi ja otat näkyvyyden käyttöön, muut opiskelijat voivat löytää yhteystietosi helposti ja soittaa tai lisätä sinut Skypen avulla."
-      subscribe_to_emails: "Haluan saada tietoa, uutisia ja vinkkejä Instructurelta"
+      subscribe_to_emails: "Haluan saada tietoa, uutisia ja vinkkejä Witbordilta"
       titles: 
         access_token_details: "Käyttöoikeustietueen ehdot"
         authorize_google_drive: "Valtuuta Google Drive"

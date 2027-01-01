@@ -6016,7 +6016,7 @@ hu:
       labels: 
         password: Jelszó
         personal_email: "Személyes e-mail cím (nem kötelező)"
-        subscribe_to_emails: "Szeretnék információt, híreket és ötleteket kapni az Instructure-től."
+        subscribe_to_emails: "Szeretnék információt, híreket és ötleteket kapni az Witbord-től."
         time_zone: Időzóna
         unique_id: Belépés
       page_title: "%{email} regisztrációja"
@@ -9063,7 +9063,7 @@ hu:
       sign_up_to_canvas: "Regisztráljon a Witbord kipróbálásához "
       south_america_central_america_and_caribbean: "Dél-Amerika, Közép-Amerika és Karib-térség"
       student: Hallgató
-      subscribe: "Szeretnék híreket, tippeket és információkat kapni az Instructure-tól"
+      subscribe: "Szeretnék híreket, tippeket és információkat kapni az Witbord-tól"
       superintendent: Felügyelő
       support: Támogatás
       teacher_instructor: Oktató
@@ -19436,7 +19436,7 @@ hu:
       none: Nincs
       profile_pictures: "Válassza ki a profilképként beállítandó képet vagy töltsön fel egy új képet:"
       skype_description: "A Skype ingyen hang- és videóhívásokat kínál. Számos hallgató használja a Skype-ot, mint a kommunikáció ingyenes és egyszerű módját. Ha regisztrálja a Skype-nevét, és engedélyezi a láthatóságot, akkor a hallgatók könnyedén megtalálhatják, és hívhatják, vagy hozzáadhatják a kapcsolatlistájukhoz. "
-      subscribe_to_emails: "Szeretnék információt, híreket és ötleteket kapni az Instructure-től."
+      subscribe_to_emails: "Szeretnék információt, híreket és ötleteket kapni az Witbord-től."
       titles: 
         access_token_details: "Hozzáférési token részletei"
         authorize_google_drive: "Google Drive engedélyezése"

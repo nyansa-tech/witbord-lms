@@ -8282,7 +8282,7 @@ is:
       labels: 
         password: Lykilorð
         personal_email: "Persónulegt netfang (valkvætt)"
-        subscribe_to_emails: "Ég vil fá upplýsingar, fréttir og ábendingar frá Instructure."
+        subscribe_to_emails: "Ég vil fá upplýsingar, fréttir og ábendingar frá Witbord."
         time_zone: Tímabelti
         unique_id: Innskráning
       page_title: "Skrá %{email}"
@@ -12076,7 +12076,7 @@ is:
       sign_up_to_canvas: "Skráðu þig til að prófa Witbord"
       south_america_central_america_and_caribbean: "S-Ameríka, Mið-Ameríka og Karíbahafið"
       student: Nemandi
-      subscribe: "Ég vil fá upplýsingar, fréttir og ábendingar frá Instructure"
+      subscribe: "Ég vil fá upplýsingar, fréttir og ábendingar frá Witbord"
       superintendent: Skólastjóri
       support: Stuðningur
       teacher_instructor: Kennari/leiðbeinandi
@@ -26863,7 +26863,7 @@ is:
       none: Enginn
       profile_pictures: "Veldu myndina sem þú vilt hafa í upplýsingum um þig eða hladdu upp nýrri mynd:"
       skype_description: "Skype býður ókeypis símtöl og myndsamtöl á netinu. Margir nemendur nota Skype til samskipta. Ef þú skráir Skype-nafnið þitt og heimilar að það verði sýnilegt, geta aðrir fundið þig og hringt í þig eða bætt þér við sem Skype-notanda."
-      subscribe_to_emails: "Ég vil fá upplýsingar, fréttir og ábendingar frá Instructure"
+      subscribe_to_emails: "Ég vil fá upplýsingar, fréttir og ábendingar frá Witbord"
       titles: 
         access_token_details: "Upplýsingar um aðgangsmerki"
         authorize_google_drive: "Heimila Google Drive"

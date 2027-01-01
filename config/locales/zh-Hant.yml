@@ -8611,7 +8611,7 @@ zh-Hant:
       labels: 
         password: 密碼
         personal_email: 個人電子郵件（選用）
-        subscribe_to_emails: "我希望收到來自的 Instructure 資訊、新聞和提示"
+        subscribe_to_emails: "我希望收到來自的 Witbord 資訊、新聞和提示"
         time_zone: 時區
         unique_id: 登入
       page_title: "註冊 %{email}"
@@ -12729,7 +12729,7 @@ zh-Hant:
       sign_up_to_canvas: "註冊以試用 Witbord"
       south_america_central_america_and_caribbean: 南美洲、中美洲和加勒比海地區
       student: 學生
-      subscribe: "我希望收到來自 Instructure 的新聞、提示和資訊"
+      subscribe: "我希望收到來自 Witbord 的新聞、提示和資訊"
       superintendent: 主管
       support: 支援
       teacher_instructor: 教師/導師
@@ -28762,7 +28762,7 @@ zh-Hant:
       page_title: 使用者設定
       profile_pictures: 選擇您想用作您的個人檔案圖片的影像，或上傳一個新影像：
       skype_description: "Skype 提供免費的線上音訊和視訊通話。很多學生都使用 Skype 自由、輕鬆地進行溝通。如果您註冊了您的 Skype 名稱，並讓其他人看到這個名稱，其他學生便可以輕易找到您的聯繫方式和電話，或使用 Skype添加您。"
-      subscribe_to_emails: "我希望收到來自的 Instructure 資訊、新聞和提示"
+      subscribe_to_emails: "我希望收到來自的 Witbord 資訊、新聞和提示"
       titles: 
         access_token_details: 訪問令牌詳細資料
         authorize_google_docs: "授權 Google Docs"

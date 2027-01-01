@@ -6677,7 +6677,7 @@ id:
       labels: 
         password: "Kata sandi"
         personal_email: "Email Pribadi (opsional)"
-        subscribe_to_emails: "Saya ingin menerima informasi, berita, dan kiat dari Instructure"
+        subscribe_to_emails: "Saya ingin menerima informasi, berita, dan kiat dari Witbord"
         time_zone: "Zona Waktu"
         unique_id: Login
       titles: 
@@ -22568,7 +22568,7 @@ id:
       none: "Tidak ada"
       profile_pictures: "Pilih gambar yang Anda ingin gunakan sebagai foto profil Anda, atau unggah gambar baru:"
       skype_description: "Skype menawarkan panggilan suara dan video online gratis. Banyak siswa menggunakan Skype sebagai cara berkomunikasi yang mudah dan gratis. Jika Anda mendaftarkan Nama Skype Anda dan mengaktifkan visibilitas, siswa lain dapat dengan mudah menemukan kontak Anda dan menghubungi atau menambahkan Anda menggunakan Skype."
-      subscribe_to_emails: "Saya ingin menerima informasi, berita, dan kiat dari Instructure"
+      subscribe_to_emails: "Saya ingin menerima informasi, berita, dan kiat dari Witbord"
       titles: 
         access_token_details: "Detail Token Akses"
         authorize_google_drive: "Izinkan Google Drive"

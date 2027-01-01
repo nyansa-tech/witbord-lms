@@ -8609,7 +8609,7 @@ da:
       labels: 
         password: Adgangskode
         personal_email: "Personlig e-mail (valgfrit)"
-        subscribe_to_emails: "Jeg vil gerne modtage oplysninger, nyheder og tips fra Instructure"
+        subscribe_to_emails: "Jeg vil gerne modtage oplysninger, nyheder og tips fra Witbord"
         time_zone: Tidszone
         unique_id: Login
       page_title: "Registrer %{email}"
@@ -12724,7 +12724,7 @@ da:
       sign_up_to_canvas: "Meld dig til for at prøve Witbord"
       south_america_central_america_and_caribbean: "Sydamerika, Centralamerika og Caribien"
       student: Studerende
-      subscribe: "Jeg vil gerne modtage nyheder, tips og oplysninger fra Instructure"
+      subscribe: "Jeg vil gerne modtage nyheder, tips og oplysninger fra Witbord"
       superintendent: Skoledirektør
       support: Support
       teacher_instructor: Lærer/instruktør
@@ -28776,7 +28776,7 @@ da:
       page_title: Profil
       profile_pictures: "Vælg det billede, du gerne vil bruge som profilbillede, eller upload et nyt billede:"
       skype_description: "Skype tilbyder gratis online tale- og videoopkald. Masser af studerende bruger Skype som en gratis og nem måde til at kommunikere. Hvis du registrerer dit Skype-navn og aktiverer synlighed, kan andre studerende nemt finde din kontakt og ringe eller tilføje dig ved brug af Skype."
-      subscribe_to_emails: "Jeg vil gerne modtage oplysninger, nyheder og tips fra Instructure"
+      subscribe_to_emails: "Jeg vil gerne modtage oplysninger, nyheder og tips fra Witbord"
       titles: 
         access_token_details: "Oplysninger om adgangstoken"
         authorize_google_docs: "Autoricere Google Docs"

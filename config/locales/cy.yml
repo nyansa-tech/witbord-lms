@@ -8100,7 +8100,7 @@ cy:
       labels: 
         password: Cyfrinair
         personal_email: "E-bost Personol (dewisol)"
-        subscribe_to_emails: "Rydw i’n dymuno cael gwybodaeth, newyddion ac awgrymiadau gan Instructure"
+        subscribe_to_emails: "Rydw i’n dymuno cael gwybodaeth, newyddion ac awgrymiadau gan Witbord"
         time_zone: "Cylchfa Amser"
         unique_id: Mewngofnodi
       page_title: "Cofrestru %{email}"
@@ -12067,7 +12067,7 @@ cy:
       sign_up_to_canvas: "Cofrestru i roi cynnig ar Witbord"
       south_america_central_america_and_caribbean: "De America, Canolbarth America a’r Caribî"
       student: Myfyriwr
-      subscribe: "Rydw i’n dymuno cael gwybodaeth, newyddion ac awgrymiadau gan Instructure"
+      subscribe: "Rydw i’n dymuno cael gwybodaeth, newyddion ac awgrymiadau gan Witbord"
       superintendent: Uwcharolygydd
       support: Cymorth
       teacher_instructor: Athro/Addysgwr
@@ -26856,7 +26856,7 @@ cy:
       none: Dim
       profile_pictures: "Dewiswch y ddelwedd rydych chi am ei defnyddio fel llun i’ch proffil, neu llwythwch ddelwedd newydd i fyny:"
       skype_description: "Mae Skype yn cynnig galwadau fideo a llais ar-lein am ddim. Mae llawer o fyfyrwyr yn defnyddio Skype fel ffordd o gyfathrebu sy’n hawdd ac am ddim. Os byddwch chi’n cofrestru eich Enw Skype ac yn galluogi i chi gael eich gweld, gall myfyrwyr eraill ddod o hyd i’ch manylion cyswllt yn hawdd a’ch ffonio neu eich ychwanegu drwy Skype."
-      subscribe_to_emails: "Rydw i’n dymuno cael gwybodaeth, newyddion ac awgrymiadau gan Instructure"
+      subscribe_to_emails: "Rydw i’n dymuno cael gwybodaeth, newyddion ac awgrymiadau gan Witbord"
       titles: 
         access_token_details: "Manylion Tocyn Mynediad"
         authorize_google_drive: "Awdurdodi Google Drive"

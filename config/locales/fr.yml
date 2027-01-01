@@ -8611,7 +8611,7 @@ fr:
       labels: 
         password: "Mot de passe"
         personal_email: "Adresse e-mail personnelle (facultatif)"
-        subscribe_to_emails: "Je souhaite recevoir des informations, des actualités et des conseils d’Instructure."
+        subscribe_to_emails: "Je souhaite recevoir des informations, des actualités et des conseils d’Witbord."
         time_zone: "Fuseau horaire"
         unique_id: Connexion
       page_title: "Enregistrer %{email}"
@@ -12729,7 +12729,7 @@ fr:
       sign_up_to_canvas: "S’inscrire pour essayer Witbord"
       south_america_central_america_and_caribbean: "Amérique du Sud, Amérique centrale et Caraïbes"
       student: Étudiant
-      subscribe: "Je souhaite recevoir les actualités, des conseils et des informations d’Instructure"
+      subscribe: "Je souhaite recevoir les actualités, des conseils et des informations d’Witbord"
       superintendent: Administrateur
       support: "Assistance technique"
       teacher_instructor: Enseignant/Instructeur
@@ -28770,7 +28770,7 @@ fr:
       page_title: Profil
       profile_pictures: "Sélectionnez l’image à utiliser comme votre image de profil, ou téléchargez une nouvelle image :"
       skype_description: "Skype offre des appels audio et vidéo en ligne gratuits. Pour de nombreux étudiants qui l’utilisent, Skype représente un moyen de communication pratique et gratuit. Si vous enregistrez votre nom Skype et activez la visibilité, les autres étudiants pourront aisément trouver votre contact et vous appeler ou vous ajouter dans Skype."
-      subscribe_to_emails: "Je souhaite recevoir des informations, des actualités et des conseils d’Instructure."
+      subscribe_to_emails: "Je souhaite recevoir des informations, des actualités et des conseils d’Witbord."
       titles: 
         access_token_details: "Informations d’accès au jeton"
         authorize_google_docs: "Autoriser Google Docs"

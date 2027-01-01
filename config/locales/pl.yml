@@ -8726,7 +8726,7 @@ pl:
       labels: 
         password: Hasło
         personal_email: "Prywatny adres e-mail (opcjonalne)"
-        subscribe_to_emails: "Chcę otrzymywać informacje, aktualności i wskazówki z systemu Instructure"
+        subscribe_to_emails: "Chcę otrzymywać informacje, aktualności i wskazówki z systemu Witbord"
         time_zone: "Strefa czasowa"
         unique_id: "Adres e-mail"
       page_title: "Zarejestruj adres %{email}"
@@ -13086,7 +13086,7 @@ pl:
       sign_up_to_canvas: "Zarejestruj się, aby wypróbować system Witbord"
       south_america_central_america_and_caribbean: "Ameryka Południowa, Ameryka Środkowa i Karaiby"
       student: Uczestnik
-      subscribe: "Chcę otrzymywać aktualności, wskazówki i informacje z systemu Instructure"
+      subscribe: "Chcę otrzymywać aktualności, wskazówki i informacje z systemu Witbord"
       superintendent: Kierownik
       support: "Dział pomocy"
       teacher_instructor: Nauczyciel/Instruktor
@@ -29373,7 +29373,7 @@ pl:
       page_title: Profil
       profile_pictures: "Wybierz obraz, który ma być zdjęciem profilu lub przekaż nowy obraz:"
       skype_description: "Program Skype umożliwia prowadzenie rozmów głosowych i wideo w trybie on-line. Wielu uczestników korzysta z tej aplikacji, która jest darmowym i prostym sposobem komunikacji. Zarejestrowanie nazwy Skype i aktywowanie wglądu w informacje, pozwala innym użytkownikom łatwo Cię odnaleźć i nawiązać rozmowę lub dodać Cię do kontaktów za pomocą programu Skype."
-      subscribe_to_emails: "Chcę otrzymywać informacje, aktualności i wskazówki z systemu Instructure"
+      subscribe_to_emails: "Chcę otrzymywać informacje, aktualności i wskazówki z systemu Witbord"
       titles: 
         access_token_details: "Informacje szczegółowe dot. tokenów dostępu"
         authorize_google_docs: "Autoryzuj usługę Google Docs"

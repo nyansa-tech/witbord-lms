@@ -6994,7 +6994,7 @@ es-ES:
       labels: 
         password: Contraseña
         personal_email: "Correo electrónico personal (opcional)"
-        subscribe_to_emails: "Quiero recibir información, noticias y ayuda de Instructure"
+        subscribe_to_emails: "Quiero recibir información, noticias y ayuda de Witbord"
         time_zone: "Zona horaria"
         unique_id: "Iniciar sesión"
       titles: 
@@ -23626,7 +23626,7 @@ es-ES:
       none: Ninguno
       profile_pictures: "Seleccionar la imagen que quieres usar como tu foto de perfil o carga una imagen nueva:"
       skype_description: "Skype ofrece llamadas de vídeo/audio online gratis. Muchos estudiantes usan Skype para poder comunicarse gratuitamente. Si registras tu nombre de Skype y activas la visibilidad, entonces, otros estudiantes pueden encontrarte y llamarte o añadirte usando Skype."
-      subscribe_to_emails: "Deseo recibir información, noticias y ayuda de Instructure"
+      subscribe_to_emails: "Deseo recibir información, noticias y ayuda de Witbord"
       titles: 
         access_token_details: "Acceso a los detalles del autentificador de acceso"
         authorize_google_drive: "Autorizar a Google Drive"

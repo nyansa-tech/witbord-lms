@@ -7486,7 +7486,7 @@ sl:
       labels: 
         password: Geslo
         personal_email: "Osebni e-poštni naslov (izbirno)"
-        subscribe_to_emails: "Želim prejemati informacije, novice in nasvete družbe Instructure."
+        subscribe_to_emails: "Želim prejemati informacije, novice in nasvete družbe Witbord."
         time_zone: "Časovni pas"
         unique_id: Prijava
       page_title: "Registrirajte se %{email}"
@@ -24905,7 +24905,7 @@ sl:
       none: Brez
       profile_pictures: "Izberite sliko, ki bi jo želeli uporabiti kot svojo sliko profila, ali naložite novo sliko:"
       skype_description: "Omrežje Skype nudi brezplačne spletne glasovne in video klice. Veliko študentov uporablja Skype kot brezplačen in enostaven način komunikacije. Če se registrirate s svojim imenom Skype in omogočite vidnost, lahko drugi študenti prek omrežja Skype zlahka najdejo stik z vami in vas pokličejo ali pa vas dodajo."
-      subscribe_to_emails: "Želim prejemati informacije, novice in nasvete družbe Instructure."
+      subscribe_to_emails: "Želim prejemati informacije, novice in nasvete družbe Witbord."
       titles: 
         access_token_details: "Podrobnosti o žetonu"
         authorize_google_drive: "Pooblasti storitev Google Drive"

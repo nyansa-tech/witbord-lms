@@ -7391,7 +7391,7 @@ ca:
       labels: 
         password: Contrasenya
         personal_email: "Adreça electrònica personal (opcional)"
-        subscribe_to_emails: "Vull rebre informació, notícies i consells de l'Instructure"
+        subscribe_to_emails: "Vull rebre informació, notícies i consells de l'Witbord"
         time_zone: "Zona horària"
         unique_id: "Inici de sessió"
       titles: 
@@ -24563,7 +24563,7 @@ ca:
       none: Cap
       profile_pictures: "Seleccioneu la imatge que vulgueu utilitzar com a imatge de perfil, o carregueu una imatge nova:"
       skype_description: "L'Skype ofereix trucades de veu i de vídeo en línia gratuïtes Molts estudiants utilitzen l'Skype com a eina fàcil i gratuïta per comunicar-se. Si registreu el vostre nom de l'Skype i n'habiliteu la visibilitat, els altres estudiants podran trobar fàcilment el vostre contacte i afegir-vos o trucar-vos amb l'Skype."
-      subscribe_to_emails: "Vull rebre informació, notícies i consells de l'Instructure"
+      subscribe_to_emails: "Vull rebre informació, notícies i consells de l'Witbord"
       titles: 
         access_token_details: "Detalls del testimoni d'accés"
         authorize_google_drive: "Autoritza el Google Drive"

@@ -8333,7 +8333,7 @@ ht:
       labels: 
         password: Modpas
         personal_email: "Imèl Pèsonel (opsyonèl)"
-        subscribe_to_emails: "Mwen swete resevwa enfòmasyon, nouvèl ak konsèy sou Instructure"
+        subscribe_to_emails: "Mwen swete resevwa enfòmasyon, nouvèl ak konsèy sou Witbord"
         time_zone: "Fizo Orè"
         unique_id: Koneksyon
       page_title: "Enskri %{email}"
@@ -12267,7 +12267,7 @@ ht:
       sign_up_to_canvas: "Enskri pou ka eseye Witbord"
       south_america_central_america_and_caribbean: "Amerik di Sid, Amerik Santral ak Karayib"
       student: Elèv
-      subscribe: "Mwen swete resevwa nouvèl, konsèy ak enfòmasyon sou Instructure"
+      subscribe: "Mwen swete resevwa nouvèl, konsèy ak enfòmasyon sou Witbord"
       superintendent: "Siveyan Jeneral"
       support: Sipò
       teacher_instructor: Pwofesè/Enstriktè
@@ -27245,7 +27245,7 @@ ht:
       none: Okenn
       profile_pictures: "Seleksyone imaj ou ta renmen itilize kòm foto profil ou, oswa transfere yon nouvo imaj:"
       skype_description: "Skype ofri sèvis apèl odyo ak videyo gratis sou entènèt. Anpil elèv itilize Skype kòm yon mwayen fasil pou kominike. Si w anrejistre Non Skype ou a epi ou aktive vizibilite a, lòt elèv ka jwenn kontak ou fasilman e menm rele w oswa ajoute w sou Skype."
-      subscribe_to_emails: "Mwen swete resevwa enfòmasyon, nouvèl ak konsèy sou Instructure"
+      subscribe_to_emails: "Mwen swete resevwa enfòmasyon, nouvèl ak konsèy sou Witbord"
       titles: 
         access_token_details: "Detay Token Aksè"
         authorize_google_drive: "Otorize Google Drive"

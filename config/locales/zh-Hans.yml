@@ -8600,7 +8600,7 @@ zh-Hans:
       labels: 
         password: 密码
         personal_email: 个人电子邮件地址（可选）
-        subscribe_to_emails: "我要从 Instructure 接收信息、新闻和提示"
+        subscribe_to_emails: "我要从 Witbord 接收信息、新闻和提示"
         time_zone: 时区
         unique_id: 电子邮件地址
       page_title: "注册 %{email}"
@@ -12709,7 +12709,7 @@ zh-Hans:
       sign_up_to_canvas: "注册试用 Witbord"
       south_america_central_america_and_caribbean: 南美、中美和加勒比海地区
       student: 学生
-      subscribe: "我要从 Instructure 接收新闻、提示和信息"
+      subscribe: "我要从 Witbord 接收新闻、提示和信息"
       superintendent: 主管
       support: 支持
       teacher_instructor: 教师/导师
@@ -28743,7 +28743,7 @@ zh-Hans:
       page_title: 个人资料
       profile_pictures: "选择您想要用作头像的图像，或上传新图像:"
       skype_description: "Skype 提供免费的在线语音和视频呼叫。许多学生使用 Skype 作为一种免费方便的通信方式。如果您注册了 Skype 姓名并使其可见，则其它学生可以轻松查找您的联系信息以及使用 Skype 呼叫或添加您。"
-      subscribe_to_emails: "我要从 Instructure 接收信息、新闻和提示"
+      subscribe_to_emails: "我要从 Witbord 接收信息、新闻和提示"
       titles: 
         access_token_details: 访问许可证详细信息
         authorize_google_docs: "授权 Google Docs"

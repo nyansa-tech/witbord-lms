@@ -8611,7 +8611,7 @@ ja:
       labels: 
         password: パスワード
         personal_email: 個人メール（オプション）
-        subscribe_to_emails: "Instructure から、情報、ニュース、ヒントを受け取ることを希望します。"
+        subscribe_to_emails: "Witbord から、情報、ニュース、ヒントを受け取ることを希望します。"
         time_zone: "タイム ゾーン"
         unique_id: "電子メール アドレス"
       page_title: "%{email} の登録"
@@ -12722,7 +12722,7 @@ ja:
       sign_up_to_canvas: "サインアップして Witbord を試す"
       south_america_central_america_and_caribbean: 中南米およびカリブ
       student: 受講生
-      subscribe: "Instructure から、情報、ニュース、ヒント、情報を受け取ることを希望します。"
+      subscribe: "Witbord から、情報、ニュース、ヒント、情報を受け取ることを希望します。"
       superintendent: 管理者
       support: サポート
       teacher_instructor: 教師/インストラクター
@@ -28764,7 +28764,7 @@ ja:
       page_title: プロフィール
       profile_pictures: "プロフィール画像として使用する画像を選択するか、または新しい画像をアップロードしてください:"
       skype_description: "Skype はインターネット経由の音声通話とビデオ通話を無料で提供しています。無料で簡単に通信できる手段として、多くの受講者が Skype を利用しています。Skype 名を登録して表示を有効にしておくと、他の受講者は連絡先を見つけ易くなり、Skype で電話をかけたり連絡先を追加したりできるようになります。"
-      subscribe_to_emails: "Instructure から、情報、ニュース、ヒントを受け取ることを希望します。"
+      subscribe_to_emails: "Witbord から、情報、ニュース、ヒントを受け取ることを希望します。"
       titles: 
         access_token_details: "アクセス トークンの詳細情報"
         authorize_google_docs: "Google ドキュメントの認証"

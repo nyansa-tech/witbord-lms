@@ -8606,7 +8606,7 @@ pt-BR:
       labels: 
         password: Senha
         personal_email: "E-mail pessoal (opcional)"
-        subscribe_to_emails: "Eu quero receber informações, notícias e dicas da Instructure"
+        subscribe_to_emails: "Eu quero receber informações, notícias e dicas da Witbord"
         time_zone: "Fuso Horário"
         unique_id: Login
       page_title: "Registrar %{email}"
@@ -12716,7 +12716,7 @@ pt-BR:
       sign_up_to_canvas: "Registre-se para experimentar o Witbord"
       south_america_central_america_and_caribbean: "América do Sul, América Central e Caribe"
       student: Aluno
-      subscribe: "Eu quero receber notícias, dicas e informações da Instructure"
+      subscribe: "Eu quero receber notícias, dicas e informações da Witbord"
       superintendent: Superintendente
       support: Suporte
       teacher_instructor: Professor/Instrutor
@@ -28759,7 +28759,7 @@ pt-BR:
       page_title: Perfil
       profile_pictures: "Selecione a imagem que gostaria de usar como imagem do perfil ou faça upload de uma nova imagem:"
       skype_description: "O Skype oferece chamadas gratuitas de voz e vídeo. Muitos alunos usam o Skype como uma forma grátis e fácil de se comunicar. Se você registrar seu nome do Skype e permitir ser visto, outros alunos poderão encontrar facilmente seu contato e ligar para você ou adicioná-lo usando o Skype."
-      subscribe_to_emails: "Eu quero receber informações, notícias e dicas da Instructure"
+      subscribe_to_emails: "Eu quero receber informações, notícias e dicas da Witbord"
       titles: 
         access_token_details: "Detalhes do token de acesso"
         authorize_google_docs: "Autorizar Google Docs"

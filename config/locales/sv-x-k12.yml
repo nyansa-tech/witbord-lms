@@ -8088,7 +8088,7 @@ sv-x-k12:
       labels: 
         password: Lösenord
         personal_email: "Personligt e-postmeddelande (valfritt)"
-        subscribe_to_emails: "Jag vill få information, nyheter och tips från Instructure"
+        subscribe_to_emails: "Jag vill få information, nyheter och tips från Witbord"
         time_zone: Tidszon
         unique_id: "Logga in"
       page_title: "Registrera %{email}"
@@ -11822,7 +11822,7 @@ sv-x-k12:
       sign_up_to_canvas: "Anmäl dig för att testa Witbord"
       south_america_central_america_and_caribbean: "Sydamerika, Centralamerika och Västindien"
       student: Elev
-      subscribe: "Jag vill ta emot nyheter, tips och info från Instructure"
+      subscribe: "Jag vill ta emot nyheter, tips och info från Witbord"
       superintendent: Föreståndare
       support: Support
       teacher_instructor: Lärare/Instruktör
@@ -26373,7 +26373,7 @@ sv-x-k12:
       none: Ingen
       profile_pictures: "Välj en bild du vill använda som din profilbild, eller ladda upp en ny bild:"
       skype_description: "Skype erbjuder kostnadsfria röst och videosamtal online. Många elever använder Skype eftersom det är ett gratis och enkelt sätt att kommunicera. Om du registrerar ditt Skype-namn och aktiverar din synlighet, kan andra elever enkelt hitta din kontakt och ringa eller lägga till dig via Skype."
-      subscribe_to_emails: "Jag vill få information, nyheter och tips från Instructure"
+      subscribe_to_emails: "Jag vill få information, nyheter och tips från Witbord"
       titles: 
         access_token_details: "Information om åtkomsttoken"
         authorize_google_drive: "Bekräfta Google Drive"

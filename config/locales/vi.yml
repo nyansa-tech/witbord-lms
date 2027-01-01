@@ -6944,7 +6944,7 @@ vi:
       labels: 
         password: "Mật khẩu"
         personal_email: "Email Cá Nhân (không bắt buộc)"
-        subscribe_to_emails: "Tôi muốn nhận thông tin, tin tức và mẹo từ Instructure"
+        subscribe_to_emails: "Tôi muốn nhận thông tin, tin tức và mẹo từ Witbord"
         time_zone: "Múi Giờ"
         unique_id: "Đăng nhập"
       titles: 
@@ -23484,7 +23484,7 @@ vi:
       none: "Không có"
       profile_pictures: "Chọn hình ảnh bạn muốn sử dụng làm ảnh hồ sơ của mình hoặc tải lên một hình ảnh mới:"
       skype_description: "Skype cung cấp các cuộc gọi thoại và video trực tuyến miễn phí. Rất nhiều sinh viên sử dụng Skype như một cách giao tiếp miễn phí, dễ dàng. Nếu bạn đăng ký Tên Skype của mình và bật khả năng hiển thị, thì những sinh viên khác có thể dễ dàng tìm thấy liên hệ của bạn và gọi hoặc thêm bạn bằng Skype."
-      subscribe_to_emails: "Tôi muốn nhận thông tin, tin tức và mẹo từ Instructure"
+      subscribe_to_emails: "Tôi muốn nhận thông tin, tin tức và mẹo từ Witbord"
       titles: 
         access_token_details: "Chi Tiết Thẻ Truy Cập"
         authorize_google_drive: "Ủy Quyền Google Drive"

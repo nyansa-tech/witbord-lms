@@ -6534,7 +6534,7 @@ nn:
       labels: 
         password: Passord
         personal_email: "Personleg e-post (valfri)"
-        subscribe_to_emails: "Eg ynskjer å ta imot informasjon, nyhende og tips frå Instructure"
+        subscribe_to_emails: "Eg ynskjer å ta imot informasjon, nyhende og tips frå Witbord"
         time_zone: Tidssone
         unique_id: Pålogging
       page_title: "Registrer %{email}"
@@ -9789,7 +9789,7 @@ nn:
       sign_up_to_canvas: "Skriv under og prøv Witbord"
       south_america_central_america_and_caribbean: "Sør-Afrika, Mellom-Amerika og Karibia"
       student: Student
-      subscribe: "Eg vil ta imot nyhende, tips og informasjon frå Instructure"
+      subscribe: "Eg vil ta imot nyhende, tips og informasjon frå Witbord"
       superintendent: Inspektør
       support: Støtte
       teacher_instructor: Faglærar
@@ -20795,7 +20795,7 @@ nn:
       none: Ingen
       profile_pictures: "Vel bildet du vil bruke som profilbilde, eller last opp eit nytt bilde:"
       skype_description: "Skype tilbyr gratis nettbaserte tale- og videosamtalar. Mange studentar brukar Skype som ein gratis og enkel måte å kommunisere på. Dersom du registrerer Skype-namnet og aktiverer synlegheit, kan andre studentar enkelt finne deg og kontakte deg på Skype."
-      subscribe_to_emails: "Eg ynskjer å ta imot informasjon, nyhende og tips frå Instructure"
+      subscribe_to_emails: "Eg ynskjer å ta imot informasjon, nyhende og tips frå Witbord"
       titles: 
         access_token_details: "Detaljar for tilgangstoken"
         authorize_google_drive: "Godkjenn Google Drive"

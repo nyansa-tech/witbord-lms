@@ -4212,7 +4212,7 @@ uk:
         wrong_account: "Запрошення на %{course} було відправлено **%{invited_user}**, але зараз ви увійшли в систему як **%{current_user}**"
       labels: 
         password: Пароль
-        subscribe_to_emails: "Я хочу отримувати інформацію, новини та поради від Instructure"
+        subscribe_to_emails: "Я хочу отримувати інформацію, новини та поради від Witbord"
         time_zone: "Часовий пояс"
         unique_id: Вхід
       page_title: "Зареєструвати %{email}"
@@ -6547,7 +6547,7 @@ uk:
       sign_up_to_canvas: "Зареєструйтесь, щоб спробувати Witbord"
       south_america_central_america_and_caribbean: "Південна Африка, Центральна Африка та Кариби"
       student: Студент
-      subscribe: "Я хочу отримувати новини, поради та інформацію від Instructure"
+      subscribe: "Я хочу отримувати новини, поради та інформацію від Witbord"
       superintendent: Керівник
       support: Підтримка
       teacher_instructor: "Вчитель / Інструктор"
@@ -13696,7 +13696,7 @@ uk:
       none: Ні
       profile_pictures: "Виберіть зображення, яке ви хотіли б використовувати в якості профілю, або завантажити нове зображення:"
       skype_description: "Skype пропонує безкоштовні голосові та відеодзвінки. Багато студентів використовують Skype в якості вільного, простого способу спілкування. Якщо ви реєструєте ваше ім'я Skype і включите видимість, то інші студенти можуть легко знайти ваш контакт і подзвонити або додати вас за допомогою Skype."
-      subscribe_to_emails: "Я хочу отримувати інформацію, новини та поради від Instructure"
+      subscribe_to_emails: "Я хочу отримувати інформацію, новини та поради від Witbord"
       titles: 
         access_token_details: "Деталі маркерів доступу"
         authorize_google_drive: "Авторизувати Google Drive"

@@ -8606,7 +8606,7 @@ nl:
       labels: 
         password: Wachtwoord
         personal_email: "Persoonlijke e-mail (optioneel)"
-        subscribe_to_emails: "Ik wil van Instructure informatie, nieuws en tips ontvangen"
+        subscribe_to_emails: "Ik wil van Witbord informatie, nieuws en tips ontvangen"
         time_zone: Standaardtijdzone
         unique_id: Aanmelden
       page_title: "%{email} registreren"
@@ -12720,7 +12720,7 @@ nl:
       sign_up_to_canvas: "Aanmelden om Witbord uit te proberen"
       south_america_central_america_and_caribbean: "Zuid-Amerika, Centraal-Amerika en Caraïben"
       student: Cursist
-      subscribe: " Van Instructure wil ik nieuws, tips en informatie ontvangen"
+      subscribe: " Van Witbord wil ik nieuws, tips en informatie ontvangen"
       superintendent: Hoofdinspecteur
       support: Ondersteuning
       teacher_instructor: Docent/Cursusleider
@@ -28760,7 +28760,7 @@ nl:
       page_title: Gebruikersinstellingen
       profile_pictures: "Selecteer de afbeelding die je wilt gebruiken als afbeelding op je profiel of upload een nieuwe afbeelding:"
       skype_description: "Met Skype kun je gratis online en video bellen. Veel cursisten gebruiken Skype als een manier om gratis en gemakkelijk te communiceren. Als je jouw Skype-naam registreert en zichtbaar maakt, dan kunnen andere cursisten via Skype makkelijk contact met jou opnemen."
-      subscribe_to_emails: "Ik wil van Instructure informatie, nieuws en tips ontvangen"
+      subscribe_to_emails: "Ik wil van Witbord informatie, nieuws en tips ontvangen"
       titles: 
         access_token_details: "Details over toegangstoken"
         authorize_google_docs: "Google Docs authoriseren"

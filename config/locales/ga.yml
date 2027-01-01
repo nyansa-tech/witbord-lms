@@ -6726,7 +6726,7 @@ ga:
       labels: 
         password: Pasfhocal
         personal_email: "Ríomhphost Pearsanta (roghnach)"
-        subscribe_to_emails: "Ba mhaith liom eolas, nuacht agus leideanna a fháil ó Instructure"
+        subscribe_to_emails: "Ba mhaith liom eolas, nuacht agus leideanna a fháil ó Witbord"
         time_zone: Amchrios
         unique_id: "Logáil isteach"
       titles: 
@@ -22655,7 +22655,7 @@ ga:
       none: Dada
       profile_pictures: "Roghnaigh an íomhá ar mhaith leat a úsáid mar do phictiúr próifíle, nó uaslódáil íomhá nua:"
       skype_description: "Cuireann Skype glaonna gutha agus físe ar líne saor in aisce ar fáil. Úsáideann go leor mac léinn Skype mar bhealach saor in aisce chun cumarsáid a dhéanamh. Má chláraíonn tú d’Ainm Skype agus má chumasaíonn tú infheictheacht, is féidir le mic léinn eile do theagmhálaí a aimsiú go héasca agus glaoch a chur ort nó tú a chur mar theagmhálaí trí úsáid a bhaint as Skype."
-      subscribe_to_emails: "Ba mhaith liom eolas, nuacht agus leideanna a fháil ó Instructure"
+      subscribe_to_emails: "Ba mhaith liom eolas, nuacht agus leideanna a fháil ó Witbord"
       titles: 
         access_token_details: "Faigh Rochtain ar Shonraí Comhartha"
         authorize_google_drive: "Ceadaigh Google Drive"

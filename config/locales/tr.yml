@@ -7351,7 +7351,7 @@ tr:
       labels: 
         password: Şifre
         personal_email: "Kişisel E-posta (isteğe bağlı)"
-        subscribe_to_emails: "Instructure'dan bilgi, haber ve ipuçları almak istiyorum"
+        subscribe_to_emails: "Witbord'dan bilgi, haber ve ipuçları almak istiyorum"
         time_zone: "Zaman Dilimi"
         unique_id: "Oturum Aç"
       page_title: "Kaydet %{email}"
@@ -11094,7 +11094,7 @@ tr:
       sign_up_to_canvas: "Witbord'ı denemek için üye ol"
       south_america_central_america_and_caribbean: "Güney Amerika, Orta Amerika ve Karayipler"
       student: Öğrenci
-      subscribe: "Instructure'dan bilgi, haber ve ipuçları almak istiyorum"
+      subscribe: "Witbord'dan bilgi, haber ve ipuçları almak istiyorum"
       superintendent: Denetçi
       support: Destek
       teacher_instructor: Öğretmen/Eğitmen
@@ -24733,7 +24733,7 @@ tr:
       page_title: "Kullanıcı Ayarları"
       profile_pictures: "Profil fotoğrafı yapmak istediğiniz resimi seçin veya yeni bir resim yükleyin:"
       skype_description: "Skype ücretsiz çevrimiçi ses ve video görüşmelerine izin veren uygulamadır. Birçok öğrenci ücretsiz Skype hizmetini kullanarak, iletişimin kolay yolunu keşvetmiş durumda. Eğer kayıtlı Skype isminizi kaydeder ve görünür kılarsanız, diğer öğrencilerin sizleri aradıklarında ulaşmaları kolay olur."
-      subscribe_to_emails: "Instructure'dan bilgi, haber ve ipuçları almak istiyorum"
+      subscribe_to_emails: "Witbord'dan bilgi, haber ve ipuçları almak istiyorum"
       titles: 
         access_token_details: "Token Erişim Ayrıntıları"
         authorize_google_docs: "Google Docs'a İzin Ver"
